@@ -40,7 +40,7 @@ export default function OcrUpload() {
       const formData = new FormData();
       formData.append('file', file);
 
-      const response = await fetch('http://localhost:8080/api/ocr/upload', {
+      const response = await fetch('https://classping-a2ie.onrender.com/api/ocr/upload', {
         method: 'POST',
         body: formData,
       });
