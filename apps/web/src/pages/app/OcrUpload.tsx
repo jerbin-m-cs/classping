@@ -1,29 +1,25 @@
 // src/pages/app/OcrUpload.tsx
 import { useState } from 'react';
-import Tesseract from 'tesseract.js';
 import { Button } from '../../components/ui/Button';
-import { UploadCloud, FileText, CheckCircle, ArrowLeft, Wand2, Save } from 'lucide-react';
+import { ArrowLeft, UploadCloud, FileText, CheckCircle } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
-import { parseTimetableText, type ParsedClass } from '../../utils/ocrParser';
 import { imageService } from '../../services/image.service';
+import { subjectService } from '../../services/subject.service';
 import { timetableService } from '../../services/timetable.service';
-import { subjectService, type Subject } from '../../services/subject.service';
+import { supabase } from '../../lib/supabase/client';
 
 export default function OcrUpload() {
   const navigate = useNavigate();
   const [file, setFile] = useState<File | null>(null);
   const [preview, setPreview] = useState<string | null>(null);
   
-  const [isProcessing, setIsProcessing] = useState(false);
-  const [progress, setProgress] = useState(0);
-  const [extractedText, setExtractedText] = useState('');
-  
-  const [parsedClasses, setParsedClasses] = useState<ParsedClass[]>([]);
-  const [isReviewing, setIsReviewing] = useState(false);
-  const [isSaving, setIsSaving] = useState(false);
-  
-  const [subjects, setSubjects] = useState<Subject[]>([]);
+  const [isUploading, setIsUploading] = useState(false);
+  const [structuredData, setStructuredData] = useState<any>(null);
   const [error, setError] = useState('');
+  const [isSaving, setIsSaving] = useState(false);
+
+  const DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"];
+  const HOURS = ["Hour 1", "Hour 2", "Hour 3", "Hour 4", "Hour 5", "Hour 6", "Hour 7", "Hour 8", "Hour 9", "Hour 10", "Hour 11"];
 
   const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     const selected = e.target.files?.[0];
@@ -31,103 +27,136 @@ export default function OcrUpload() {
       setFile(selected);
       setPreview(URL.createObjectURL(selected));
       setError('');
-      setExtractedText('');
-      setIsReviewing(false);
+      setStructuredData(null);
     }
   };
 
-  const processImage = async () => {
+  const handleUpload = async () => {
     if (!file) return;
-    setIsProcessing(true);
+    setIsUploading(true);
     setError('');
-    
+
     try {
-      const result = await Tesseract.recognize(file, 'eng', {
-        logger: (m) => {
-          if (m.status === 'recognizing text') setProgress(Math.round(m.progress * 100));
-        },
+      const formData = new FormData();
+      formData.append('file', file);
+
+      const response = await fetch('http://localhost:8080/api/ocr/upload', {
+        method: 'POST',
+        body: formData,
       });
-      setExtractedText(result.data.text);
-    } catch (err) {
-      setError('Failed to read the image.');
+
+      if (!response.ok) throw new Error('OCR processing failed.');
+      
+      const data = await response.json();
+      await imageService.uploadTimetableImage(file);
+      
+      setStructuredData(data.structured_data);
+    } catch (err: any) {
+      setError(err.message || 'Failed to process image.');
     } finally {
-      setIsProcessing(false);
+      setIsUploading(false);
     }
   };
 
-  const handleParse = async () => {
-    const parsed = parseTimetableText(extractedText);
-    if (parsed.length === 0) {
-      return setError('Could not find any classes in the text. Please check the format.');
-    }
-    
-    // Load subjects so we can map them later
-    try {
-      const subjectsData = await subjectService.getSubjects();
-      setSubjects(subjectsData);
-    } catch (err) {
-      console.error('Failed to load subjects', err);
-    }
-
-    setParsedClasses(parsed);
-    setIsReviewing(true);
+  const handleTextChange = (day: string, hour: string, newText: string) => {
+    setStructuredData((prev: any) => ({
+      ...prev,
+      [day]: {
+        ...prev[day],
+        [hour]: { ...prev[day][hour], raw_text: newText }
+      }
+    }));
   };
 
-  const updateParsedClass = (index: number, field: keyof ParsedClass, value: string | number) => {
-    const updated = [...parsedClasses];
-    updated[index] = { ...updated[index], [field]: value };
-    setParsedClasses(updated);
-  };
-
-    const handleSaveToDb = async () => {
-    if (!file) return;
+  const handleSave = async () => {
     setIsSaving(true);
     try {
-      // 1. Upload image
-      await imageService.uploadTimetableImage(file);
+      const { data: { user } } = await supabase.auth.getUser();
+      if (!user) throw new Error("Not logged in");
 
-      // 2. Map subjects and save classes
-      for (const cls of parsedClasses) {
-        // Find if the subject already exists by name (case-insensitive)
-        let subject = subjects.find(s => s.name.toLowerCase().includes(cls.subject_name.toLowerCase()));
-        let subjectId: string = subject?.id || '';
-
-        // If it doesn't exist, create it automatically!
-        if (!subjectId) {
-          const newSub = await subjectService.createSubject({
-            name: cls.subject_name || 'Unknown Subject', // Fallback to prevent undefined
-            code: null,
-            staff_name: cls.staff_name || null,
-            classroom: cls.room || null,
-            description: 'Added via OCR'
-          });
-          subjectId = newSub.id;
-        }
-
-        // 3. Save timetable entry
-        await timetableService.createEntry({
-          subject_id: subjectId, // TypeScript now knows this is a guaranteed string
-          day_of_week: cls.day_of_week,
-          start_time: cls.start_time + ':00',
-          end_time: cls.end_time + ':00',
-          room: cls.room || null,
-          staff_name: cls.staff_name || null,
-          period_number: null
+      // 1. Set up a default Time Mapping (Hour 1 = 9:00 AM, etc.)
+      const defaultMappings = [];
+      for (let i = 1; i <= 11; i++) {
+        const startHour = 8 + i; // Starts at 9:00 AM
+        defaultMappings.push({
+          user_id: user.id,
+          hour_number: i,
+          start_time: `${startHour.toString().padStart(2, '0')}:00:00`,
+          end_time: `${(startHour + 1).toString().padStart(2, '0')}:00:00`
         });
       }
+      
+      // Upsert mappings (ignore if they already exist)
+      await supabase.from('period_mappings').upsert(defaultMappings, { onConflict: 'user_id, hour_number' });
 
-      alert('Timetable saved successfully!');
+      // 2. Loop through the grid and save subjects/classes
+      for (const day of DAYS) {
+        const dayIndex = DAYS.indexOf(day) + 1; // 1 = Monday, 2 = Tuesday...
+        if (!structuredData[day]) continue;
+
+        for (const hour of HOURS) {
+          const cell = structuredData[day][hour];
+          if (!cell || !cell.raw_text || cell.raw_text.trim() === '') continue;
+
+          const rawText = cell.raw_text.trim();
+          const hourNumber = parseInt(hour.split(' ')[1]);
+
+          // Crude parser to get subject name (usually the first line)
+          const lines = rawText.split('\n');
+          let subjectName = lines[0].substring(0, 50); // Fallback to first line
+          
+          // Clean up text
+          subjectName = subjectName.replace(/^[0-9A-Z]+\s+/, ''); // Remove subject code prefix if present
+          
+          // Check if subject exists, if not, create it
+          let subjectId = '';
+          const { data: existingSub } = await supabase
+            .from('subjects')
+            .select('id')
+            .eq('user_id', user.id)
+            .ilike('name', `%${subjectName}%`)
+            .maybeSingle();
+
+          if (existingSub) {
+            subjectId = existingSub.id;
+          } else {
+            const newSub = await subjectService.createSubject({
+              name: subjectName || 'Unknown Subject',
+              code: null,
+              staff_name: null,
+              classroom: null,
+              description: `Added via OCR on ${new Date().toLocaleDateString()}`
+            });
+            subjectId = newSub.id;
+          }
+
+          // Save the timetable entry
+          await timetableService.createEntry({
+            subject_id: subjectId,
+            day_of_week: dayIndex,
+            start_time: '00:00:00', // Will be resolved by the mapping later
+            end_time: '00:00:00',
+            hour: hourNumber, // We save the Hour number!
+            room: null,
+            staff_name: null,
+            period_number: null
+          });
+        }
+      }
+
+      alert('Timetable successfully saved to your account!');
       navigate('/timetable');
+
     } catch (err) {
       console.error(err);
-      setError('Failed to save timetable. Please try again.');
+      alert('Failed to save timetable.');
     } finally {
       setIsSaving(false);
     }
   };
 
   return (
-    <div className="max-w-6xl mx-auto space-y-6">
+    <div className="max-w-7xl mx-auto space-y-6">
       <div className="flex items-center gap-4">
         <Button variant="ghost" size="icon" onClick={() => navigate('/timetable')}>
           <ArrowLeft className="h-5 w-5" />
@@ -140,101 +169,73 @@ export default function OcrUpload() {
 
       {error && <div className="bg-red-50 text-red-600 p-4 rounded-lg">{error}</div>}
 
-      {!isReviewing ? (
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {/* Upload Area */}
-          <div className="bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm">
-            <h3 className="font-bold mb-4 flex items-center gap-2"><UploadCloud className="h-5 w-5" /> 1. Upload Image</h3>
-            <div className="flex flex-col items-center justify-center border-2 border-dashed border-slate-300 dark:border-slate-700 rounded-xl p-6 relative min-h-[300px]">
-              <input type="file" accept="image/*" onChange={handleFileChange} className="absolute inset-0 w-full h-full opacity-0 cursor-pointer" />
-              {preview ? <img src={preview} className="max-h-[250px] object-contain rounded-md" /> : <p className="text-slate-500">Click to browse</p>}
-            </div>
-            {file && !extractedText && (
-              <Button onClick={processImage} className="w-full mt-4" isLoading={isProcessing}>
-                {isProcessing ? `Scanning... ${progress}%` : 'Scan Image'}
-              </Button>
-            )}
-          </div>
-
-          {/* Extracted Text Area */}
-          <div className="bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col">
-            <h3 className="font-bold mb-4 flex items-center gap-2"><FileText className="h-5 w-5" /> 2. Review Text</h3>
-            <textarea
-              value={extractedText}
-              onChange={(e) => setExtractedText(e.target.value)}
-              placeholder="Text will appear here..."
-              className="flex-1 min-h-[250px] w-full rounded-md border border-slate-300 bg-slate-50 px-3 py-2 text-sm font-mono focus:outline-none focus:ring-2 focus:ring-blue-600 dark:bg-slate-800 dark:border-slate-700 dark:text-white"
-            />
-            {extractedText && (
-              <Button onClick={handleParse} className="w-full mt-4">
-                <Wand2 className="mr-2 h-4 w-4" /> Parse to Classes
-              </Button>
-            )}
-          </div>
+      {!structuredData ? (
+        <div className="bg-white dark:bg-slate-900 p-12 rounded-xl border-2 border-dashed border-slate-300 dark:border-slate-700 shadow-sm flex flex-col items-center text-center">
+          <UploadCloud className="h-16 w-16 text-blue-500 mb-4" />
+          <h3 className="text-lg font-bold mb-2">Select a Timetable Image</h3>
+          <p className="text-slate-500 mb-6">Our custom AI will extract the text</p>
+          
+          <input type="file" accept="image/*" onChange={handleFileChange} className="hidden" id="file-upload" />
+          
+          <label 
+            htmlFor="file-upload" 
+            className="cursor-pointer inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors bg-blue-600 text-white hover:bg-blue-700 h-10 px-4 py-2"
+          >
+            Browse Files
+          </label>
+          
+          {file && (
+            <Button onClick={handleUpload} className="mt-4" isLoading={isUploading}>
+              {isUploading ? 'AI is reading your timetable...' : 'Extract Text'}
+            </Button>
+          )}
         </div>
       ) : (
-        /* Review Table Area */
-        <div className="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden">
+        <div className="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden flex flex-col">
           <div className="p-4 border-b border-slate-200 dark:border-slate-800 flex justify-between items-center bg-slate-50 dark:bg-slate-800/50">
-            <h3 className="font-bold text-slate-900 dark:text-white">3. Verify & Edit</h3>
-            <Button variant="secondary" onClick={() => setIsReviewing(false)}>Back to Text</Button>
+            <h3 className="font-bold flex items-center gap-2"><FileText className="h-5 w-5" /> 3. Verify & Edit</h3>
+            <Button variant="secondary" onClick={() => setStructuredData(null)}>Upload New</Button>
           </div>
           
-          <div className="overflow-x-auto">
-            <table className="w-full text-sm text-left">
-              <thead className="text-xs text-slate-500 uppercase bg-slate-100 dark:bg-slate-800 dark:text-slate-400">
+          <div className="overflow-x-auto p-4">
+            <table className="w-full text-sm text-left border-collapse">
+              <thead>
                 <tr>
-                  <th className="px-4 py-3">Day</th>
-                  <th className="px-4 py-3">Start Time</th>
-                  <th className="px-4 py-3">End Time</th>
-                  <th className="px-4 py-3">Subject Name</th>
-                  <th className="px-4 py-3">Room</th>
-                  <th className="px-4 py-3">Staff</th>
+                  <th className="p-2 border bg-slate-50 dark:bg-slate-800 min-w-[100px]">Day / Hour</th>
+                  {HOURS.map(h => (
+                    <th key={h} className="p-2 border bg-slate-50 dark:bg-slate-800 min-w-[150px]">{h}</th>
+                  ))}
                 </tr>
               </thead>
               <tbody>
-                {parsedClasses.map((cls, index) => (
-                  <tr key={index} className="border-b border-slate-100 dark:border-slate-800 hover:bg-slate-50 dark:hover:bg-slate-800/50">
-                    <td className="px-4 py-2">
-                      <select 
-                        value={cls.day_of_week} 
-                        onChange={(e) => updateParsedClass(index, 'day_of_week', parseInt(e.target.value))}
-                        className="bg-transparent border border-slate-300 rounded px-2 py-1 w-full"
-                      >
-                        <option value={1}>Monday</option>
-                        <option value={2}>Tuesday</option>
-                        <option value={3}>Wednesday</option>
-                        <option value={4}>Thursday</option>
-                        <option value={5}>Friday</option>
-                        <option value={6}>Saturday</option>
-                        <option value={0}>Sunday</option>
-                      </select>
-                    </td>
-                    <td className="px-4 py-2">
-                      <input type="time" value={cls.start_time} onChange={(e) => updateParsedClass(index, 'start_time', e.target.value)} className="bg-transparent border border-slate-300 rounded px-2 py-1 w-28" />
-                    </td>
-                    <td className="px-4 py-2">
-                      <input type="time" value={cls.end_time} onChange={(e) => updateParsedClass(index, 'end_time', e.target.value)} className="bg-transparent border border-slate-300 rounded px-2 py-1 w-28" />
-                    </td>
-                    <td className="px-4 py-2">
-                      <input type="text" value={cls.subject_name} onChange={(e) => updateParsedClass(index, 'subject_name', e.target.value)} className="bg-transparent border border-slate-300 rounded px-2 py-1 w-full" />
-                    </td>
-                    <td className="px-4 py-2">
-                      <input type="text" value={cls.room} onChange={(e) => updateParsedClass(index, 'room', e.target.value)} className="bg-transparent border border-slate-300 rounded px-2 py-1 w-full" />
-                    </td>
-                    <td className="px-4 py-2">
-                      <input type="text" value={cls.staff_name} onChange={(e) => updateParsedClass(index, 'staff_name', e.target.value)} className="bg-transparent border border-slate-300 rounded px-2 py-1 w-full" />
-                    </td>
+                {DAYS.map(day => (
+                  <tr key={day}>
+                    <td className="p-2 border font-bold bg-slate-50 dark:bg-slate-800">{day}</td>
+                    {HOURS.map(hour => {
+                      const cell = structuredData[day]?.[hour];
+                      return (
+                        <td key={hour} className="p-1 border align-top">
+                          {cell ? (
+                            <textarea
+                              value={cell.raw_text}
+                              onChange={(e) => handleTextChange(day, hour, e.target.value)}
+                              className="w-full h-24 text-xs p-2 border rounded resize-none focus:ring-2 focus:ring-blue-500 bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-200"
+                            />
+                          ) : (
+                            <span className="text-slate-300 text-xs italic flex justify-center pt-8">Empty</span>
+                          )}
+                        </td>
+                      )
+                    })}
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
-          
-          <div className="p-4 border-t border-slate-200 dark:border-slate-800 flex justify-between items-center bg-slate-50 dark:bg-slate-800/50">
-            <p className="text-sm text-slate-500">Review the data carefully. New subjects will be created automatically.</p>
-            <Button onClick={handleSaveToDb} isLoading={isSaving}>
-              <Save className="mr-2 h-4 w-4" /> Confirm & Save All
+
+          <div className="p-4 border-t border-slate-200 dark:border-slate-800 flex justify-end bg-slate-50 dark:bg-slate-800/50">
+            <Button onClick={handleSave} isLoading={isSaving}>
+              <CheckCircle className="mr-2 h-4 w-4" /> Confirm & Save
             </Button>
           </div>
         </div>

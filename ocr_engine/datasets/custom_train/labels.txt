@@ -1,0 +1,29 @@
+r0_c0.png	assembly
+r0_c1.png	23CS2046 Theory of Computation Batch 5 - CSE - CSLH006
+r0_c2.png	23CS2024 Data Science Ecosystem Batch 5 - CSLH006
+r0_c3.png	23CS2025 Data Science Ecosystem Lab Batch 5 - CTC II - Lab 10
+r0_c4.png	23CS2025 Data Science Ecosystem Lab Batch 5 - CTC II - Lab 10
+r0_c6.png	23CS2013 Database Management Systems Batch 1 - CSLH006
+r0_c9.png	SIP2912 Summer Internship Program Batch 7 - Lecture Hall I
+r1_c0.png	Assembly
+r1_c1.png	23CS2013 Database Management Systems Batch 1 - CSLH006
+r1_c2.png	23CS2037 Quantum Computing Batch 5 - CSLH403
+r1_c3.png	23CS2049 Web Technology Lab Batch 5 - IOT Lab
+r1_c4.png	23CS2049 Web Technology Lab Batch 5 - IOT Lab
+r1_c6.png	23CS2046 Theory of Computation Batch 5 - CSE - CSLH006
+r1_c7.png	23CS2048 Web Technology Batch 1 - CSLH006
+r1_c8.png	23CS2037 Quantum Computing Batch 5 - CSLH403
+r2_c0.png	Assembly
+r2_c1.png	23CS2024 Data Science Ecosystem Batch 5 - CSLH006
+r3_c0.png	Assembly
+r3_c1.png	23CS2046 Theory of Computation Batch 5 - CSE - CSLH006
+r3_c2.png	23CS2013 Database Management Systems Batch 1 - CSLH006
+r3_c7.png	23CS2048 Web Technology Batch 1 - CSLH006
+r4_c0.png	Assembly
+r4_c1.png	23CS2048 Web Technology Batch 1 - CSLH006
+r4_c2.png	23CS2037 Quantum Computing Batch 5 - CSLH403
+r4_c3.png	23CS2014 Database Management Systems Lab Batch 5 - IBM Lab
+r4_c4.png	23CS2014 Database Management Systems Lab Batch 5 - IBM Lab
+r4_c6.png	23CS2024 Data Science Ecosystem Batch 5 - CSLH006
+r4_c7.png	21SE2008 Skill Development-(Combined Class) Batch 34 - CSLH006
+r4_c8.png	21SE2010 Mentor-(Combined Class) Batch 127 - Lecture Hall I

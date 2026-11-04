@@ -11,3 +11,9 @@ pnpm-debug.log*
 .idea/
 .DS_Store
 .supabase/
+
+# Python Virtual Environments
+venv/
+ocr_engine/venv/
+__pycache__/
+*.pyc

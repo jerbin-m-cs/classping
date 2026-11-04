@@ -1,0 +1,5000 @@
+img_0.png	23CS2024 Database Management
+img_1.png	Batch 5 - CTC II
+img_2.png	Batch 7 - Lecture Hall
+img_3.png	Quantum Computing
+img_4.png	23CS2046 Data Science
+img_5.png	Quantum Computing
+img_6.png	Quantum Computing
+img_7.png	Lab 10
+img_8.png	Quantum Computing
+img_9.png	Data Science
+img_10.png	23CS2046 Data Science
+img_11.png	Database Management
+img_12.png	CSLH403
+img_13.png	Lab 10
+img_14.png	23CS2046 Database Management
+img_15.png	CSLH006
+img_16.png	23CS2013 Quantum Computing
+img_17.png	Lab 10
+img_18.png	Lab 10
+img_19.png	Lab 10
+img_20.png	Batch 1
+img_21.png	CSLH006
+img_22.png	23CS2049 Data Science
+img_23.png	Batch 7 - Lecture Hall
+img_24.png	Database Management
+img_25.png	Web Technology
+img_26.png	Lab 10
+img_27.png	CSLH006
+img_28.png	23CS2024 Data Science
+img_29.png	23CS2049 Quantum Computing
+img_30.png	Batch 5 - CSE
+img_31.png	23CS2024 Web Technology
+img_32.png	Batch 5 - CTC II
+img_33.png	Batch 7 - Lecture Hall
+img_34.png	Batch 1
+img_35.png	23CS2046 Data Science
+img_36.png	Batch 5 - CTC II
+img_37.png	Theory of Computation
+img_38.png	23CS2049 Theory of Computation
+img_39.png	Batch 5 - CTC II
+img_40.png	Quantum Computing
+img_41.png	Batch 7 - Lecture Hall
+img_42.png	Batch 1
+img_43.png	Batch 1
+img_44.png	Room 204
+img_45.png	23CS2046 Web Technology
+img_46.png	Batch 1
+img_47.png	Batch 5 - CSE
+img_48.png	23CS2013 Quantum Computing
+img_49.png	Data Science
+img_50.png	23CS2013 Quantum Computing
+img_51.png	Database Management
+img_52.png	CSLH403
+img_53.png	Web Technology
+img_54.png	23CS2049 Quantum Computing
+img_55.png	23CS2046 Quantum Computing
+img_56.png	23CS2024 Database Management
+img_57.png	Theory of Computation
+img_58.png	Theory of Computation
+img_59.png	Theory of Computation
+img_60.png	Web Technology
+img_61.png	Lab 10
+img_62.png	Lab 10
+img_63.png	23CS2046 Web Technology
+img_64.png	Room 204
+img_65.png	23CS2046 Web Technology
+img_66.png	23CS2049 Database Management
+img_67.png	23CS2013 Theory of Computation
+img_68.png	CSLH006
+img_69.png	Lab 10
+img_70.png	23CS2046 Database Management
+img_71.png	Theory of Computation
+img_72.png	CSLH403
+img_73.png	Quantum Computing
+img_74.png	Room 204
+img_75.png	Batch 7 - Lecture Hall
+img_76.png	CSLH403
+img_77.png	Room 204
+img_78.png	23CS2024 Data Science
+img_79.png	CSLH403
+img_80.png	Batch 5 - CSE
+img_81.png	Batch 7 - Lecture Hall
+img_82.png	Batch 5 - CTC II
+img_83.png	Database Management
+img_84.png	Theory of Computation
+img_85.png	Batch 7 - Lecture Hall
+img_86.png	Quantum Computing
+img_87.png	23CS2013 Web Technology
+img_88.png	23CS2046 Web Technology
+img_89.png	23CS2024 Theory of Computation
+img_90.png	Quantum Computing
+img_91.png	Web Technology
+img_92.png	CSLH006
+img_93.png	Lab 10
+img_94.png	Batch 5 - CTC II
+img_95.png	23CS2024 Web Technology
+img_96.png	23CS2024 Database Management
+img_97.png	CSLH006
+img_98.png	Web Technology
+img_99.png	Batch 5 - CSE
+img_100.png	Web Technology
+img_101.png	Batch 5 - CSE
+img_102.png	23CS2013 Quantum Computing
+img_103.png	Room 204
+img_104.png	CSLH006
+img_105.png	Web Technology
+img_106.png	Theory of Computation
+img_107.png	Batch 5 - CTC II
+img_108.png	23CS2049 Theory of Computation
+img_109.png	Batch 5 - CSE
+img_110.png	23CS2049 Quantum Computing
+img_111.png	Database Management
+img_112.png	23CS2049 Database Management
+img_113.png	Theory of Computation
+img_114.png	Room 204
+img_115.png	Quantum Computing
+img_116.png	Theory of Computation
+img_117.png	23CS2046 Data Science
+img_118.png	Room 204
+img_119.png	23CS2013 Theory of Computation
+img_120.png	CSLH403
+img_121.png	Quantum Computing
+img_122.png	CSLH006
+img_123.png	23CS2024 Web Technology
+img_124.png	Lab 10
+img_125.png	23CS2024 Database Management
+img_126.png	Data Science
+img_127.png	23CS2024 Theory of Computation
+img_128.png	CSLH403
+img_129.png	Batch 1
+img_130.png	Batch 1
+img_131.png	Batch 5 - CTC II
+img_132.png	23CS2049 Quantum Computing
+img_133.png	23CS2049 Web Technology
+img_134.png	23CS2024 Web Technology
+img_135.png	23CS2013 Quantum Computing
+img_136.png	Web Technology
+img_137.png	Room 204
+img_138.png	Data Science
+img_139.png	Batch 5 - CTC II
+img_140.png	Batch 5 - CSE
+img_141.png	CSLH006
+img_142.png	CSLH403
+img_143.png	Batch 7 - Lecture Hall
+img_144.png	Theory of Computation
+img_145.png	Data Science
+img_146.png	CSLH006
+img_147.png	23CS2013 Quantum Computing
+img_148.png	Batch 1
+img_149.png	CSLH403
+img_150.png	Room 204
+img_151.png	Batch 5 - CSE
+img_152.png	Batch 5 - CSE
+img_153.png	23CS2013 Theory of Computation
+img_154.png	23CS2024 Database Management
+img_155.png	Database Management
+img_156.png	23CS2013 Data Science
+img_157.png	Batch 5 - CTC II
+img_158.png	Batch 1
+img_159.png	23CS2024 Database Management
+img_160.png	CSLH006
+img_161.png	Quantum Computing
+img_162.png	Batch 1
+img_163.png	Batch 7 - Lecture Hall
+img_164.png	23CS2046 Web Technology
+img_165.png	Web Technology
+img_166.png	23CS2049 Database Management
+img_167.png	CSLH006
+img_168.png	Room 204
+img_169.png	Database Management
+img_170.png	Quantum Computing
+img_171.png	Batch 7 - Lecture Hall
+img_172.png	23CS2049 Web Technology
+img_173.png	Room 204
+img_174.png	23CS2049 Theory of Computation
+img_175.png	Lab 10
+img_176.png	Batch 1
+img_177.png	Web Technology
+img_178.png	Database Management
+img_179.png	Room 204
+img_180.png	23CS2013 Theory of Computation
+img_181.png	CSLH403
+img_182.png	Room 204
+img_183.png	Theory of Computation
+img_184.png	Batch 7 - Lecture Hall
+img_185.png	Web Technology
+img_186.png	Batch 7 - Lecture Hall
+img_187.png	Theory of Computation
+img_188.png	CSLH403
+img_189.png	Quantum Computing
+img_190.png	Batch 5 - CSE
+img_191.png	23CS2046 Data Science
+img_192.png	Batch 1
+img_193.png	23CS2013 Theory of Computation
+img_194.png	CSLH403
+img_195.png	Database Management
+img_196.png	Web Technology
+img_197.png	Quantum Computing
+img_198.png	Room 204
+img_199.png	Batch 1
+img_200.png	Lab 10
+img_201.png	23CS2024 Theory of Computation
+img_202.png	CSLH403
+img_203.png	23CS2049 Web Technology
+img_204.png	Batch 7 - Lecture Hall
+img_205.png	23CS2024 Quantum Computing
+img_206.png	Theory of Computation
+img_207.png	CSLH006
+img_208.png	23CS2046 Data Science
+img_209.png	23CS2024 Web Technology
+img_210.png	Data Science
+img_211.png	Batch 5 - CSE
+img_212.png	Batch 5 - CTC II
+img_213.png	CSLH403
+img_214.png	Database Management
+img_215.png	Data Science
+img_216.png	Theory of Computation
+img_217.png	Batch 7 - Lecture Hall
+img_218.png	Batch 1
+img_219.png	CSLH006
+img_220.png	Theory of Computation
+img_221.png	23CS2049 Data Science
+img_222.png	Batch 1
+img_223.png	Batch 7 - Lecture Hall
+img_224.png	Web Technology
+img_225.png	Batch 5 - CTC II
+img_226.png	Room 204
+img_227.png	23CS2046 Data Science
+img_228.png	Batch 5 - CSE
+img_229.png	CSLH006
+img_230.png	23CS2046 Quantum Computing
+img_231.png	23CS2049 Theory of Computation
+img_232.png	23CS2024 Web Technology
+img_233.png	Quantum Computing
+img_234.png	Batch 1
+img_235.png	Quantum Computing
+img_236.png	Batch 5 - CSE
+img_237.png	Batch 5 - CSE
+img_238.png	CSLH006
+img_239.png	Theory of Computation
+img_240.png	Theory of Computation
+img_241.png	Data Science
+img_242.png	Batch 7 - Lecture Hall
+img_243.png	Batch 7 - Lecture Hall
+img_244.png	Batch 5 - CTC II
+img_245.png	Batch 1
+img_246.png	23CS2024 Data Science
+img_247.png	Theory of Computation
+img_248.png	Batch 5 - CTC II
+img_249.png	CSLH006
+img_250.png	Batch 5 - CSE
+img_251.png	Batch 7 - Lecture Hall
+img_252.png	Batch 5 - CTC II
+img_253.png	Quantum Computing
+img_254.png	Batch 5 - CSE
+img_255.png	23CS2049 Web Technology
+img_256.png	CSLH403
+img_257.png	Batch 7 - Lecture Hall
+img_258.png	CSLH403
+img_259.png	Batch 7 - Lecture Hall
+img_260.png	Database Management
+img_261.png	Lab 10
+img_262.png	CSLH403
+img_263.png	23CS2024 Data Science
+img_264.png	23CS2049 Data Science
+img_265.png	Data Science
+img_266.png	Database Management
+img_267.png	Batch 1
+img_268.png	23CS2013 Web Technology
+img_269.png	23CS2049 Quantum Computing
+img_270.png	Room 204
+img_271.png	Batch 5 - CSE
+img_272.png	CSLH006
+img_273.png	23CS2013 Theory of Computation
+img_274.png	23CS2046 Web Technology
+img_275.png	Batch 7 - Lecture Hall
+img_276.png	23CS2049 Database Management
+img_277.png	Lab 10
+img_278.png	23CS2024 Data Science
+img_279.png	Batch 5 - CTC II
+img_280.png	Web Technology
+img_281.png	23CS2049 Quantum Computing
+img_282.png	23CS2013 Data Science
+img_283.png	23CS2013 Theory of Computation
+img_284.png	Web Technology
+img_285.png	23CS2049 Quantum Computing
+img_286.png	Batch 1
+img_287.png	23CS2013 Data Science
+img_288.png	23CS2024 Quantum Computing
+img_289.png	Batch 7 - Lecture Hall
+img_290.png	Batch 5 - CSE
+img_291.png	23CS2049 Theory of Computation
+img_292.png	23CS2013 Database Management
+img_293.png	Batch 1
+img_294.png	Web Technology
+img_295.png	CSLH006
+img_296.png	Database Management
+img_297.png	Batch 1
+img_298.png	Batch 1
+img_299.png	CSLH403
+img_300.png	Batch 7 - Lecture Hall
+img_301.png	Data Science
+img_302.png	Batch 5 - CTC II
+img_303.png	Room 204
+img_304.png	Batch 5 - CSE
+img_305.png	Database Management
+img_306.png	Lab 10
+img_307.png	Room 204
+img_308.png	Batch 1
+img_309.png	23CS2049 Data Science
+img_310.png	Lab 10
+img_311.png	Web Technology
+img_312.png	Room 204
+img_313.png	23CS2046 Database Management
+img_314.png	CSLH006
+img_315.png	Theory of Computation
+img_316.png	Theory of Computation
+img_317.png	23CS2049 Web Technology
+img_318.png	Theory of Computation
+img_319.png	CSLH403
+img_320.png	23CS2046 Database Management
+img_321.png	Data Science
+img_322.png	23CS2049 Web Technology
+img_323.png	23CS2013 Quantum Computing
+img_324.png	Theory of Computation
+img_325.png	Batch 1
+img_326.png	CSLH403
+img_327.png	CSLH403
+img_328.png	Database Management
+img_329.png	Room 204
+img_330.png	23CS2049 Quantum Computing
+img_331.png	Batch 5 - CSE
+img_332.png	Room 204
+img_333.png	CSLH006
+img_334.png	23CS2024 Quantum Computing
+img_335.png	Batch 5 - CSE
+img_336.png	Data Science
+img_337.png	Web Technology
+img_338.png	CSLH006
+img_339.png	23CS2049 Database Management
+img_340.png	23CS2024 Database Management
+img_341.png	23CS2024 Database Management
+img_342.png	23CS2049 Database Management
+img_343.png	Batch 7 - Lecture Hall
+img_344.png	Batch 7 - Lecture Hall
+img_345.png	Theory of Computation
+img_346.png	Batch 5 - CTC II
+img_347.png	23CS2024 Web Technology
+img_348.png	Theory of Computation
+img_349.png	Batch 5 - CSE
+img_350.png	23CS2046 Database Management
+img_351.png	Batch 7 - Lecture Hall
+img_352.png	CSLH403
+img_353.png	Lab 10
+img_354.png	Database Management
+img_355.png	23CS2046 Quantum Computing
+img_356.png	Quantum Computing
+img_357.png	Web Technology
+img_358.png	Batch 1
+img_359.png	Data Science
+img_360.png	Batch 7 - Lecture Hall
+img_361.png	Quantum Computing
+img_362.png	Theory of Computation
+img_363.png	23CS2046 Data Science
+img_364.png	CSLH403
+img_365.png	Batch 5 - CSE
+img_366.png	CSLH006
+img_367.png	Batch 5 - CTC II
+img_368.png	Theory of Computation
+img_369.png	Lab 10
+img_370.png	Room 204
+img_371.png	Web Technology
+img_372.png	Lab 10
+img_373.png	CSLH403
+img_374.png	23CS2013 Data Science
+img_375.png	Batch 5 - CTC II
+img_376.png	CSLH403
+img_377.png	23CS2049 Data Science
+img_378.png	Batch 5 - CSE
+img_379.png	23CS2024 Quantum Computing
+img_380.png	23CS2046 Data Science
+img_381.png	Room 204
+img_382.png	Room 204
+img_383.png	Theory of Computation
+img_384.png	Batch 1
+img_385.png	Batch 5 - CTC II
+img_386.png	Quantum Computing
+img_387.png	Data Science
+img_388.png	Quantum Computing
+img_389.png	Batch 5 - CTC II
+img_390.png	23CS2046 Web Technology
+img_391.png	Web Technology
+img_392.png	CSLH403
+img_393.png	Batch 5 - CSE
+img_394.png	23CS2046 Data Science
+img_395.png	Batch 5 - CSE
+img_396.png	CSLH006
+img_397.png	Web Technology
+img_398.png	Database Management
+img_399.png	Web Technology
+img_400.png	Batch 5 - CTC II
+img_401.png	Batch 1
+img_402.png	Room 204
+img_403.png	Batch 5 - CSE
+img_404.png	Batch 5 - CSE
+img_405.png	Batch 1
+img_406.png	23CS2024 Quantum Computing
+img_407.png	Database Management
+img_408.png	23CS2013 Data Science
+img_409.png	23CS2024 Quantum Computing
+img_410.png	Database Management
+img_411.png	Theory of Computation
+img_412.png	23CS2049 Theory of Computation
+img_413.png	Batch 7 - Lecture Hall
+img_414.png	Lab 10
+img_415.png	CSLH403
+img_416.png	CSLH403
+img_417.png	23CS2049 Data Science
+img_418.png	Lab 10
+img_419.png	Web Technology
+img_420.png	Batch 5 - CSE
+img_421.png	23CS2013 Data Science
+img_422.png	23CS2024 Database Management
+img_423.png	23CS2046 Theory of Computation
+img_424.png	Lab 10
+img_425.png	Data Science
+img_426.png	Theory of Computation
+img_427.png	Batch 5 - CTC II
+img_428.png	Theory of Computation
+img_429.png	Batch 1
+img_430.png	Quantum Computing
+img_431.png	Batch 5 - CTC II
+img_432.png	Batch 7 - Lecture Hall
+img_433.png	Web Technology
+img_434.png	Lab 10
+img_435.png	23CS2024 Database Management
+img_436.png	Database Management
+img_437.png	Batch 5 - CSE
+img_438.png	23CS2046 Data Science
+img_439.png	Web Technology
+img_440.png	23CS2024 Web Technology
+img_441.png	CSLH403
+img_442.png	Web Technology
+img_443.png	23CS2013 Database Management
+img_444.png	Data Science
+img_445.png	CSLH006
+img_446.png	Data Science
+img_447.png	CSLH006
+img_448.png	23CS2024 Web Technology
+img_449.png	CSLH403
+img_450.png	Batch 7 - Lecture Hall
+img_451.png	23CS2024 Data Science
+img_452.png	23CS2024 Database Management
+img_453.png	CSLH403
+img_454.png	CSLH006
+img_455.png	Batch 5 - CSE
+img_456.png	Quantum Computing
+img_457.png	23CS2046 Theory of Computation
+img_458.png	CSLH403
+img_459.png	Room 204
+img_460.png	23CS2049 Quantum Computing
+img_461.png	Lab 10
+img_462.png	Batch 5 - CSE
+img_463.png	Room 204
+img_464.png	CSLH006
+img_465.png	Batch 7 - Lecture Hall
+img_466.png	Web Technology
+img_467.png	23CS2046 Database Management
+img_468.png	23CS2049 Theory of Computation
+img_469.png	Batch 5 - CTC II
+img_470.png	CSLH403
+img_471.png	Batch 5 - CTC II
+img_472.png	23CS2024 Data Science
+img_473.png	Room 204
+img_474.png	Lab 10
+img_475.png	Batch 5 - CSE
+img_476.png	CSLH403
+img_477.png	Batch 5 - CSE
+img_478.png	Batch 1
+img_479.png	Batch 5 - CTC II
+img_480.png	Room 204
+img_481.png	Web Technology
+img_482.png	Web Technology
+img_483.png	Database Management
+img_484.png	Room 204
+img_485.png	Data Science
+img_486.png	Theory of Computation
+img_487.png	CSLH403
+img_488.png	Database Management
+img_489.png	Quantum Computing
+img_490.png	CSLH006
+img_491.png	Batch 5 - CTC II
+img_492.png	Data Science
+img_493.png	23CS2013 Data Science
+img_494.png	23CS2013 Theory of Computation
+img_495.png	Batch 5 - CTC II
+img_496.png	Batch 1
+img_497.png	Room 204
+img_498.png	CSLH403
+img_499.png	23CS2013 Quantum Computing
+img_500.png	23CS2046 Data Science
+img_501.png	Batch 1
+img_502.png	CSLH006
+img_503.png	Lab 10
+img_504.png	CSLH403
+img_505.png	Batch 1
+img_506.png	Batch 5 - CSE
+img_507.png	Batch 5 - CSE
+img_508.png	Batch 5 - CSE
+img_509.png	Batch 1
+img_510.png	Batch 1
+img_511.png	Batch 5 - CTC II
+img_512.png	CSLH403
+img_513.png	CSLH403
+img_514.png	Lab 10
+img_515.png	Batch 5 - CTC II
+img_516.png	CSLH006
+img_517.png	Room 204
+img_518.png	Room 204
+img_519.png	Lab 10
+img_520.png	Batch 5 - CTC II
+img_521.png	Batch 1
+img_522.png	23CS2046 Quantum Computing
+img_523.png	23CS2046 Theory of Computation
+img_524.png	Batch 1
+img_525.png	Batch 1
+img_526.png	Theory of Computation
+img_527.png	Room 204
+img_528.png	CSLH403
+img_529.png	Batch 1
+img_530.png	23CS2024 Web Technology
+img_531.png	CSLH006
+img_532.png	23CS2024 Quantum Computing
+img_533.png	CSLH403
+img_534.png	23CS2013 Web Technology
+img_535.png	Batch 5 - CSE
+img_536.png	Data Science
+img_537.png	CSLH403
+img_538.png	23CS2049 Theory of Computation
+img_539.png	Room 204
+img_540.png	Data Science
+img_541.png	Web Technology
+img_542.png	23CS2013 Theory of Computation
+img_543.png	Room 204
+img_544.png	Data Science
+img_545.png	Database Management
+img_546.png	Batch 1
+img_547.png	CSLH006
+img_548.png	23CS2046 Data Science
+img_549.png	23CS2046 Web Technology
+img_550.png	23CS2046 Theory of Computation
+img_551.png	Batch 5 - CSE
+img_552.png	Batch 5 - CTC II
+img_553.png	23CS2046 Web Technology
+img_554.png	23CS2049 Data Science
+img_555.png	Batch 5 - CTC II
+img_556.png	Room 204
+img_557.png	Batch 5 - CTC II
+img_558.png	23CS2046 Theory of Computation
+img_559.png	Batch 5 - CSE
+img_560.png	23CS2024 Theory of Computation
+img_561.png	Room 204
+img_562.png	23CS2046 Theory of Computation
+img_563.png	CSLH006
+img_564.png	Batch 7 - Lecture Hall
+img_565.png	23CS2013 Theory of Computation
+img_566.png	Room 204
+img_567.png	Batch 5 - CSE
+img_568.png	Quantum Computing
+img_569.png	23CS2013 Data Science
+img_570.png	Batch 5 - CTC II
+img_571.png	CSLH403
+img_572.png	23CS2013 Database Management
+img_573.png	CSLH006
+img_574.png	Database Management
+img_575.png	Quantum Computing
+img_576.png	Data Science
+img_577.png	Lab 10
+img_578.png	Batch 1
+img_579.png	Room 204
+img_580.png	Batch 1
+img_581.png	CSLH006
+img_582.png	Database Management
+img_583.png	Theory of Computation
+img_584.png	Lab 10
+img_585.png	Data Science
+img_586.png	23CS2013 Database Management
+img_587.png	23CS2049 Quantum Computing
+img_588.png	Batch 5 - CTC II
+img_589.png	Data Science
+img_590.png	23CS2046 Data Science
+img_591.png	23CS2024 Quantum Computing
+img_592.png	Batch 5 - CSE
+img_593.png	Lab 10
+img_594.png	23CS2013 Quantum Computing
+img_595.png	Theory of Computation
+img_596.png	Data Science
+img_597.png	Theory of Computation
+img_598.png	23CS2013 Web Technology
+img_599.png	Theory of Computation
+img_600.png	23CS2013 Quantum Computing
+img_601.png	23CS2013 Database Management
+img_602.png	Batch 5 - CTC II
+img_603.png	CSLH403
+img_604.png	23CS2024 Theory of Computation
+img_605.png	Database Management
+img_606.png	Lab 10
+img_607.png	Batch 7 - Lecture Hall
+img_608.png	Lab 10
+img_609.png	Theory of Computation
+img_610.png	Room 204
+img_611.png	Data Science
+img_612.png	Web Technology
+img_613.png	Batch 5 - CSE
+img_614.png	23CS2013 Data Science
+img_615.png	Batch 5 - CSE
+img_616.png	Web Technology
+img_617.png	Batch 5 - CSE
+img_618.png	Theory of Computation
+img_619.png	Quantum Computing
+img_620.png	23CS2024 Theory of Computation
+img_621.png	Quantum Computing
+img_622.png	Batch 1
+img_623.png	Database Management
+img_624.png	CSLH403
+img_625.png	23CS2049 Database Management
+img_626.png	Web Technology
+img_627.png	Batch 5 - CTC II
+img_628.png	Batch 5 - CSE
+img_629.png	Batch 7 - Lecture Hall
+img_630.png	Lab 10
+img_631.png	Lab 10
+img_632.png	Room 204
+img_633.png	23CS2049 Data Science
+img_634.png	23CS2046 Data Science
+img_635.png	Quantum Computing
+img_636.png	Lab 10
+img_637.png	Batch 7 - Lecture Hall
+img_638.png	Lab 10
+img_639.png	23CS2046 Quantum Computing
+img_640.png	CSLH006
+img_641.png	Batch 5 - CTC II
+img_642.png	Data Science
+img_643.png	23CS2046 Theory of Computation
+img_644.png	CSLH403
+img_645.png	Batch 1
+img_646.png	Web Technology
+img_647.png	23CS2049 Web Technology
+img_648.png	Database Management
+img_649.png	Batch 5 - CTC II
+img_650.png	Database Management
+img_651.png	Batch 7 - Lecture Hall
+img_652.png	Database Management
+img_653.png	Quantum Computing
+img_654.png	CSLH403
+img_655.png	Batch 5 - CSE
+img_656.png	23CS2024 Theory of Computation
+img_657.png	Batch 5 - CTC II
+img_658.png	23CS2013 Web Technology
+img_659.png	Batch 5 - CSE
+img_660.png	CSLH403
+img_661.png	23CS2049 Quantum Computing
+img_662.png	23CS2049 Data Science
+img_663.png	Web Technology
+img_664.png	Lab 10
+img_665.png	23CS2046 Quantum Computing
+img_666.png	Batch 5 - CSE
+img_667.png	Batch 1
+img_668.png	23CS2013 Quantum Computing
+img_669.png	Batch 1
+img_670.png	23CS2049 Theory of Computation
+img_671.png	Batch 5 - CTC II
+img_672.png	23CS2049 Quantum Computing
+img_673.png	Batch 5 - CSE
+img_674.png	23CS2013 Web Technology
+img_675.png	23CS2024 Data Science
+img_676.png	23CS2024 Web Technology
+img_677.png	23CS2013 Quantum Computing
+img_678.png	23CS2013 Database Management
+img_679.png	Lab 10
+img_680.png	Batch 5 - CTC II
+img_681.png	CSLH403
+img_682.png	23CS2013 Data Science
+img_683.png	23CS2049 Quantum Computing
+img_684.png	Batch 5 - CSE
+img_685.png	Room 204
+img_686.png	Batch 5 - CSE
+img_687.png	23CS2046 Quantum Computing
+img_688.png	Lab 10
+img_689.png	Room 204
+img_690.png	Data Science
+img_691.png	Batch 5 - CTC II
+img_692.png	23CS2024 Quantum Computing
+img_693.png	CSLH403
+img_694.png	23CS2049 Data Science
+img_695.png	23CS2049 Database Management
+img_696.png	Quantum Computing
+img_697.png	23CS2024 Web Technology
+img_698.png	23CS2046 Database Management
+img_699.png	Web Technology
+img_700.png	Batch 5 - CSE
+img_701.png	23CS2049 Quantum Computing
+img_702.png	23CS2046 Database Management
+img_703.png	23CS2013 Web Technology
+img_704.png	Batch 5 - CTC II
+img_705.png	Web Technology
+img_706.png	23CS2013 Database Management
+img_707.png	CSLH006
+img_708.png	23CS2046 Data Science
+img_709.png	CSLH403
+img_710.png	CSLH403
+img_711.png	23CS2046 Database Management
+img_712.png	Batch 5 - CSE
+img_713.png	23CS2013 Database Management
+img_714.png	Lab 10
+img_715.png	Quantum Computing
+img_716.png	Batch 1
+img_717.png	23CS2049 Theory of Computation
+img_718.png	Batch 5 - CTC II
+img_719.png	Theory of Computation
+img_720.png	Lab 10
+img_721.png	Lab 10
+img_722.png	23CS2049 Web Technology
+img_723.png	23CS2046 Web Technology
+img_724.png	Database Management
+img_725.png	CSLH006
+img_726.png	Batch 1
+img_727.png	Theory of Computation
+img_728.png	Quantum Computing
+img_729.png	23CS2024 Quantum Computing
+img_730.png	Web Technology
+img_731.png	Room 204
+img_732.png	23CS2024 Quantum Computing
+img_733.png	23CS2046 Database Management
+img_734.png	23CS2046 Theory of Computation
+img_735.png	Batch 5 - CTC II
+img_736.png	23CS2013 Data Science
+img_737.png	Data Science
+img_738.png	Batch 5 - CTC II
+img_739.png	Data Science
+img_740.png	23CS2049 Web Technology
+img_741.png	Batch 1
+img_742.png	Batch 7 - Lecture Hall
+img_743.png	CSLH403
+img_744.png	23CS2013 Data Science
+img_745.png	Quantum Computing
+img_746.png	Batch 5 - CTC II
+img_747.png	Batch 1
+img_748.png	Room 204
+img_749.png	Batch 1
+img_750.png	Data Science
+img_751.png	Quantum Computing
+img_752.png	Web Technology
+img_753.png	CSLH403
+img_754.png	CSLH403
+img_755.png	Quantum Computing
+img_756.png	Database Management
+img_757.png	Web Technology
+img_758.png	Batch 1
+img_759.png	23CS2049 Database Management
+img_760.png	23CS2046 Data Science
+img_761.png	Quantum Computing
+img_762.png	Database Management
+img_763.png	Batch 7 - Lecture Hall
+img_764.png	Data Science
+img_765.png	Batch 5 - CSE
+img_766.png	23CS2024 Data Science
+img_767.png	Room 204
+img_768.png	Web Technology
+img_769.png	Database Management
+img_770.png	23CS2024 Web Technology
+img_771.png	Room 204
+img_772.png	Batch 5 - CSE
+img_773.png	Batch 5 - CTC II
+img_774.png	23CS2046 Theory of Computation
+img_775.png	Web Technology
+img_776.png	23CS2049 Data Science
+img_777.png	23CS2049 Database Management
+img_778.png	Theory of Computation
+img_779.png	CSLH006
+img_780.png	Batch 7 - Lecture Hall
+img_781.png	CSLH403
+img_782.png	CSLH006
+img_783.png	Database Management
+img_784.png	Batch 5 - CSE
+img_785.png	23CS2049 Web Technology
+img_786.png	23CS2024 Web Technology
+img_787.png	23CS2049 Data Science
+img_788.png	Room 204
+img_789.png	Lab 10
+img_790.png	Room 204
+img_791.png	Batch 1
+img_792.png	CSLH006
+img_793.png	Database Management
+img_794.png	Web Technology
+img_795.png	Quantum Computing
+img_796.png	Batch 1
+img_797.png	Web Technology
+img_798.png	23CS2013 Web Technology
+img_799.png	23CS2046 Quantum Computing
+img_800.png	23CS2046 Quantum Computing
+img_801.png	Lab 10
+img_802.png	Theory of Computation
+img_803.png	Quantum Computing
+img_804.png	Web Technology
+img_805.png	Batch 5 - CSE
+img_806.png	23CS2024 Theory of Computation
+img_807.png	23CS2013 Database Management
+img_808.png	Data Science
+img_809.png	Room 204
+img_810.png	Batch 1
+img_811.png	23CS2046 Quantum Computing
+img_812.png	Batch 7 - Lecture Hall
+img_813.png	Quantum Computing
+img_814.png	CSLH006
+img_815.png	23CS2049 Theory of Computation
+img_816.png	CSLH006
+img_817.png	Data Science
+img_818.png	CSLH403
+img_819.png	Web Technology
+img_820.png	Data Science
+img_821.png	CSLH006
+img_822.png	Batch 1
+img_823.png	Batch 5 - CSE
+img_824.png	23CS2046 Theory of Computation
+img_825.png	23CS2013 Theory of Computation
+img_826.png	CSLH006
+img_827.png	CSLH006
+img_828.png	Lab 10
+img_829.png	Batch 1
+img_830.png	Room 204
+img_831.png	Web Technology
+img_832.png	Batch 1
+img_833.png	23CS2046 Database Management
+img_834.png	Batch 7 - Lecture Hall
+img_835.png	23CS2049 Quantum Computing
+img_836.png	23CS2024 Web Technology
+img_837.png	23CS2046 Database Management
+img_838.png	23CS2024 Quantum Computing
+img_839.png	CSLH403
+img_840.png	Web Technology
+img_841.png	CSLH403
+img_842.png	Batch 1
+img_843.png	23CS2049 Data Science
+img_844.png	Batch 5 - CSE
+img_845.png	23CS2049 Data Science
+img_846.png	23CS2024 Quantum Computing
+img_847.png	23CS2024 Theory of Computation
+img_848.png	Data Science
+img_849.png	CSLH403
+img_850.png	23CS2024 Web Technology
+img_851.png	23CS2013 Theory of Computation
+img_852.png	CSLH403
+img_853.png	Theory of Computation
+img_854.png	Room 204
+img_855.png	Web Technology
+img_856.png	23CS2049 Theory of Computation
+img_857.png	23CS2046 Web Technology
+img_858.png	Quantum Computing
+img_859.png	Batch 7 - Lecture Hall
+img_860.png	Batch 5 - CSE
+img_861.png	Data Science
+img_862.png	CSLH006
+img_863.png	23CS2024 Data Science
+img_864.png	23CS2046 Database Management
+img_865.png	CSLH403
+img_866.png	Batch 5 - CSE
+img_867.png	Lab 10
+img_868.png	Lab 10
+img_869.png	CSLH403
+img_870.png	23CS2049 Data Science
+img_871.png	Theory of Computation
+img_872.png	Theory of Computation
+img_873.png	Data Science
+img_874.png	Batch 1
+img_875.png	Batch 5 - CSE
+img_876.png	Batch 1
+img_877.png	Room 204
+img_878.png	Lab 10
+img_879.png	23CS2046 Quantum Computing
+img_880.png	Data Science
+img_881.png	23CS2046 Quantum Computing
+img_882.png	CSLH006
+img_883.png	Batch 5 - CSE
+img_884.png	Quantum Computing
+img_885.png	23CS2013 Web Technology
+img_886.png	Lab 10
+img_887.png	23CS2046 Data Science
+img_888.png	Quantum Computing
+img_889.png	Web Technology
+img_890.png	Room 204
+img_891.png	Web Technology
+img_892.png	CSLH403
+img_893.png	23CS2046 Data Science
+img_894.png	Room 204
+img_895.png	CSLH006
+img_896.png	Batch 5 - CSE
+img_897.png	CSLH006
+img_898.png	Batch 1
+img_899.png	23CS2049 Web Technology
+img_900.png	23CS2046 Database Management
+img_901.png	Theory of Computation
+img_902.png	Batch 1
+img_903.png	Database Management
+img_904.png	CSLH403
+img_905.png	CSLH403
+img_906.png	Batch 5 - CTC II
+img_907.png	Batch 1
+img_908.png	Batch 5 - CTC II
+img_909.png	Room 204
+img_910.png	Room 204
+img_911.png	Room 204
+img_912.png	Lab 10
+img_913.png	Batch 7 - Lecture Hall
+img_914.png	23CS2024 Database Management
+img_915.png	Room 204
+img_916.png	Batch 5 - CTC II
+img_917.png	Batch 7 - Lecture Hall
+img_918.png	Batch 1
+img_919.png	Batch 7 - Lecture Hall
+img_920.png	Lab 10
+img_921.png	23CS2024 Data Science
+img_922.png	Room 204
+img_923.png	Web Technology
+img_924.png	23CS2046 Theory of Computation
+img_925.png	Quantum Computing
+img_926.png	Quantum Computing
+img_927.png	Batch 5 - CTC II
+img_928.png	Batch 1
+img_929.png	23CS2013 Database Management
+img_930.png	23CS2024 Data Science
+img_931.png	Room 204
+img_932.png	Room 204
+img_933.png	CSLH403
+img_934.png	Database Management
+img_935.png	CSLH006
+img_936.png	Batch 1
+img_937.png	Room 204
+img_938.png	Room 204
+img_939.png	Web Technology
+img_940.png	23CS2049 Quantum Computing
+img_941.png	CSLH006
+img_942.png	23CS2013 Quantum Computing
+img_943.png	23CS2046 Theory of Computation
+img_944.png	23CS2024 Data Science
+img_945.png	23CS2049 Web Technology
+img_946.png	CSLH006
+img_947.png	Quantum Computing
+img_948.png	Batch 5 - CTC II
+img_949.png	Theory of Computation
+img_950.png	23CS2046 Quantum Computing
+img_951.png	Batch 7 - Lecture Hall
+img_952.png	Room 204
+img_953.png	Batch 5 - CSE
+img_954.png	23CS2046 Database Management
+img_955.png	Batch 5 - CSE
+img_956.png	Batch 5 - CSE
+img_957.png	Theory of Computation
+img_958.png	CSLH006
+img_959.png	Theory of Computation
+img_960.png	CSLH403
+img_961.png	23CS2049 Theory of Computation
+img_962.png	CSLH403
+img_963.png	Lab 10
+img_964.png	Batch 7 - Lecture Hall
+img_965.png	Room 204
+img_966.png	Web Technology
+img_967.png	Lab 10
+img_968.png	23CS2049 Theory of Computation
+img_969.png	23CS2049 Data Science
+img_970.png	Batch 1
+img_971.png	23CS2024 Quantum Computing
+img_972.png	Batch 7 - Lecture Hall
+img_973.png	Room 204
+img_974.png	23CS2046 Quantum Computing
+img_975.png	23CS2013 Data Science
+img_976.png	Data Science
+img_977.png	23CS2049 Web Technology
+img_978.png	Quantum Computing
+img_979.png	Batch 1
+img_980.png	23CS2049 Quantum Computing
+img_981.png	Batch 5 - CSE
+img_982.png	23CS2024 Theory of Computation
+img_983.png	CSLH403
+img_984.png	23CS2024 Quantum Computing
+img_985.png	Batch 5 - CTC II
+img_986.png	Lab 10
+img_987.png	CSLH403
+img_988.png	CSLH006
+img_989.png	Room 204
+img_990.png	23CS2049 Web Technology
+img_991.png	23CS2024 Theory of Computation
+img_992.png	Batch 1
+img_993.png	Data Science
+img_994.png	Quantum Computing
+img_995.png	Web Technology
+img_996.png	Lab 10
+img_997.png	CSLH006
+img_998.png	Web Technology
+img_999.png	23CS2024 Quantum Computing
+img_1000.png	Batch 5 - CSE
+img_1001.png	Lab 10
+img_1002.png	Quantum Computing
+img_1003.png	Quantum Computing
+img_1004.png	Batch 5 - CSE
+img_1005.png	Quantum Computing
+img_1006.png	Lab 10
+img_1007.png	Batch 1
+img_1008.png	CSLH006
+img_1009.png	Lab 10
+img_1010.png	23CS2013 Theory of Computation
+img_1011.png	23CS2013 Data Science
+img_1012.png	CSLH006
+img_1013.png	Batch 7 - Lecture Hall
+img_1014.png	Theory of Computation
+img_1015.png	Batch 7 - Lecture Hall
+img_1016.png	23CS2013 Theory of Computation
+img_1017.png	Room 204
+img_1018.png	CSLH006
+img_1019.png	Batch 5 - CSE
+img_1020.png	CSLH006
+img_1021.png	CSLH006
+img_1022.png	23CS2024 Web Technology
+img_1023.png	Batch 7 - Lecture Hall
+img_1024.png	Batch 7 - Lecture Hall
+img_1025.png	CSLH006
+img_1026.png	Lab 10
+img_1027.png	23CS2046 Theory of Computation
+img_1028.png	Batch 5 - CSE
+img_1029.png	Room 204
+img_1030.png	Database Management
+img_1031.png	CSLH006
+img_1032.png	Batch 7 - Lecture Hall
+img_1033.png	23CS2046 Web Technology
+img_1034.png	Theory of Computation
+img_1035.png	23CS2046 Data Science
+img_1036.png	CSLH403
+img_1037.png	CSLH403
+img_1038.png	Theory of Computation
+img_1039.png	Database Management
+img_1040.png	CSLH403
+img_1041.png	Lab 10
+img_1042.png	Web Technology
+img_1043.png	23CS2013 Data Science
+img_1044.png	Lab 10
+img_1045.png	Batch 5 - CSE
+img_1046.png	Database Management
+img_1047.png	Data Science
+img_1048.png	Batch 1
+img_1049.png	Lab 10
+img_1050.png	Batch 5 - CSE
+img_1051.png	Theory of Computation
+img_1052.png	23CS2049 Theory of Computation
+img_1053.png	Batch 5 - CSE
+img_1054.png	Database Management
+img_1055.png	Batch 7 - Lecture Hall
+img_1056.png	Batch 7 - Lecture Hall
+img_1057.png	Batch 5 - CSE
+img_1058.png	23CS2049 Database Management
+img_1059.png	Quantum Computing
+img_1060.png	Lab 10
+img_1061.png	CSLH403
+img_1062.png	Web Technology
+img_1063.png	23CS2013 Web Technology
+img_1064.png	Database Management
+img_1065.png	CSLH006
+img_1066.png	Room 204
+img_1067.png	23CS2049 Theory of Computation
+img_1068.png	Lab 10
+img_1069.png	Batch 1
+img_1070.png	23CS2024 Quantum Computing
+img_1071.png	Batch 1
+img_1072.png	23CS2049 Database Management
+img_1073.png	CSLH006
+img_1074.png	CSLH006
+img_1075.png	Batch 1
+img_1076.png	23CS2049 Data Science
+img_1077.png	Database Management
+img_1078.png	23CS2013 Web Technology
+img_1079.png	23CS2046 Data Science
+img_1080.png	Batch 5 - CTC II
+img_1081.png	CSLH006
+img_1082.png	Data Science
+img_1083.png	Batch 7 - Lecture Hall
+img_1084.png	Web Technology
+img_1085.png	Database Management
+img_1086.png	23CS2046 Database Management
+img_1087.png	Database Management
+img_1088.png	23CS2046 Web Technology
+img_1089.png	Batch 7 - Lecture Hall
+img_1090.png	23CS2013 Data Science
+img_1091.png	23CS2049 Quantum Computing
+img_1092.png	CSLH006
+img_1093.png	23CS2049 Data Science
+img_1094.png	Database Management
+img_1095.png	Lab 10
+img_1096.png	Room 204
+img_1097.png	Lab 10
+img_1098.png	CSLH006
+img_1099.png	23CS2024 Theory of Computation
+img_1100.png	Quantum Computing
+img_1101.png	CSLH403
+img_1102.png	Theory of Computation
+img_1103.png	Lab 10
+img_1104.png	Lab 10
+img_1105.png	23CS2049 Data Science
+img_1106.png	Quantum Computing
+img_1107.png	23CS2013 Theory of Computation
+img_1108.png	Data Science
+img_1109.png	Batch 5 - CTC II
+img_1110.png	Database Management
+img_1111.png	Web Technology
+img_1112.png	23CS2049 Database Management
+img_1113.png	Batch 5 - CTC II
+img_1114.png	Batch 5 - CTC II
+img_1115.png	Quantum Computing
+img_1116.png	23CS2024 Quantum Computing
+img_1117.png	CSLH006
+img_1118.png	23CS2024 Web Technology
+img_1119.png	Batch 5 - CSE
+img_1120.png	Batch 5 - CTC II
+img_1121.png	Theory of Computation
+img_1122.png	Batch 5 - CSE
+img_1123.png	Data Science
+img_1124.png	Theory of Computation
+img_1125.png	23CS2024 Theory of Computation
+img_1126.png	23CS2046 Quantum Computing
+img_1127.png	Batch 1
+img_1128.png	23CS2024 Web Technology
+img_1129.png	Batch 5 - CSE
+img_1130.png	Quantum Computing
+img_1131.png	Data Science
+img_1132.png	Web Technology
+img_1133.png	Batch 1
+img_1134.png	Data Science
+img_1135.png	Theory of Computation
+img_1136.png	CSLH006
+img_1137.png	Web Technology
+img_1138.png	Database Management
+img_1139.png	23CS2013 Quantum Computing
+img_1140.png	CSLH006
+img_1141.png	23CS2046 Data Science
+img_1142.png	Batch 5 - CTC II
+img_1143.png	Batch 7 - Lecture Hall
+img_1144.png	23CS2049 Database Management
+img_1145.png	CSLH006
+img_1146.png	Batch 5 - CTC II
+img_1147.png	23CS2024 Theory of Computation
+img_1148.png	Room 204
+img_1149.png	Batch 1
+img_1150.png	Room 204
+img_1151.png	Batch 5 - CSE
+img_1152.png	Room 204
+img_1153.png	23CS2046 Data Science
+img_1154.png	23CS2049 Database Management
+img_1155.png	23CS2024 Data Science
+img_1156.png	Batch 7 - Lecture Hall
+img_1157.png	CSLH006
+img_1158.png	Lab 10
+img_1159.png	Batch 1
+img_1160.png	Theory of Computation
+img_1161.png	CSLH403
+img_1162.png	Database Management
+img_1163.png	Batch 5 - CSE
+img_1164.png	Batch 5 - CTC II
+img_1165.png	CSLH006
+img_1166.png	Quantum Computing
+img_1167.png	CSLH403
+img_1168.png	23CS2049 Database Management
+img_1169.png	Room 204
+img_1170.png	Batch 5 - CTC II
+img_1171.png	Batch 5 - CSE
+img_1172.png	Lab 10
+img_1173.png	Batch 5 - CSE
+img_1174.png	23CS2024 Web Technology
+img_1175.png	Lab 10
+img_1176.png	23CS2013 Quantum Computing
+img_1177.png	23CS2046 Quantum Computing
+img_1178.png	Quantum Computing
+img_1179.png	CSLH006
+img_1180.png	23CS2013 Quantum Computing
+img_1181.png	Data Science
+img_1182.png	CSLH006
+img_1183.png	CSLH403
+img_1184.png	23CS2049 Web Technology
+img_1185.png	Quantum Computing
+img_1186.png	CSLH403
+img_1187.png	Web Technology
+img_1188.png	23CS2046 Quantum Computing
+img_1189.png	Theory of Computation
+img_1190.png	Batch 7 - Lecture Hall
+img_1191.png	Quantum Computing
+img_1192.png	CSLH006
+img_1193.png	Batch 1
+img_1194.png	CSLH006
+img_1195.png	Batch 5 - CTC II
+img_1196.png	CSLH006
+img_1197.png	23CS2049 Data Science
+img_1198.png	Batch 5 - CSE
+img_1199.png	Web Technology
+img_1200.png	Batch 5 - CTC II
+img_1201.png	CSLH403
+img_1202.png	Lab 10
+img_1203.png	Batch 5 - CTC II
+img_1204.png	Batch 1
+img_1205.png	Room 204
+img_1206.png	Quantum Computing
+img_1207.png	Database Management
+img_1208.png	Batch 5 - CSE
+img_1209.png	23CS2046 Theory of Computation
+img_1210.png	Batch 5 - CSE
+img_1211.png	CSLH006
+img_1212.png	23CS2024 Quantum Computing
+img_1213.png	CSLH403
+img_1214.png	Batch 5 - CSE
+img_1215.png	Room 204
+img_1216.png	Batch 5 - CSE
+img_1217.png	Batch 5 - CTC II
+img_1218.png	Batch 5 - CSE
+img_1219.png	Batch 5 - CSE
+img_1220.png	23CS2013 Quantum Computing
+img_1221.png	Batch 7 - Lecture Hall
+img_1222.png	Batch 7 - Lecture Hall
+img_1223.png	Lab 10
+img_1224.png	23CS2024 Web Technology
+img_1225.png	23CS2049 Data Science
+img_1226.png	CSLH403
+img_1227.png	Database Management
+img_1228.png	23CS2024 Database Management
+img_1229.png	23CS2046 Quantum Computing
+img_1230.png	Web Technology
+img_1231.png	Web Technology
+img_1232.png	Theory of Computation
+img_1233.png	Lab 10
+img_1234.png	23CS2013 Database Management
+img_1235.png	23CS2024 Theory of Computation
+img_1236.png	CSLH403
+img_1237.png	Batch 5 - CSE
+img_1238.png	Batch 1
+img_1239.png	CSLH403
+img_1240.png	Lab 10
+img_1241.png	CSLH403
+img_1242.png	CSLH403
+img_1243.png	Data Science
+img_1244.png	23CS2013 Quantum Computing
+img_1245.png	Batch 5 - CSE
+img_1246.png	Theory of Computation
+img_1247.png	23CS2013 Quantum Computing
+img_1248.png	23CS2013 Quantum Computing
+img_1249.png	23CS2013 Web Technology
+img_1250.png	23CS2024 Data Science
+img_1251.png	Batch 5 - CSE
+img_1252.png	Quantum Computing
+img_1253.png	23CS2024 Data Science
+img_1254.png	23CS2024 Web Technology
+img_1255.png	23CS2049 Database Management
+img_1256.png	23CS2049 Theory of Computation
+img_1257.png	Theory of Computation
+img_1258.png	Lab 10
+img_1259.png	Batch 5 - CSE
+img_1260.png	23CS2013 Web Technology
+img_1261.png	Batch 5 - CSE
+img_1262.png	Batch 7 - Lecture Hall
+img_1263.png	Batch 7 - Lecture Hall
+img_1264.png	Room 204
+img_1265.png	Room 204
+img_1266.png	Batch 7 - Lecture Hall
+img_1267.png	Batch 5 - CSE
+img_1268.png	Batch 5 - CTC II
+img_1269.png	CSLH006
+img_1270.png	Batch 7 - Lecture Hall
+img_1271.png	23CS2013 Data Science
+img_1272.png	Theory of Computation
+img_1273.png	23CS2046 Web Technology
+img_1274.png	23CS2049 Web Technology
+img_1275.png	Batch 5 - CTC II
+img_1276.png	CSLH403
+img_1277.png	Lab 10
+img_1278.png	Data Science
+img_1279.png	23CS2049 Database Management
+img_1280.png	Quantum Computing
+img_1281.png	Web Technology
+img_1282.png	23CS2024 Web Technology
+img_1283.png	23CS2013 Data Science
+img_1284.png	Data Science
+img_1285.png	CSLH006
+img_1286.png	23CS2013 Database Management
+img_1287.png	Batch 1
+img_1288.png	23CS2049 Theory of Computation
+img_1289.png	Web Technology
+img_1290.png	Batch 5 - CTC II
+img_1291.png	23CS2013 Theory of Computation
+img_1292.png	Room 204
+img_1293.png	Room 204
+img_1294.png	CSLH006
+img_1295.png	CSLH403
+img_1296.png	Batch 5 - CSE
+img_1297.png	Batch 1
+img_1298.png	Batch 7 - Lecture Hall
+img_1299.png	Batch 5 - CTC II
+img_1300.png	Lab 10
+img_1301.png	Data Science
+img_1302.png	CSLH403
+img_1303.png	Database Management
+img_1304.png	Batch 5 - CTC II
+img_1305.png	Batch 5 - CTC II
+img_1306.png	23CS2049 Data Science
+img_1307.png	Database Management
+img_1308.png	23CS2024 Web Technology
+img_1309.png	Lab 10
+img_1310.png	Batch 7 - Lecture Hall
+img_1311.png	Room 204
+img_1312.png	23CS2013 Theory of Computation
+img_1313.png	CSLH006
+img_1314.png	23CS2049 Database Management
+img_1315.png	CSLH006
+img_1316.png	23CS2024 Database Management
+img_1317.png	Lab 10
+img_1318.png	Batch 5 - CTC II
+img_1319.png	Web Technology
+img_1320.png	Batch 1
+img_1321.png	23CS2046 Web Technology
+img_1322.png	CSLH403
+img_1323.png	23CS2024 Quantum Computing
+img_1324.png	23CS2049 Quantum Computing
+img_1325.png	Batch 5 - CTC II
+img_1326.png	Database Management
+img_1327.png	Quantum Computing
+img_1328.png	Batch 5 - CSE
+img_1329.png	Web Technology
+img_1330.png	Data Science
+img_1331.png	Batch 1
+img_1332.png	CSLH006
+img_1333.png	Lab 10
+img_1334.png	23CS2024 Quantum Computing
+img_1335.png	Web Technology
+img_1336.png	Batch 7 - Lecture Hall
+img_1337.png	Quantum Computing
+img_1338.png	CSLH006
+img_1339.png	23CS2024 Web Technology
+img_1340.png	Quantum Computing
+img_1341.png	Data Science
+img_1342.png	Web Technology
+img_1343.png	Batch 7 - Lecture Hall
+img_1344.png	23CS2046 Quantum Computing
+img_1345.png	Batch 5 - CSE
+img_1346.png	CSLH403
+img_1347.png	Lab 10
+img_1348.png	CSLH403
+img_1349.png	CSLH403
+img_1350.png	23CS2049 Quantum Computing
+img_1351.png	CSLH403
+img_1352.png	Quantum Computing
+img_1353.png	Batch 5 - CTC II
+img_1354.png	Batch 5 - CTC II
+img_1355.png	CSLH006
+img_1356.png	23CS2013 Quantum Computing
+img_1357.png	Batch 5 - CTC II
+img_1358.png	Room 204
+img_1359.png	23CS2049 Web Technology
+img_1360.png	Batch 1
+img_1361.png	Batch 7 - Lecture Hall
+img_1362.png	Theory of Computation
+img_1363.png	23CS2024 Quantum Computing
+img_1364.png	23CS2013 Database Management
+img_1365.png	23CS2024 Theory of Computation
+img_1366.png	23CS2013 Web Technology
+img_1367.png	Quantum Computing
+img_1368.png	Batch 1
+img_1369.png	Batch 5 - CSE
+img_1370.png	CSLH403
+img_1371.png	Lab 10
+img_1372.png	Room 204
+img_1373.png	Web Technology
+img_1374.png	Theory of Computation
+img_1375.png	Quantum Computing
+img_1376.png	Batch 7 - Lecture Hall
+img_1377.png	Lab 10
+img_1378.png	23CS2024 Theory of Computation
+img_1379.png	Quantum Computing
+img_1380.png	Lab 10
+img_1381.png	23CS2049 Theory of Computation
+img_1382.png	Data Science
+img_1383.png	Batch 5 - CSE
+img_1384.png	Room 204
+img_1385.png	Data Science
+img_1386.png	23CS2013 Quantum Computing
+img_1387.png	Batch 5 - CTC II
+img_1388.png	Room 204
+img_1389.png	Lab 10
+img_1390.png	23CS2049 Quantum Computing
+img_1391.png	Batch 5 - CTC II
+img_1392.png	Lab 10
+img_1393.png	23CS2013 Data Science
+img_1394.png	23CS2046 Web Technology
+img_1395.png	Batch 5 - CSE
+img_1396.png	Theory of Computation
+img_1397.png	23CS2049 Web Technology
+img_1398.png	Database Management
+img_1399.png	Lab 10
+img_1400.png	Lab 10
+img_1401.png	Batch 1
+img_1402.png	Quantum Computing
+img_1403.png	Lab 10
+img_1404.png	Database Management
+img_1405.png	Web Technology
+img_1406.png	Lab 10
+img_1407.png	23CS2046 Theory of Computation
+img_1408.png	CSLH006
+img_1409.png	CSLH403
+img_1410.png	23CS2049 Web Technology
+img_1411.png	23CS2013 Database Management
+img_1412.png	Room 204
+img_1413.png	Batch 5 - CTC II
+img_1414.png	23CS2013 Quantum Computing
+img_1415.png	23CS2024 Web Technology
+img_1416.png	Batch 5 - CTC II
+img_1417.png	Theory of Computation
+img_1418.png	23CS2013 Web Technology
+img_1419.png	23CS2024 Data Science
+img_1420.png	Lab 10
+img_1421.png	Batch 7 - Lecture Hall
+img_1422.png	Data Science
+img_1423.png	Database Management
+img_1424.png	Database Management
+img_1425.png	Room 204
+img_1426.png	Batch 7 - Lecture Hall
+img_1427.png	Batch 5 - CSE
+img_1428.png	Batch 7 - Lecture Hall
+img_1429.png	23CS2013 Data Science
+img_1430.png	Database Management
+img_1431.png	Quantum Computing
+img_1432.png	CSLH006
+img_1433.png	CSLH403
+img_1434.png	23CS2024 Theory of Computation
+img_1435.png	Room 204
+img_1436.png	23CS2046 Data Science
+img_1437.png	23CS2046 Theory of Computation
+img_1438.png	Web Technology
+img_1439.png	Database Management
+img_1440.png	Batch 5 - CTC II
+img_1441.png	Batch 5 - CSE
+img_1442.png	Lab 10
+img_1443.png	Batch 1
+img_1444.png	Web Technology
+img_1445.png	Theory of Computation
+img_1446.png	CSLH006
+img_1447.png	Quantum Computing
+img_1448.png	23CS2046 Theory of Computation
+img_1449.png	Batch 7 - Lecture Hall
+img_1450.png	23CS2046 Data Science
+img_1451.png	Batch 7 - Lecture Hall
+img_1452.png	Room 204
+img_1453.png	Batch 5 - CTC II
+img_1454.png	Batch 5 - CSE
+img_1455.png	23CS2046 Database Management
+img_1456.png	Batch 5 - CTC II
+img_1457.png	Web Technology
+img_1458.png	Room 204
+img_1459.png	23CS2024 Database Management
+img_1460.png	CSLH006
+img_1461.png	23CS2049 Web Technology
+img_1462.png	23CS2046 Quantum Computing
+img_1463.png	Lab 10
+img_1464.png	23CS2049 Quantum Computing
+img_1465.png	Batch 7 - Lecture Hall
+img_1466.png	Batch 5 - CTC II
+img_1467.png	Batch 5 - CSE
+img_1468.png	Room 204
+img_1469.png	Lab 10
+img_1470.png	Theory of Computation
+img_1471.png	Batch 1
+img_1472.png	Quantum Computing
+img_1473.png	Batch 5 - CSE
+img_1474.png	CSLH006
+img_1475.png	23CS2049 Database Management
+img_1476.png	Batch 7 - Lecture Hall
+img_1477.png	Lab 10
+img_1478.png	23CS2024 Theory of Computation
+img_1479.png	23CS2049 Web Technology
+img_1480.png	Batch 5 - CTC II
+img_1481.png	Batch 7 - Lecture Hall
+img_1482.png	23CS2013 Theory of Computation
+img_1483.png	Database Management
+img_1484.png	23CS2013 Data Science
+img_1485.png	23CS2049 Data Science
+img_1486.png	23CS2024 Theory of Computation
+img_1487.png	Batch 5 - CTC II
+img_1488.png	Data Science
+img_1489.png	Web Technology
+img_1490.png	Batch 7 - Lecture Hall
+img_1491.png	Batch 5 - CTC II
+img_1492.png	Theory of Computation
+img_1493.png	Batch 7 - Lecture Hall
+img_1494.png	Batch 5 - CTC II
+img_1495.png	Batch 5 - CTC II
+img_1496.png	23CS2013 Data Science
+img_1497.png	CSLH403
+img_1498.png	23CS2024 Data Science
+img_1499.png	Web Technology
+img_1500.png	CSLH006
+img_1501.png	Database Management
+img_1502.png	CSLH403
+img_1503.png	Batch 5 - CTC II
+img_1504.png	23CS2049 Theory of Computation
+img_1505.png	Theory of Computation
+img_1506.png	Web Technology
+img_1507.png	CSLH403
+img_1508.png	Batch 1
+img_1509.png	23CS2013 Web Technology
+img_1510.png	23CS2049 Database Management
+img_1511.png	23CS2046 Data Science
+img_1512.png	Room 204
+img_1513.png	CSLH403
+img_1514.png	23CS2013 Data Science
+img_1515.png	Batch 5 - CSE
+img_1516.png	Batch 5 - CTC II
+img_1517.png	23CS2046 Web Technology
+img_1518.png	23CS2024 Data Science
+img_1519.png	Batch 5 - CTC II
+img_1520.png	Theory of Computation
+img_1521.png	Batch 5 - CTC II
+img_1522.png	CSLH403
+img_1523.png	23CS2013 Theory of Computation
+img_1524.png	Lab 10
+img_1525.png	Database Management
+img_1526.png	Batch 5 - CSE
+img_1527.png	Web Technology
+img_1528.png	Data Science
+img_1529.png	Batch 1
+img_1530.png	Database Management
+img_1531.png	Batch 7 - Lecture Hall
+img_1532.png	CSLH403
+img_1533.png	Lab 10
+img_1534.png	Room 204
+img_1535.png	23CS2046 Theory of Computation
+img_1536.png	23CS2024 Database Management
+img_1537.png	Batch 7 - Lecture Hall
+img_1538.png	Batch 5 - CSE
+img_1539.png	CSLH006
+img_1540.png	Batch 1
+img_1541.png	CSLH006
+img_1542.png	Room 204
+img_1543.png	Batch 1
+img_1544.png	Batch 1
+img_1545.png	Batch 5 - CTC II
+img_1546.png	CSLH006
+img_1547.png	Room 204
+img_1548.png	Room 204
+img_1549.png	Batch 7 - Lecture Hall
+img_1550.png	Batch 7 - Lecture Hall
+img_1551.png	Batch 5 - CSE
+img_1552.png	Batch 5 - CTC II
+img_1553.png	Lab 10
+img_1554.png	Batch 5 - CTC II
+img_1555.png	Batch 5 - CTC II
+img_1556.png	23CS2024 Database Management
+img_1557.png	23CS2049 Data Science
+img_1558.png	Batch 5 - CSE
+img_1559.png	23CS2046 Database Management
+img_1560.png	23CS2046 Quantum Computing
+img_1561.png	Lab 10
+img_1562.png	23CS2013 Web Technology
+img_1563.png	23CS2024 Web Technology
+img_1564.png	Database Management
+img_1565.png	23CS2049 Database Management
+img_1566.png	Database Management
+img_1567.png	Batch 1
+img_1568.png	Web Technology
+img_1569.png	Batch 5 - CSE
+img_1570.png	23CS2024 Database Management
+img_1571.png	23CS2049 Web Technology
+img_1572.png	Room 204
+img_1573.png	Batch 7 - Lecture Hall
+img_1574.png	23CS2024 Data Science
+img_1575.png	23CS2046 Theory of Computation
+img_1576.png	23CS2049 Theory of Computation
+img_1577.png	23CS2049 Web Technology
+img_1578.png	Batch 5 - CTC II
+img_1579.png	23CS2046 Quantum Computing
+img_1580.png	Quantum Computing
+img_1581.png	23CS2049 Quantum Computing
+img_1582.png	Batch 5 - CSE
+img_1583.png	Batch 7 - Lecture Hall
+img_1584.png	23CS2049 Data Science
+img_1585.png	Room 204
+img_1586.png	CSLH006
+img_1587.png	23CS2049 Theory of Computation
+img_1588.png	Lab 10
+img_1589.png	23CS2049 Database Management
+img_1590.png	23CS2049 Database Management
+img_1591.png	Quantum Computing
+img_1592.png	23CS2024 Data Science
+img_1593.png	Batch 7 - Lecture Hall
+img_1594.png	Room 204
+img_1595.png	CSLH006
+img_1596.png	CSLH403
+img_1597.png	Web Technology
+img_1598.png	23CS2049 Database Management
+img_1599.png	Theory of Computation
+img_1600.png	Batch 5 - CSE
+img_1601.png	Quantum Computing
+img_1602.png	Batch 7 - Lecture Hall
+img_1603.png	23CS2013 Theory of Computation
+img_1604.png	23CS2024 Database Management
+img_1605.png	Theory of Computation
+img_1606.png	Room 204
+img_1607.png	Lab 10
+img_1608.png	23CS2024 Data Science
+img_1609.png	23CS2046 Theory of Computation
+img_1610.png	23CS2046 Database Management
+img_1611.png	Batch 7 - Lecture Hall
+img_1612.png	Data Science
+img_1613.png	23CS2024 Web Technology
+img_1614.png	Lab 10
+img_1615.png	Batch 5 - CTC II
+img_1616.png	Web Technology
+img_1617.png	Batch 1
+img_1618.png	23CS2046 Data Science
+img_1619.png	23CS2024 Database Management
+img_1620.png	Batch 5 - CSE
+img_1621.png	CSLH403
+img_1622.png	Room 204
+img_1623.png	CSLH403
+img_1624.png	23CS2049 Theory of Computation
+img_1625.png	Web Technology
+img_1626.png	23CS2049 Database Management
+img_1627.png	Room 204
+img_1628.png	Database Management
+img_1629.png	Database Management
+img_1630.png	Batch 5 - CSE
+img_1631.png	Batch 1
+img_1632.png	Batch 7 - Lecture Hall
+img_1633.png	Database Management
+img_1634.png	Batch 1
+img_1635.png	Quantum Computing
+img_1636.png	Batch 1
+img_1637.png	Batch 7 - Lecture Hall
+img_1638.png	Lab 10
+img_1639.png	23CS2046 Data Science
+img_1640.png	Batch 1
+img_1641.png	Batch 5 - CSE
+img_1642.png	Batch 5 - CTC II
+img_1643.png	23CS2046 Theory of Computation
+img_1644.png	Batch 5 - CTC II
+img_1645.png	Batch 7 - Lecture Hall
+img_1646.png	Batch 7 - Lecture Hall
+img_1647.png	Lab 10
+img_1648.png	Web Technology
+img_1649.png	Batch 5 - CTC II
+img_1650.png	Quantum Computing
+img_1651.png	Batch 7 - Lecture Hall
+img_1652.png	Batch 5 - CSE
+img_1653.png	CSLH006
+img_1654.png	23CS2049 Quantum Computing
+img_1655.png	23CS2024 Theory of Computation
+img_1656.png	23CS2013 Data Science
+img_1657.png	23CS2049 Database Management
+img_1658.png	23CS2046 Quantum Computing
+img_1659.png	Theory of Computation
+img_1660.png	23CS2024 Database Management
+img_1661.png	Theory of Computation
+img_1662.png	Batch 7 - Lecture Hall
+img_1663.png	Batch 7 - Lecture Hall
+img_1664.png	Room 204
+img_1665.png	Web Technology
+img_1666.png	23CS2049 Web Technology
+img_1667.png	Batch 5 - CTC II
+img_1668.png	Room 204
+img_1669.png	CSLH006
+img_1670.png	CSLH403
+img_1671.png	Batch 5 - CSE
+img_1672.png	23CS2024 Quantum Computing
+img_1673.png	Quantum Computing
+img_1674.png	Quantum Computing
+img_1675.png	CSLH403
+img_1676.png	Batch 1
+img_1677.png	Batch 5 - CTC II
+img_1678.png	Batch 7 - Lecture Hall
+img_1679.png	Web Technology
+img_1680.png	Database Management
+img_1681.png	Batch 5 - CTC II
+img_1682.png	Batch 1
+img_1683.png	CSLH403
+img_1684.png	23CS2049 Database Management
+img_1685.png	23CS2046 Theory of Computation
+img_1686.png	CSLH403
+img_1687.png	Data Science
+img_1688.png	Database Management
+img_1689.png	CSLH006
+img_1690.png	23CS2013 Theory of Computation
+img_1691.png	Batch 5 - CSE
+img_1692.png	Room 204
+img_1693.png	Quantum Computing
+img_1694.png	CSLH006
+img_1695.png	Theory of Computation
+img_1696.png	Room 204
+img_1697.png	Batch 5 - CSE
+img_1698.png	Batch 5 - CTC II
+img_1699.png	CSLH403
+img_1700.png	23CS2046 Data Science
+img_1701.png	Room 204
+img_1702.png	Batch 7 - Lecture Hall
+img_1703.png	Batch 7 - Lecture Hall
+img_1704.png	Database Management
+img_1705.png	Lab 10
+img_1706.png	Lab 10
+img_1707.png	Batch 5 - CTC II
+img_1708.png	Theory of Computation
+img_1709.png	CSLH006
+img_1710.png	23CS2013 Data Science
+img_1711.png	Batch 7 - Lecture Hall
+img_1712.png	23CS2046 Data Science
+img_1713.png	23CS2049 Theory of Computation
+img_1714.png	Lab 10
+img_1715.png	Lab 10
+img_1716.png	Quantum Computing
+img_1717.png	CSLH006
+img_1718.png	Data Science
+img_1719.png	Database Management
+img_1720.png	Batch 5 - CTC II
+img_1721.png	23CS2049 Data Science
+img_1722.png	Lab 10
+img_1723.png	Batch 1
+img_1724.png	Data Science
+img_1725.png	23CS2013 Theory of Computation
+img_1726.png	23CS2013 Data Science
+img_1727.png	Batch 5 - CTC II
+img_1728.png	Room 204
+img_1729.png	Batch 5 - CSE
+img_1730.png	Batch 5 - CTC II
+img_1731.png	CSLH006
+img_1732.png	Room 204
+img_1733.png	Lab 10
+img_1734.png	Web Technology
+img_1735.png	Batch 1
+img_1736.png	Batch 5 - CSE
+img_1737.png	CSLH006
+img_1738.png	Room 204
+img_1739.png	Database Management
+img_1740.png	Lab 10
+img_1741.png	23CS2024 Data Science
+img_1742.png	Batch 5 - CTC II
+img_1743.png	Quantum Computing
+img_1744.png	Batch 5 - CTC II
+img_1745.png	23CS2046 Database Management
+img_1746.png	Database Management
+img_1747.png	Lab 10
+img_1748.png	Batch 7 - Lecture Hall
+img_1749.png	Batch 5 - CTC II
+img_1750.png	Theory of Computation
+img_1751.png	Batch 5 - CSE
+img_1752.png	Database Management
+img_1753.png	23CS2046 Theory of Computation
+img_1754.png	Lab 10
+img_1755.png	Quantum Computing
+img_1756.png	23CS2024 Database Management
+img_1757.png	Database Management
+img_1758.png	23CS2046 Web Technology
+img_1759.png	Theory of Computation
+img_1760.png	Batch 5 - CTC II
+img_1761.png	Batch 7 - Lecture Hall
+img_1762.png	Data Science
+img_1763.png	CSLH006
+img_1764.png	23CS2024 Data Science
+img_1765.png	23CS2046 Quantum Computing
+img_1766.png	Batch 1
+img_1767.png	23CS2024 Theory of Computation
+img_1768.png	Batch 5 - CTC II
+img_1769.png	CSLH403
+img_1770.png	Theory of Computation
+img_1771.png	Batch 1
+img_1772.png	Batch 5 - CSE
+img_1773.png	Batch 1
+img_1774.png	Lab 10
+img_1775.png	Batch 1
+img_1776.png	23CS2046 Database Management
+img_1777.png	Web Technology
+img_1778.png	Batch 5 - CTC II
+img_1779.png	CSLH403
+img_1780.png	Batch 5 - CSE
+img_1781.png	Theory of Computation
+img_1782.png	Batch 1
+img_1783.png	23CS2046 Quantum Computing
+img_1784.png	Batch 5 - CSE
+img_1785.png	23CS2049 Theory of Computation
+img_1786.png	CSLH403
+img_1787.png	Theory of Computation
+img_1788.png	Data Science
+img_1789.png	23CS2049 Data Science
+img_1790.png	23CS2046 Theory of Computation
+img_1791.png	23CS2024 Theory of Computation
+img_1792.png	Batch 1
+img_1793.png	Room 204
+img_1794.png	CSLH006
+img_1795.png	Batch 7 - Lecture Hall
+img_1796.png	Data Science
+img_1797.png	CSLH006
+img_1798.png	23CS2046 Data Science
+img_1799.png	23CS2049 Theory of Computation
+img_1800.png	Theory of Computation
+img_1801.png	23CS2013 Quantum Computing
+img_1802.png	CSLH006
+img_1803.png	23CS2046 Quantum Computing
+img_1804.png	Batch 5 - CTC II
+img_1805.png	Room 204
+img_1806.png	Batch 5 - CTC II
+img_1807.png	Quantum Computing
+img_1808.png	Room 204
+img_1809.png	Database Management
+img_1810.png	Database Management
+img_1811.png	Quantum Computing
+img_1812.png	23CS2049 Theory of Computation
+img_1813.png	Batch 5 - CTC II
+img_1814.png	Lab 10
+img_1815.png	Database Management
+img_1816.png	23CS2046 Web Technology
+img_1817.png	CSLH403
+img_1818.png	CSLH403
+img_1819.png	Lab 10
+img_1820.png	Database Management
+img_1821.png	23CS2046 Web Technology
+img_1822.png	Lab 10
+img_1823.png	Database Management
+img_1824.png	CSLH006
+img_1825.png	Theory of Computation
+img_1826.png	23CS2049 Theory of Computation
+img_1827.png	CSLH403
+img_1828.png	CSLH403
+img_1829.png	Data Science
+img_1830.png	Lab 10
+img_1831.png	Batch 5 - CSE
+img_1832.png	Lab 10
+img_1833.png	23CS2024 Quantum Computing
+img_1834.png	Batch 5 - CTC II
+img_1835.png	Batch 5 - CTC II
+img_1836.png	Batch 5 - CSE
+img_1837.png	Batch 1
+img_1838.png	23CS2049 Quantum Computing
+img_1839.png	Database Management
+img_1840.png	Data Science
+img_1841.png	23CS2049 Database Management
+img_1842.png	Batch 5 - CSE
+img_1843.png	CSLH403
+img_1844.png	23CS2046 Theory of Computation
+img_1845.png	23CS2013 Database Management
+img_1846.png	23CS2046 Data Science
+img_1847.png	Database Management
+img_1848.png	CSLH403
+img_1849.png	23CS2013 Web Technology
+img_1850.png	Database Management
+img_1851.png	Lab 10
+img_1852.png	Theory of Computation
+img_1853.png	Database Management
+img_1854.png	23CS2049 Web Technology
+img_1855.png	Batch 7 - Lecture Hall
+img_1856.png	23CS2013 Data Science
+img_1857.png	Batch 5 - CSE
+img_1858.png	Batch 5 - CTC II
+img_1859.png	CSLH006
+img_1860.png	CSLH403
+img_1861.png	Database Management
+img_1862.png	Batch 5 - CSE
+img_1863.png	Quantum Computing
+img_1864.png	Web Technology
+img_1865.png	Quantum Computing
+img_1866.png	Batch 5 - CTC II
+img_1867.png	23CS2046 Data Science
+img_1868.png	Lab 10
+img_1869.png	23CS2046 Theory of Computation
+img_1870.png	Lab 10
+img_1871.png	Database Management
+img_1872.png	Web Technology
+img_1873.png	Room 204
+img_1874.png	23CS2049 Quantum Computing
+img_1875.png	Data Science
+img_1876.png	Data Science
+img_1877.png	Batch 5 - CSE
+img_1878.png	Batch 5 - CTC II
+img_1879.png	Lab 10
+img_1880.png	CSLH006
+img_1881.png	23CS2024 Database Management
+img_1882.png	Batch 5 - CSE
+img_1883.png	Batch 1
+img_1884.png	CSLH006
+img_1885.png	Theory of Computation
+img_1886.png	Data Science
+img_1887.png	Theory of Computation
+img_1888.png	Room 204
+img_1889.png	23CS2046 Theory of Computation
+img_1890.png	Theory of Computation
+img_1891.png	23CS2024 Theory of Computation
+img_1892.png	23CS2013 Theory of Computation
+img_1893.png	Batch 5 - CSE
+img_1894.png	Batch 1
+img_1895.png	CSLH006
+img_1896.png	Database Management
+img_1897.png	CSLH006
+img_1898.png	23CS2049 Web Technology
+img_1899.png	Batch 1
+img_1900.png	23CS2049 Data Science
+img_1901.png	Web Technology
+img_1902.png	Database Management
+img_1903.png	Batch 5 - CSE
+img_1904.png	Room 204
+img_1905.png	Data Science
+img_1906.png	Batch 5 - CSE
+img_1907.png	Theory of Computation
+img_1908.png	Web Technology
+img_1909.png	CSLH006
+img_1910.png	Web Technology
+img_1911.png	Batch 5 - CSE
+img_1912.png	Batch 7 - Lecture Hall
+img_1913.png	CSLH006
+img_1914.png	Web Technology
+img_1915.png	Batch 7 - Lecture Hall
+img_1916.png	Database Management
+img_1917.png	Lab 10
+img_1918.png	Batch 5 - CTC II
+img_1919.png	Theory of Computation
+img_1920.png	Database Management
+img_1921.png	23CS2013 Theory of Computation
+img_1922.png	CSLH006
+img_1923.png	Quantum Computing
+img_1924.png	CSLH006
+img_1925.png	Database Management
+img_1926.png	Room 204
+img_1927.png	Database Management
+img_1928.png	23CS2024 Database Management
+img_1929.png	Quantum Computing
+img_1930.png	23CS2046 Database Management
+img_1931.png	Quantum Computing
+img_1932.png	Lab 10
+img_1933.png	Room 204
+img_1934.png	23CS2049 Web Technology
+img_1935.png	23CS2046 Database Management
+img_1936.png	Batch 5 - CSE
+img_1937.png	CSLH403
+img_1938.png	Quantum Computing
+img_1939.png	23CS2024 Data Science
+img_1940.png	Quantum Computing
+img_1941.png	23CS2024 Data Science
+img_1942.png	23CS2024 Theory of Computation
+img_1943.png	CSLH006
+img_1944.png	CSLH006
+img_1945.png	Batch 5 - CTC II
+img_1946.png	Batch 1
+img_1947.png	CSLH403
+img_1948.png	Batch 7 - Lecture Hall
+img_1949.png	CSLH403
+img_1950.png	23CS2046 Data Science
+img_1951.png	Database Management
+img_1952.png	Database Management
+img_1953.png	Batch 5 - CSE
+img_1954.png	Batch 5 - CTC II
+img_1955.png	Lab 10
+img_1956.png	Room 204
+img_1957.png	Room 204
+img_1958.png	CSLH403
+img_1959.png	Lab 10
+img_1960.png	Quantum Computing
+img_1961.png	Data Science
+img_1962.png	Room 204
+img_1963.png	23CS2013 Quantum Computing
+img_1964.png	23CS2046 Data Science
+img_1965.png	Batch 5 - CTC II
+img_1966.png	CSLH403
+img_1967.png	CSLH006
+img_1968.png	Batch 1
+img_1969.png	Web Technology
+img_1970.png	Data Science
+img_1971.png	Web Technology
+img_1972.png	Room 204
+img_1973.png	Database Management
+img_1974.png	CSLH403
+img_1975.png	Theory of Computation
+img_1976.png	Batch 5 - CTC II
+img_1977.png	CSLH403
+img_1978.png	23CS2046 Theory of Computation
+img_1979.png	Batch 1
+img_1980.png	Room 204
+img_1981.png	Batch 5 - CSE
+img_1982.png	Batch 1
+img_1983.png	Batch 5 - CTC II
+img_1984.png	Lab 10
+img_1985.png	Room 204
+img_1986.png	23CS2013 Theory of Computation
+img_1987.png	Database Management
+img_1988.png	Room 204
+img_1989.png	Database Management
+img_1990.png	23CS2046 Quantum Computing
+img_1991.png	Data Science
+img_1992.png	Lab 10
+img_1993.png	Web Technology
+img_1994.png	Batch 5 - CTC II
+img_1995.png	Batch 5 - CTC II
+img_1996.png	CSLH403
+img_1997.png	23CS2049 Database Management
+img_1998.png	Quantum Computing
+img_1999.png	Batch 1
+img_2000.png	Batch 1
+img_2001.png	Quantum Computing
+img_2002.png	Batch 5 - CSE
+img_2003.png	Batch 7 - Lecture Hall
+img_2004.png	23CS2013 Data Science
+img_2005.png	Theory of Computation
+img_2006.png	23CS2013 Quantum Computing
+img_2007.png	Batch 5 - CSE
+img_2008.png	23CS2013 Theory of Computation
+img_2009.png	Data Science
+img_2010.png	23CS2013 Database Management
+img_2011.png	23CS2013 Data Science
+img_2012.png	Batch 7 - Lecture Hall
+img_2013.png	Batch 5 - CSE
+img_2014.png	Room 204
+img_2015.png	Web Technology
+img_2016.png	Web Technology
+img_2017.png	23CS2049 Data Science
+img_2018.png	23CS2049 Web Technology
+img_2019.png	Web Technology
+img_2020.png	Batch 5 - CSE
+img_2021.png	Batch 5 - CTC II
+img_2022.png	CSLH006
+img_2023.png	23CS2024 Data Science
+img_2024.png	Batch 5 - CTC II
+img_2025.png	Batch 5 - CTC II
+img_2026.png	23CS2024 Theory of Computation
+img_2027.png	23CS2013 Quantum Computing
+img_2028.png	Batch 1
+img_2029.png	Lab 10
+img_2030.png	Data Science
+img_2031.png	Theory of Computation
+img_2032.png	Batch 5 - CSE
+img_2033.png	Theory of Computation
+img_2034.png	Data Science
+img_2035.png	23CS2046 Data Science
+img_2036.png	23CS2013 Database Management
+img_2037.png	23CS2049 Quantum Computing
+img_2038.png	23CS2013 Web Technology
+img_2039.png	Lab 10
+img_2040.png	Quantum Computing
+img_2041.png	23CS2049 Web Technology
+img_2042.png	23CS2049 Database Management
+img_2043.png	Batch 5 - CSE
+img_2044.png	Data Science
+img_2045.png	Batch 7 - Lecture Hall
+img_2046.png	23CS2024 Quantum Computing
+img_2047.png	CSLH403
+img_2048.png	Theory of Computation
+img_2049.png	23CS2024 Database Management
+img_2050.png	CSLH006
+img_2051.png	23CS2049 Web Technology
+img_2052.png	Data Science
+img_2053.png	Lab 10
+img_2054.png	Batch 5 - CTC II
+img_2055.png	Web Technology
+img_2056.png	Batch 5 - CSE
+img_2057.png	Batch 7 - Lecture Hall
+img_2058.png	CSLH006
+img_2059.png	23CS2049 Web Technology
+img_2060.png	Batch 5 - CTC II
+img_2061.png	Data Science
+img_2062.png	Web Technology
+img_2063.png	Database Management
+img_2064.png	CSLH006
+img_2065.png	23CS2013 Web Technology
+img_2066.png	23CS2013 Theory of Computation
+img_2067.png	Web Technology
+img_2068.png	Room 204
+img_2069.png	CSLH403
+img_2070.png	23CS2049 Quantum Computing
+img_2071.png	Batch 5 - CTC II
+img_2072.png	Batch 7 - Lecture Hall
+img_2073.png	Room 204
+img_2074.png	Quantum Computing
+img_2075.png	Quantum Computing
+img_2076.png	Batch 5 - CSE
+img_2077.png	Lab 10
+img_2078.png	Batch 5 - CSE
+img_2079.png	Batch 5 - CTC II
+img_2080.png	23CS2024 Database Management
+img_2081.png	Batch 5 - CTC II
+img_2082.png	Room 204
+img_2083.png	23CS2024 Data Science
+img_2084.png	Quantum Computing
+img_2085.png	Batch 5 - CTC II
+img_2086.png	CSLH403
+img_2087.png	23CS2013 Database Management
+img_2088.png	23CS2049 Web Technology
+img_2089.png	Batch 5 - CSE
+img_2090.png	Lab 10
+img_2091.png	CSLH006
+img_2092.png	Room 204
+img_2093.png	Batch 5 - CTC II
+img_2094.png	Room 204
+img_2095.png	Batch 1
+img_2096.png	Batch 5 - CSE
+img_2097.png	Batch 5 - CTC II
+img_2098.png	23CS2046 Database Management
+img_2099.png	CSLH403
+img_2100.png	Batch 5 - CTC II
+img_2101.png	23CS2024 Database Management
+img_2102.png	Theory of Computation
+img_2103.png	Batch 1
+img_2104.png	Theory of Computation
+img_2105.png	CSLH006
+img_2106.png	CSLH006
+img_2107.png	Batch 5 - CSE
+img_2108.png	Data Science
+img_2109.png	Batch 5 - CSE
+img_2110.png	Data Science
+img_2111.png	Batch 1
+img_2112.png	23CS2049 Quantum Computing
+img_2113.png	CSLH006
+img_2114.png	Batch 5 - CSE
+img_2115.png	Room 204
+img_2116.png	Web Technology
+img_2117.png	Batch 5 - CTC II
+img_2118.png	Batch 1
+img_2119.png	Batch 7 - Lecture Hall
+img_2120.png	Room 204
+img_2121.png	Room 204
+img_2122.png	23CS2046 Database Management
+img_2123.png	CSLH006
+img_2124.png	23CS2049 Theory of Computation
+img_2125.png	23CS2046 Theory of Computation
+img_2126.png	Batch 7 - Lecture Hall
+img_2127.png	Room 204
+img_2128.png	Batch 5 - CTC II
+img_2129.png	Room 204
+img_2130.png	Batch 7 - Lecture Hall
+img_2131.png	23CS2024 Quantum Computing
+img_2132.png	Web Technology
+img_2133.png	Batch 5 - CTC II
+img_2134.png	Batch 5 - CSE
+img_2135.png	Batch 1
+img_2136.png	Batch 1
+img_2137.png	23CS2046 Web Technology
+img_2138.png	Batch 5 - CTC II
+img_2139.png	Room 204
+img_2140.png	Batch 5 - CTC II
+img_2141.png	23CS2024 Data Science
+img_2142.png	Batch 5 - CSE
+img_2143.png	23CS2024 Data Science
+img_2144.png	Data Science
+img_2145.png	Theory of Computation
+img_2146.png	Web Technology
+img_2147.png	23CS2024 Database Management
+img_2148.png	23CS2024 Data Science
+img_2149.png	CSLH006
+img_2150.png	Theory of Computation
+img_2151.png	CSLH403
+img_2152.png	Theory of Computation
+img_2153.png	Theory of Computation
+img_2154.png	23CS2013 Database Management
+img_2155.png	CSLH006
+img_2156.png	Batch 5 - CTC II
+img_2157.png	Web Technology
+img_2158.png	Batch 5 - CSE
+img_2159.png	Web Technology
+img_2160.png	Room 204
+img_2161.png	Batch 1
+img_2162.png	CSLH006
+img_2163.png	Batch 5 - CTC II
+img_2164.png	Batch 1
+img_2165.png	Quantum Computing
+img_2166.png	Web Technology
+img_2167.png	Database Management
+img_2168.png	Batch 5 - CTC II
+img_2169.png	Batch 5 - CSE
+img_2170.png	Web Technology
+img_2171.png	Batch 7 - Lecture Hall
+img_2172.png	Batch 5 - CSE
+img_2173.png	23CS2024 Database Management
+img_2174.png	Web Technology
+img_2175.png	Theory of Computation
+img_2176.png	23CS2013 Data Science
+img_2177.png	Data Science
+img_2178.png	Lab 10
+img_2179.png	23CS2013 Data Science
+img_2180.png	Theory of Computation
+img_2181.png	CSLH006
+img_2182.png	Quantum Computing
+img_2183.png	23CS2049 Database Management
+img_2184.png	CSLH403
+img_2185.png	23CS2024 Quantum Computing
+img_2186.png	Data Science
+img_2187.png	Quantum Computing
+img_2188.png	Data Science
+img_2189.png	CSLH006
+img_2190.png	23CS2046 Quantum Computing
+img_2191.png	Batch 7 - Lecture Hall
+img_2192.png	Lab 10
+img_2193.png	Room 204
+img_2194.png	CSLH403
+img_2195.png	Web Technology
+img_2196.png	Lab 10
+img_2197.png	Lab 10
+img_2198.png	Batch 1
+img_2199.png	Room 204
+img_2200.png	Data Science
+img_2201.png	Batch 1
+img_2202.png	Batch 5 - CSE
+img_2203.png	CSLH403
+img_2204.png	Database Management
+img_2205.png	Database Management
+img_2206.png	CSLH403
+img_2207.png	Theory of Computation
+img_2208.png	23CS2046 Theory of Computation
+img_2209.png	Batch 5 - CTC II
+img_2210.png	Quantum Computing
+img_2211.png	23CS2013 Theory of Computation
+img_2212.png	23CS2024 Web Technology
+img_2213.png	Batch 1
+img_2214.png	23CS2046 Web Technology
+img_2215.png	Quantum Computing
+img_2216.png	23CS2024 Web Technology
+img_2217.png	Data Science
+img_2218.png	CSLH006
+img_2219.png	Room 204
+img_2220.png	23CS2046 Web Technology
+img_2221.png	Batch 7 - Lecture Hall
+img_2222.png	Room 204
+img_2223.png	Room 204
+img_2224.png	CSLH403
+img_2225.png	Data Science
+img_2226.png	Lab 10
+img_2227.png	Database Management
+img_2228.png	Database Management
+img_2229.png	Data Science
+img_2230.png	23CS2049 Web Technology
+img_2231.png	Theory of Computation
+img_2232.png	Batch 1
+img_2233.png	Lab 10
+img_2234.png	Lab 10
+img_2235.png	Batch 5 - CSE
+img_2236.png	23CS2049 Quantum Computing
+img_2237.png	Theory of Computation
+img_2238.png	Batch 7 - Lecture Hall
+img_2239.png	Batch 7 - Lecture Hall
+img_2240.png	Quantum Computing
+img_2241.png	23CS2046 Database Management
+img_2242.png	CSLH006
+img_2243.png	23CS2024 Theory of Computation
+img_2244.png	Batch 5 - CSE
+img_2245.png	Room 204
+img_2246.png	Theory of Computation
+img_2247.png	23CS2049 Quantum Computing
+img_2248.png	Room 204
+img_2249.png	Batch 5 - CTC II
+img_2250.png	23CS2049 Database Management
+img_2251.png	23CS2024 Data Science
+img_2252.png	Theory of Computation
+img_2253.png	Batch 5 - CTC II
+img_2254.png	Room 204
+img_2255.png	Lab 10
+img_2256.png	23CS2013 Data Science
+img_2257.png	Batch 5 - CSE
+img_2258.png	Room 204
+img_2259.png	Room 204
+img_2260.png	Room 204
+img_2261.png	CSLH403
+img_2262.png	Lab 10
+img_2263.png	Data Science
+img_2264.png	23CS2013 Quantum Computing
+img_2265.png	Lab 10
+img_2266.png	Lab 10
+img_2267.png	Quantum Computing
+img_2268.png	Batch 5 - CSE
+img_2269.png	Quantum Computing
+img_2270.png	Batch 5 - CTC II
+img_2271.png	Batch 5 - CTC II
+img_2272.png	Room 204
+img_2273.png	Lab 10
+img_2274.png	23CS2049 Data Science
+img_2275.png	23CS2024 Quantum Computing
+img_2276.png	Batch 5 - CTC II
+img_2277.png	23CS2013 Database Management
+img_2278.png	Batch 5 - CTC II
+img_2279.png	Web Technology
+img_2280.png	Batch 5 - CTC II
+img_2281.png	23CS2024 Data Science
+img_2282.png	Room 204
+img_2283.png	23CS2024 Quantum Computing
+img_2284.png	Batch 1
+img_2285.png	CSLH006
+img_2286.png	CSLH006
+img_2287.png	Database Management
+img_2288.png	23CS2024 Database Management
+img_2289.png	23CS2024 Theory of Computation
+img_2290.png	Theory of Computation
+img_2291.png	23CS2046 Quantum Computing
+img_2292.png	Theory of Computation
+img_2293.png	23CS2049 Quantum Computing
+img_2294.png	Web Technology
+img_2295.png	CSLH403
+img_2296.png	Web Technology
+img_2297.png	23CS2024 Theory of Computation
+img_2298.png	Batch 5 - CSE
+img_2299.png	CSLH403
+img_2300.png	Theory of Computation
+img_2301.png	23CS2024 Database Management
+img_2302.png	23CS2024 Database Management
+img_2303.png	Theory of Computation
+img_2304.png	Data Science
+img_2305.png	Batch 7 - Lecture Hall
+img_2306.png	23CS2046 Web Technology
+img_2307.png	Theory of Computation
+img_2308.png	Batch 5 - CTC II
+img_2309.png	Batch 5 - CSE
+img_2310.png	Data Science
+img_2311.png	CSLH006
+img_2312.png	Theory of Computation
+img_2313.png	Batch 7 - Lecture Hall
+img_2314.png	23CS2013 Database Management
+img_2315.png	Batch 7 - Lecture Hall
+img_2316.png	Lab 10
+img_2317.png	Quantum Computing
+img_2318.png	Data Science
+img_2319.png	Data Science
+img_2320.png	Database Management
+img_2321.png	Quantum Computing
+img_2322.png	Room 204
+img_2323.png	Database Management
+img_2324.png	Theory of Computation
+img_2325.png	Theory of Computation
+img_2326.png	Room 204
+img_2327.png	Room 204
+img_2328.png	Room 204
+img_2329.png	CSLH403
+img_2330.png	Batch 5 - CTC II
+img_2331.png	23CS2024 Quantum Computing
+img_2332.png	Batch 7 - Lecture Hall
+img_2333.png	Batch 5 - CTC II
+img_2334.png	CSLH403
+img_2335.png	CSLH403
+img_2336.png	CSLH403
+img_2337.png	Batch 5 - CSE
+img_2338.png	Web Technology
+img_2339.png	Batch 5 - CSE
+img_2340.png	23CS2024 Web Technology
+img_2341.png	23CS2046 Theory of Computation
+img_2342.png	Theory of Computation
+img_2343.png	CSLH403
+img_2344.png	Batch 1
+img_2345.png	Batch 5 - CSE
+img_2346.png	Batch 5 - CTC II
+img_2347.png	Data Science
+img_2348.png	CSLH006
+img_2349.png	CSLH006
+img_2350.png	Data Science
+img_2351.png	Room 204
+img_2352.png	Batch 5 - CTC II
+img_2353.png	CSLH403
+img_2354.png	Batch 5 - CSE
+img_2355.png	Web Technology
+img_2356.png	Theory of Computation
+img_2357.png	23CS2013 Database Management
+img_2358.png	Web Technology
+img_2359.png	CSLH403
+img_2360.png	23CS2046 Theory of Computation
+img_2361.png	23CS2024 Data Science
+img_2362.png	Database Management
+img_2363.png	Batch 1
+img_2364.png	Web Technology
+img_2365.png	CSLH006
+img_2366.png	Room 204
+img_2367.png	Quantum Computing
+img_2368.png	Quantum Computing
+img_2369.png	Lab 10
+img_2370.png	Batch 5 - CSE
+img_2371.png	23CS2013 Theory of Computation
+img_2372.png	CSLH006
+img_2373.png	CSLH006
+img_2374.png	23CS2013 Data Science
+img_2375.png	23CS2046 Database Management
+img_2376.png	CSLH403
+img_2377.png	Theory of Computation
+img_2378.png	23CS2024 Data Science
+img_2379.png	Batch 5 - CSE
+img_2380.png	Quantum Computing
+img_2381.png	23CS2049 Web Technology
+img_2382.png	Room 204
+img_2383.png	23CS2024 Data Science
+img_2384.png	CSLH006
+img_2385.png	CSLH006
+img_2386.png	23CS2046 Theory of Computation
+img_2387.png	Theory of Computation
+img_2388.png	Theory of Computation
+img_2389.png	23CS2013 Quantum Computing
+img_2390.png	23CS2024 Theory of Computation
+img_2391.png	23CS2013 Data Science
+img_2392.png	CSLH006
+img_2393.png	CSLH006
+img_2394.png	23CS2013 Web Technology
+img_2395.png	23CS2046 Theory of Computation
+img_2396.png	Data Science
+img_2397.png	Lab 10
+img_2398.png	Batch 5 - CTC II
+img_2399.png	23CS2024 Data Science
+img_2400.png	CSLH403
+img_2401.png	CSLH006
+img_2402.png	Data Science
+img_2403.png	23CS2049 Data Science
+img_2404.png	Room 204
+img_2405.png	CSLH006
+img_2406.png	23CS2013 Database Management
+img_2407.png	Room 204
+img_2408.png	Batch 7 - Lecture Hall
+img_2409.png	Theory of Computation
+img_2410.png	Quantum Computing
+img_2411.png	Database Management
+img_2412.png	Lab 10
+img_2413.png	Web Technology
+img_2414.png	CSLH403
+img_2415.png	Batch 1
+img_2416.png	Lab 10
+img_2417.png	Batch 5 - CSE
+img_2418.png	Theory of Computation
+img_2419.png	CSLH403
+img_2420.png	Batch 7 - Lecture Hall
+img_2421.png	23CS2046 Theory of Computation
+img_2422.png	23CS2013 Theory of Computation
+img_2423.png	Database Management
+img_2424.png	Batch 5 - CTC II
+img_2425.png	23CS2049 Quantum Computing
+img_2426.png	Theory of Computation
+img_2427.png	Batch 5 - CSE
+img_2428.png	Web Technology
+img_2429.png	Database Management
+img_2430.png	Batch 5 - CSE
+img_2431.png	CSLH006
+img_2432.png	Batch 1
+img_2433.png	Theory of Computation
+img_2434.png	Batch 5 - CSE
+img_2435.png	Lab 10
+img_2436.png	Batch 5 - CTC II
+img_2437.png	23CS2024 Web Technology
+img_2438.png	23CS2046 Database Management
+img_2439.png	CSLH403
+img_2440.png	Batch 5 - CSE
+img_2441.png	Batch 5 - CSE
+img_2442.png	CSLH006
+img_2443.png	CSLH403
+img_2444.png	Room 204
+img_2445.png	Theory of Computation
+img_2446.png	Batch 5 - CTC II
+img_2447.png	23CS2049 Web Technology
+img_2448.png	23CS2046 Quantum Computing
+img_2449.png	CSLH403
+img_2450.png	23CS2024 Database Management
+img_2451.png	Room 204
+img_2452.png	23CS2024 Theory of Computation
+img_2453.png	Batch 7 - Lecture Hall
+img_2454.png	Batch 5 - CSE
+img_2455.png	23CS2046 Data Science
+img_2456.png	Room 204
+img_2457.png	CSLH006
+img_2458.png	Batch 5 - CSE
+img_2459.png	Lab 10
+img_2460.png	Batch 5 - CSE
+img_2461.png	Batch 1
+img_2462.png	23CS2013 Theory of Computation
+img_2463.png	Batch 5 - CTC II
+img_2464.png	Batch 7 - Lecture Hall
+img_2465.png	Batch 5 - CTC II
+img_2466.png	Database Management
+img_2467.png	Batch 7 - Lecture Hall
+img_2468.png	Web Technology
+img_2469.png	23CS2046 Data Science
+img_2470.png	Data Science
+img_2471.png	Batch 5 - CTC II
+img_2472.png	Room 204
+img_2473.png	Room 204
+img_2474.png	23CS2024 Database Management
+img_2475.png	23CS2046 Database Management
+img_2476.png	Theory of Computation
+img_2477.png	Batch 1
+img_2478.png	Database Management
+img_2479.png	CSLH006
+img_2480.png	Batch 5 - CSE
+img_2481.png	23CS2013 Quantum Computing
+img_2482.png	23CS2049 Theory of Computation
+img_2483.png	Lab 10
+img_2484.png	Theory of Computation
+img_2485.png	Batch 7 - Lecture Hall
+img_2486.png	23CS2049 Quantum Computing
+img_2487.png	Data Science
+img_2488.png	23CS2024 Data Science
+img_2489.png	Room 204
+img_2490.png	CSLH006
+img_2491.png	Quantum Computing
+img_2492.png	Batch 7 - Lecture Hall
+img_2493.png	23CS2046 Data Science
+img_2494.png	Theory of Computation
+img_2495.png	Quantum Computing
+img_2496.png	Room 204
+img_2497.png	Batch 5 - CSE
+img_2498.png	Quantum Computing
+img_2499.png	Database Management
+img_2500.png	23CS2049 Data Science
+img_2501.png	Batch 5 - CTC II
+img_2502.png	23CS2049 Theory of Computation
+img_2503.png	Database Management
+img_2504.png	Theory of Computation
+img_2505.png	Database Management
+img_2506.png	23CS2046 Data Science
+img_2507.png	Batch 5 - CSE
+img_2508.png	23CS2049 Data Science
+img_2509.png	23CS2024 Quantum Computing
+img_2510.png	Room 204
+img_2511.png	Web Technology
+img_2512.png	23CS2049 Data Science
+img_2513.png	CSLH403
+img_2514.png	Web Technology
+img_2515.png	Batch 7 - Lecture Hall
+img_2516.png	Batch 5 - CTC II
+img_2517.png	CSLH006
+img_2518.png	Room 204
+img_2519.png	Batch 5 - CSE
+img_2520.png	23CS2046 Quantum Computing
+img_2521.png	CSLH403
+img_2522.png	Lab 10
+img_2523.png	Database Management
+img_2524.png	Batch 5 - CTC II
+img_2525.png	Web Technology
+img_2526.png	Lab 10
+img_2527.png	23CS2013 Data Science
+img_2528.png	Data Science
+img_2529.png	Lab 10
+img_2530.png	Web Technology
+img_2531.png	Batch 7 - Lecture Hall
+img_2532.png	Batch 5 - CTC II
+img_2533.png	Batch 7 - Lecture Hall
+img_2534.png	23CS2013 Web Technology
+img_2535.png	Batch 1
+img_2536.png	CSLH006
+img_2537.png	Room 204
+img_2538.png	CSLH006
+img_2539.png	CSLH006
+img_2540.png	Database Management
+img_2541.png	Lab 10
+img_2542.png	Batch 5 - CTC II
+img_2543.png	CSLH006
+img_2544.png	Theory of Computation
+img_2545.png	Data Science
+img_2546.png	CSLH403
+img_2547.png	Room 204
+img_2548.png	Batch 7 - Lecture Hall
+img_2549.png	Quantum Computing
+img_2550.png	Database Management
+img_2551.png	Database Management
+img_2552.png	23CS2049 Quantum Computing
+img_2553.png	Batch 5 - CTC II
+img_2554.png	Room 204
+img_2555.png	23CS2013 Data Science
+img_2556.png	23CS2024 Theory of Computation
+img_2557.png	Theory of Computation
+img_2558.png	Room 204
+img_2559.png	Lab 10
+img_2560.png	23CS2046 Data Science
+img_2561.png	Quantum Computing
+img_2562.png	Batch 5 - CTC II
+img_2563.png	23CS2013 Quantum Computing
+img_2564.png	Batch 7 - Lecture Hall
+img_2565.png	CSLH403
+img_2566.png	Room 204
+img_2567.png	CSLH403
+img_2568.png	Lab 10
+img_2569.png	Batch 7 - Lecture Hall
+img_2570.png	CSLH403
+img_2571.png	23CS2013 Quantum Computing
+img_2572.png	23CS2024 Web Technology
+img_2573.png	CSLH006
+img_2574.png	CSLH403
+img_2575.png	Batch 5 - CSE
+img_2576.png	23CS2046 Data Science
+img_2577.png	Database Management
+img_2578.png	23CS2024 Database Management
+img_2579.png	Theory of Computation
+img_2580.png	Quantum Computing
+img_2581.png	Batch 7 - Lecture Hall
+img_2582.png	23CS2049 Theory of Computation
+img_2583.png	CSLH403
+img_2584.png	CSLH006
+img_2585.png	Room 204
+img_2586.png	Quantum Computing
+img_2587.png	CSLH403
+img_2588.png	Batch 5 - CSE
+img_2589.png	Batch 5 - CSE
+img_2590.png	Batch 5 - CSE
+img_2591.png	Room 204
+img_2592.png	Lab 10
+img_2593.png	Quantum Computing
+img_2594.png	Quantum Computing
+img_2595.png	23CS2049 Web Technology
+img_2596.png	Web Technology
+img_2597.png	CSLH006
+img_2598.png	23CS2024 Theory of Computation
+img_2599.png	23CS2024 Web Technology
+img_2600.png	CSLH403
+img_2601.png	23CS2046 Web Technology
+img_2602.png	23CS2013 Theory of Computation
+img_2603.png	Web Technology
+img_2604.png	Quantum Computing
+img_2605.png	23CS2024 Database Management
+img_2606.png	23CS2013 Quantum Computing
+img_2607.png	Batch 5 - CSE
+img_2608.png	Batch 5 - CTC II
+img_2609.png	Batch 7 - Lecture Hall
+img_2610.png	Batch 7 - Lecture Hall
+img_2611.png	23CS2024 Theory of Computation
+img_2612.png	CSLH006
+img_2613.png	Batch 7 - Lecture Hall
+img_2614.png	CSLH403
+img_2615.png	Batch 5 - CSE
+img_2616.png	Database Management
+img_2617.png	23CS2024 Web Technology
+img_2618.png	23CS2024 Quantum Computing
+img_2619.png	Data Science
+img_2620.png	23CS2013 Quantum Computing
+img_2621.png	Theory of Computation
+img_2622.png	Batch 5 - CTC II
+img_2623.png	Room 204
+img_2624.png	23CS2024 Quantum Computing
+img_2625.png	Database Management
+img_2626.png	Web Technology
+img_2627.png	23CS2049 Data Science
+img_2628.png	23CS2049 Database Management
+img_2629.png	Web Technology
+img_2630.png	23CS2046 Database Management
+img_2631.png	Batch 1
+img_2632.png	Batch 5 - CTC II
+img_2633.png	23CS2024 Theory of Computation
+img_2634.png	Theory of Computation
+img_2635.png	Database Management
+img_2636.png	23CS2049 Web Technology
+img_2637.png	Room 204
+img_2638.png	Data Science
+img_2639.png	23CS2024 Web Technology
+img_2640.png	23CS2013 Web Technology
+img_2641.png	Room 204
+img_2642.png	Room 204
+img_2643.png	23CS2024 Theory of Computation
+img_2644.png	Batch 5 - CTC II
+img_2645.png	CSLH403
+img_2646.png	Batch 5 - CSE
+img_2647.png	Web Technology
+img_2648.png	23CS2049 Quantum Computing
+img_2649.png	Lab 10
+img_2650.png	Room 204
+img_2651.png	Batch 1
+img_2652.png	23CS2024 Theory of Computation
+img_2653.png	Room 204
+img_2654.png	Batch 5 - CSE
+img_2655.png	Database Management
+img_2656.png	Room 204
+img_2657.png	Web Technology
+img_2658.png	23CS2046 Quantum Computing
+img_2659.png	23CS2046 Web Technology
+img_2660.png	CSLH006
+img_2661.png	23CS2024 Web Technology
+img_2662.png	Room 204
+img_2663.png	Batch 7 - Lecture Hall
+img_2664.png	CSLH006
+img_2665.png	Batch 5 - CSE
+img_2666.png	Web Technology
+img_2667.png	CSLH006
+img_2668.png	23CS2049 Web Technology
+img_2669.png	Batch 1
+img_2670.png	Batch 5 - CTC II
+img_2671.png	CSLH006
+img_2672.png	CSLH006
+img_2673.png	Room 204
+img_2674.png	Batch 7 - Lecture Hall
+img_2675.png	23CS2046 Database Management
+img_2676.png	CSLH006
+img_2677.png	Theory of Computation
+img_2678.png	23CS2049 Theory of Computation
+img_2679.png	23CS2046 Web Technology
+img_2680.png	23CS2013 Quantum Computing
+img_2681.png	Database Management
+img_2682.png	CSLH403
+img_2683.png	Lab 10
+img_2684.png	Room 204
+img_2685.png	Lab 10
+img_2686.png	Quantum Computing
+img_2687.png	CSLH006
+img_2688.png	Lab 10
+img_2689.png	Lab 10
+img_2690.png	Room 204
+img_2691.png	Batch 7 - Lecture Hall
+img_2692.png	Quantum Computing
+img_2693.png	23CS2024 Web Technology
+img_2694.png	Room 204
+img_2695.png	CSLH006
+img_2696.png	Lab 10
+img_2697.png	CSLH006
+img_2698.png	23CS2013 Theory of Computation
+img_2699.png	CSLH403
+img_2700.png	23CS2046 Web Technology
+img_2701.png	Batch 5 - CSE
+img_2702.png	Database Management
+img_2703.png	23CS2049 Database Management
+img_2704.png	CSLH403
+img_2705.png	Room 204
+img_2706.png	23CS2024 Theory of Computation
+img_2707.png	CSLH006
+img_2708.png	Lab 10
+img_2709.png	23CS2024 Data Science
+img_2710.png	CSLH006
+img_2711.png	23CS2024 Quantum Computing
+img_2712.png	Batch 5 - CTC II
+img_2713.png	Database Management
+img_2714.png	CSLH403
+img_2715.png	Room 204
+img_2716.png	Batch 5 - CSE
+img_2717.png	Batch 5 - CTC II
+img_2718.png	Batch 1
+img_2719.png	Quantum Computing
+img_2720.png	Room 204
+img_2721.png	Database Management
+img_2722.png	Data Science
+img_2723.png	Batch 5 - CSE
+img_2724.png	CSLH403
+img_2725.png	Batch 7 - Lecture Hall
+img_2726.png	23CS2049 Database Management
+img_2727.png	Batch 7 - Lecture Hall
+img_2728.png	Data Science
+img_2729.png	Database Management
+img_2730.png	Quantum Computing
+img_2731.png	CSLH403
+img_2732.png	23CS2013 Data Science
+img_2733.png	CSLH403
+img_2734.png	Batch 7 - Lecture Hall
+img_2735.png	Batch 1
+img_2736.png	Room 204
+img_2737.png	Batch 5 - CTC II
+img_2738.png	23CS2024 Quantum Computing
+img_2739.png	Batch 1
+img_2740.png	Batch 1
+img_2741.png	CSLH006
+img_2742.png	23CS2049 Data Science
+img_2743.png	Batch 5 - CTC II
+img_2744.png	CSLH403
+img_2745.png	Batch 1
+img_2746.png	Batch 7 - Lecture Hall
+img_2747.png	Data Science
+img_2748.png	23CS2024 Data Science
+img_2749.png	Batch 5 - CTC II
+img_2750.png	23CS2046 Theory of Computation
+img_2751.png	Batch 5 - CSE
+img_2752.png	Room 204
+img_2753.png	Quantum Computing
+img_2754.png	23CS2049 Data Science
+img_2755.png	CSLH006
+img_2756.png	Batch 5 - CSE
+img_2757.png	Web Technology
+img_2758.png	Batch 5 - CSE
+img_2759.png	23CS2049 Database Management
+img_2760.png	Batch 5 - CTC II
+img_2761.png	Batch 7 - Lecture Hall
+img_2762.png	23CS2049 Quantum Computing
+img_2763.png	23CS2049 Data Science
+img_2764.png	Theory of Computation
+img_2765.png	Quantum Computing
+img_2766.png	23CS2024 Database Management
+img_2767.png	Batch 1
+img_2768.png	Lab 10
+img_2769.png	Database Management
+img_2770.png	CSLH006
+img_2771.png	Batch 5 - CSE
+img_2772.png	Batch 1
+img_2773.png	CSLH403
+img_2774.png	23CS2046 Quantum Computing
+img_2775.png	23CS2024 Web Technology
+img_2776.png	Data Science
+img_2777.png	Quantum Computing
+img_2778.png	Database Management
+img_2779.png	CSLH006
+img_2780.png	Web Technology
+img_2781.png	23CS2024 Data Science
+img_2782.png	Batch 1
+img_2783.png	Data Science
+img_2784.png	CSLH006
+img_2785.png	23CS2049 Theory of Computation
+img_2786.png	Batch 7 - Lecture Hall
+img_2787.png	23CS2049 Database Management
+img_2788.png	Quantum Computing
+img_2789.png	Batch 7 - Lecture Hall
+img_2790.png	Room 204
+img_2791.png	Web Technology
+img_2792.png	23CS2024 Database Management
+img_2793.png	Batch 1
+img_2794.png	Data Science
+img_2795.png	CSLH006
+img_2796.png	Batch 5 - CTC II
+img_2797.png	23CS2046 Database Management
+img_2798.png	Quantum Computing
+img_2799.png	Batch 7 - Lecture Hall
+img_2800.png	Web Technology
+img_2801.png	Room 204
+img_2802.png	Batch 5 - CTC II
+img_2803.png	Batch 1
+img_2804.png	Quantum Computing
+img_2805.png	23CS2046 Data Science
+img_2806.png	Batch 5 - CTC II
+img_2807.png	Database Management
+img_2808.png	Batch 7 - Lecture Hall
+img_2809.png	CSLH006
+img_2810.png	23CS2013 Data Science
+img_2811.png	Data Science
+img_2812.png	CSLH006
+img_2813.png	23CS2013 Quantum Computing
+img_2814.png	23CS2049 Database Management
+img_2815.png	23CS2013 Theory of Computation
+img_2816.png	Theory of Computation
+img_2817.png	23CS2049 Data Science
+img_2818.png	23CS2046 Web Technology
+img_2819.png	Quantum Computing
+img_2820.png	Batch 1
+img_2821.png	Room 204
+img_2822.png	Data Science
+img_2823.png	Batch 1
+img_2824.png	Quantum Computing
+img_2825.png	Batch 7 - Lecture Hall
+img_2826.png	Batch 7 - Lecture Hall
+img_2827.png	Batch 5 - CTC II
+img_2828.png	Lab 10
+img_2829.png	Database Management
+img_2830.png	23CS2024 Data Science
+img_2831.png	Quantum Computing
+img_2832.png	23CS2046 Quantum Computing
+img_2833.png	23CS2013 Data Science
+img_2834.png	Batch 5 - CSE
+img_2835.png	CSLH006
+img_2836.png	Data Science
+img_2837.png	CSLH006
+img_2838.png	Quantum Computing
+img_2839.png	23CS2024 Web Technology
+img_2840.png	Lab 10
+img_2841.png	Batch 1
+img_2842.png	Batch 1
+img_2843.png	Batch 7 - Lecture Hall
+img_2844.png	Lab 10
+img_2845.png	Web Technology
+img_2846.png	Quantum Computing
+img_2847.png	Theory of Computation
+img_2848.png	Batch 7 - Lecture Hall
+img_2849.png	23CS2046 Database Management
+img_2850.png	23CS2024 Quantum Computing
+img_2851.png	CSLH006
+img_2852.png	CSLH403
+img_2853.png	23CS2013 Database Management
+img_2854.png	Room 204
+img_2855.png	Batch 1
+img_2856.png	Lab 10
+img_2857.png	23CS2046 Database Management
+img_2858.png	23CS2024 Theory of Computation
+img_2859.png	Data Science
+img_2860.png	23CS2046 Quantum Computing
+img_2861.png	CSLH403
+img_2862.png	Batch 5 - CSE
+img_2863.png	Data Science
+img_2864.png	23CS2049 Web Technology
+img_2865.png	Batch 5 - CTC II
+img_2866.png	Data Science
+img_2867.png	Batch 7 - Lecture Hall
+img_2868.png	CSLH006
+img_2869.png	Batch 5 - CSE
+img_2870.png	Batch 5 - CSE
+img_2871.png	Batch 5 - CTC II
+img_2872.png	Batch 5 - CTC II
+img_2873.png	Lab 10
+img_2874.png	Lab 10
+img_2875.png	Batch 7 - Lecture Hall
+img_2876.png	23CS2049 Database Management
+img_2877.png	Batch 1
+img_2878.png	Batch 7 - Lecture Hall
+img_2879.png	23CS2049 Data Science
+img_2880.png	Room 204
+img_2881.png	23CS2046 Data Science
+img_2882.png	Database Management
+img_2883.png	Data Science
+img_2884.png	Database Management
+img_2885.png	Batch 1
+img_2886.png	Lab 10
+img_2887.png	Theory of Computation
+img_2888.png	Database Management
+img_2889.png	23CS2049 Theory of Computation
+img_2890.png	CSLH403
+img_2891.png	Batch 5 - CTC II
+img_2892.png	Room 204
+img_2893.png	Batch 5 - CTC II
+img_2894.png	Room 204
+img_2895.png	Room 204
+img_2896.png	Web Technology
+img_2897.png	23CS2013 Data Science
+img_2898.png	Batch 1
+img_2899.png	Web Technology
+img_2900.png	Theory of Computation
+img_2901.png	Batch 5 - CSE
+img_2902.png	Batch 1
+img_2903.png	Lab 10
+img_2904.png	Data Science
+img_2905.png	Batch 7 - Lecture Hall
+img_2906.png	Batch 5 - CSE
+img_2907.png	Data Science
+img_2908.png	Quantum Computing
+img_2909.png	CSLH403
+img_2910.png	23CS2024 Theory of Computation
+img_2911.png	Batch 1
+img_2912.png	CSLH006
+img_2913.png	Data Science
+img_2914.png	Batch 7 - Lecture Hall
+img_2915.png	Batch 7 - Lecture Hall
+img_2916.png	Batch 1
+img_2917.png	Lab 10
+img_2918.png	Lab 10
+img_2919.png	Quantum Computing
+img_2920.png	CSLH006
+img_2921.png	Batch 5 - CTC II
+img_2922.png	23CS2046 Data Science
+img_2923.png	Batch 7 - Lecture Hall
+img_2924.png	Web Technology
+img_2925.png	Batch 5 - CTC II
+img_2926.png	Data Science
+img_2927.png	Batch 1
+img_2928.png	CSLH006
+img_2929.png	Quantum Computing
+img_2930.png	Data Science
+img_2931.png	Batch 1
+img_2932.png	Lab 10
+img_2933.png	Web Technology
+img_2934.png	Theory of Computation
+img_2935.png	Data Science
+img_2936.png	Database Management
+img_2937.png	Batch 7 - Lecture Hall
+img_2938.png	Data Science
+img_2939.png	23CS2013 Quantum Computing
+img_2940.png	23CS2046 Quantum Computing
+img_2941.png	Theory of Computation
+img_2942.png	Theory of Computation
+img_2943.png	Database Management
+img_2944.png	CSLH006
+img_2945.png	23CS2049 Quantum Computing
+img_2946.png	23CS2046 Database Management
+img_2947.png	23CS2049 Theory of Computation
+img_2948.png	Quantum Computing
+img_2949.png	23CS2046 Database Management
+img_2950.png	Lab 10
+img_2951.png	Batch 1
+img_2952.png	Lab 10
+img_2953.png	Batch 5 - CSE
+img_2954.png	CSLH403
+img_2955.png	CSLH403
+img_2956.png	23CS2013 Web Technology
+img_2957.png	Batch 1
+img_2958.png	Batch 5 - CSE
+img_2959.png	Batch 7 - Lecture Hall
+img_2960.png	23CS2049 Quantum Computing
+img_2961.png	Batch 1
+img_2962.png	23CS2046 Database Management
+img_2963.png	23CS2046 Quantum Computing
+img_2964.png	Batch 7 - Lecture Hall
+img_2965.png	Room 204
+img_2966.png	23CS2013 Web Technology
+img_2967.png	Data Science
+img_2968.png	Database Management
+img_2969.png	Database Management
+img_2970.png	Web Technology
+img_2971.png	Batch 5 - CSE
+img_2972.png	23CS2024 Web Technology
+img_2973.png	Batch 1
+img_2974.png	Batch 5 - CTC II
+img_2975.png	Batch 5 - CTC II
+img_2976.png	23CS2049 Data Science
+img_2977.png	Batch 5 - CTC II
+img_2978.png	CSLH006
+img_2979.png	Batch 5 - CTC II
+img_2980.png	CSLH006
+img_2981.png	Data Science
+img_2982.png	Room 204
+img_2983.png	Lab 10
+img_2984.png	Database Management
+img_2985.png	23CS2046 Web Technology
+img_2986.png	CSLH403
+img_2987.png	Batch 5 - CSE
+img_2988.png	23CS2013 Quantum Computing
+img_2989.png	Database Management
+img_2990.png	CSLH006
+img_2991.png	Batch 5 - CSE
+img_2992.png	23CS2013 Theory of Computation
+img_2993.png	Room 204
+img_2994.png	Room 204
+img_2995.png	Database Management
+img_2996.png	CSLH403
+img_2997.png	Web Technology
+img_2998.png	Batch 7 - Lecture Hall
+img_2999.png	Lab 10
+img_3000.png	CSLH403
+img_3001.png	Batch 5 - CTC II
+img_3002.png	Lab 10
+img_3003.png	CSLH403
+img_3004.png	Quantum Computing
+img_3005.png	CSLH006
+img_3006.png	Batch 7 - Lecture Hall
+img_3007.png	Web Technology
+img_3008.png	23CS2013 Theory of Computation
+img_3009.png	Lab 10
+img_3010.png	23CS2024 Database Management
+img_3011.png	Batch 5 - CSE
+img_3012.png	Room 204
+img_3013.png	Database Management
+img_3014.png	Batch 5 - CTC II
+img_3015.png	Batch 5 - CTC II
+img_3016.png	Theory of Computation
+img_3017.png	Data Science
+img_3018.png	Web Technology
+img_3019.png	Database Management
+img_3020.png	CSLH403
+img_3021.png	23CS2046 Data Science
+img_3022.png	CSLH403
+img_3023.png	23CS2049 Quantum Computing
+img_3024.png	Database Management
+img_3025.png	Database Management
+img_3026.png	Database Management
+img_3027.png	23CS2013 Data Science
+img_3028.png	Batch 5 - CSE
+img_3029.png	Batch 5 - CTC II
+img_3030.png	Lab 10
+img_3031.png	CSLH006
+img_3032.png	23CS2046 Quantum Computing
+img_3033.png	23CS2049 Quantum Computing
+img_3034.png	23CS2024 Database Management
+img_3035.png	Room 204
+img_3036.png	Batch 7 - Lecture Hall
+img_3037.png	Database Management
+img_3038.png	23CS2024 Data Science
+img_3039.png	Batch 5 - CSE
+img_3040.png	CSLH006
+img_3041.png	Lab 10
+img_3042.png	CSLH403
+img_3043.png	Batch 5 - CTC II
+img_3044.png	Data Science
+img_3045.png	Batch 5 - CSE
+img_3046.png	Batch 5 - CTC II
+img_3047.png	Data Science
+img_3048.png	CSLH006
+img_3049.png	23CS2046 Theory of Computation
+img_3050.png	Theory of Computation
+img_3051.png	Batch 7 - Lecture Hall
+img_3052.png	Batch 7 - Lecture Hall
+img_3053.png	CSLH006
+img_3054.png	CSLH006
+img_3055.png	CSLH403
+img_3056.png	23CS2046 Theory of Computation
+img_3057.png	Batch 1
+img_3058.png	Database Management
+img_3059.png	23CS2024 Theory of Computation
+img_3060.png	23CS2046 Web Technology
+img_3061.png	Room 204
+img_3062.png	Batch 7 - Lecture Hall
+img_3063.png	Room 204
+img_3064.png	23CS2013 Data Science
+img_3065.png	23CS2024 Quantum Computing
+img_3066.png	Quantum Computing
+img_3067.png	Batch 1
+img_3068.png	23CS2049 Theory of Computation
+img_3069.png	23CS2049 Web Technology
+img_3070.png	23CS2013 Web Technology
+img_3071.png	Batch 7 - Lecture Hall
+img_3072.png	Room 204
+img_3073.png	23CS2046 Quantum Computing
+img_3074.png	Data Science
+img_3075.png	23CS2049 Data Science
+img_3076.png	Batch 7 - Lecture Hall
+img_3077.png	Theory of Computation
+img_3078.png	Batch 1
+img_3079.png	Theory of Computation
+img_3080.png	Batch 7 - Lecture Hall
+img_3081.png	Batch 1
+img_3082.png	Batch 5 - CTC II
+img_3083.png	23CS2046 Data Science
+img_3084.png	Database Management
+img_3085.png	Batch 1
+img_3086.png	Lab 10
+img_3087.png	Batch 7 - Lecture Hall
+img_3088.png	Lab 10
+img_3089.png	Quantum Computing
+img_3090.png	23CS2024 Theory of Computation
+img_3091.png	CSLH403
+img_3092.png	CSLH006
+img_3093.png	23CS2046 Web Technology
+img_3094.png	Theory of Computation
+img_3095.png	Data Science
+img_3096.png	Lab 10
+img_3097.png	Batch 7 - Lecture Hall
+img_3098.png	Batch 5 - CSE
+img_3099.png	Data Science
+img_3100.png	Room 204
+img_3101.png	23CS2024 Web Technology
+img_3102.png	CSLH006
+img_3103.png	23CS2046 Web Technology
+img_3104.png	Web Technology
+img_3105.png	CSLH403
+img_3106.png	Quantum Computing
+img_3107.png	Lab 10
+img_3108.png	Theory of Computation
+img_3109.png	Batch 7 - Lecture Hall
+img_3110.png	Quantum Computing
+img_3111.png	Room 204
+img_3112.png	Batch 1
+img_3113.png	CSLH006
+img_3114.png	23CS2046 Theory of Computation
+img_3115.png	Lab 10
+img_3116.png	23CS2046 Theory of Computation
+img_3117.png	23CS2046 Web Technology
+img_3118.png	23CS2046 Web Technology
+img_3119.png	CSLH006
+img_3120.png	Room 204
+img_3121.png	Web Technology
+img_3122.png	Batch 5 - CTC II
+img_3123.png	CSLH403
+img_3124.png	Database Management
+img_3125.png	Batch 5 - CSE
+img_3126.png	Theory of Computation
+img_3127.png	Room 204
+img_3128.png	CSLH006
+img_3129.png	23CS2049 Theory of Computation
+img_3130.png	Room 204
+img_3131.png	Batch 5 - CTC II
+img_3132.png	CSLH006
+img_3133.png	23CS2013 Database Management
+img_3134.png	CSLH006
+img_3135.png	Batch 1
+img_3136.png	Batch 1
+img_3137.png	Database Management
+img_3138.png	Web Technology
+img_3139.png	23CS2049 Quantum Computing
+img_3140.png	Data Science
+img_3141.png	Room 204
+img_3142.png	Batch 5 - CTC II
+img_3143.png	Lab 10
+img_3144.png	23CS2024 Web Technology
+img_3145.png	CSLH403
+img_3146.png	Data Science
+img_3147.png	Theory of Computation
+img_3148.png	Batch 5 - CSE
+img_3149.png	Batch 7 - Lecture Hall
+img_3150.png	CSLH403
+img_3151.png	CSLH403
+img_3152.png	23CS2049 Database Management
+img_3153.png	Theory of Computation
+img_3154.png	Web Technology
+img_3155.png	Batch 7 - Lecture Hall
+img_3156.png	CSLH006
+img_3157.png	Room 204
+img_3158.png	Batch 5 - CSE
+img_3159.png	Web Technology
+img_3160.png	23CS2024 Quantum Computing
+img_3161.png	23CS2024 Quantum Computing
+img_3162.png	Room 204
+img_3163.png	Data Science
+img_3164.png	23CS2013 Theory of Computation
+img_3165.png	23CS2013 Web Technology
+img_3166.png	23CS2024 Data Science
+img_3167.png	23CS2013 Web Technology
+img_3168.png	Web Technology
+img_3169.png	Batch 7 - Lecture Hall
+img_3170.png	CSLH403
+img_3171.png	Theory of Computation
+img_3172.png	Batch 5 - CTC II
+img_3173.png	23CS2046 Data Science
+img_3174.png	Theory of Computation
+img_3175.png	23CS2049 Data Science
+img_3176.png	23CS2013 Theory of Computation
+img_3177.png	23CS2024 Data Science
+img_3178.png	Batch 7 - Lecture Hall
+img_3179.png	23CS2049 Data Science
+img_3180.png	23CS2049 Database Management
+img_3181.png	Theory of Computation
+img_3182.png	Lab 10
+img_3183.png	Lab 10
+img_3184.png	Batch 7 - Lecture Hall
+img_3185.png	Quantum Computing
+img_3186.png	CSLH403
+img_3187.png	Web Technology
+img_3188.png	23CS2049 Data Science
+img_3189.png	CSLH006
+img_3190.png	Batch 5 - CSE
+img_3191.png	23CS2024 Quantum Computing
+img_3192.png	CSLH006
+img_3193.png	23CS2046 Quantum Computing
+img_3194.png	CSLH403
+img_3195.png	23CS2024 Quantum Computing
+img_3196.png	Batch 7 - Lecture Hall
+img_3197.png	Batch 5 - CSE
+img_3198.png	23CS2049 Web Technology
+img_3199.png	23CS2046 Quantum Computing
+img_3200.png	CSLH006
+img_3201.png	23CS2013 Data Science
+img_3202.png	CSLH006
+img_3203.png	CSLH403
+img_3204.png	Web Technology
+img_3205.png	Batch 5 - CTC II
+img_3206.png	23CS2013 Theory of Computation
+img_3207.png	Batch 1
+img_3208.png	23CS2024 Quantum Computing
+img_3209.png	Batch 7 - Lecture Hall
+img_3210.png	CSLH403
+img_3211.png	Theory of Computation
+img_3212.png	CSLH403
+img_3213.png	Database Management
+img_3214.png	Lab 10
+img_3215.png	Room 204
+img_3216.png	Lab 10
+img_3217.png	Room 204
+img_3218.png	Lab 10
+img_3219.png	Batch 1
+img_3220.png	Batch 5 - CSE
+img_3221.png	Lab 10
+img_3222.png	Quantum Computing
+img_3223.png	Batch 7 - Lecture Hall
+img_3224.png	23CS2046 Quantum Computing
+img_3225.png	Batch 1
+img_3226.png	Batch 5 - CTC II
+img_3227.png	Quantum Computing
+img_3228.png	Database Management
+img_3229.png	Lab 10
+img_3230.png	Batch 1
+img_3231.png	23CS2024 Database Management
+img_3232.png	CSLH403
+img_3233.png	23CS2013 Quantum Computing
+img_3234.png	Batch 5 - CTC II
+img_3235.png	23CS2024 Quantum Computing
+img_3236.png	Room 204
+img_3237.png	CSLH006
+img_3238.png	Quantum Computing
+img_3239.png	23CS2024 Theory of Computation
+img_3240.png	Theory of Computation
+img_3241.png	Room 204
+img_3242.png	CSLH403
+img_3243.png	Theory of Computation
+img_3244.png	Batch 5 - CSE
+img_3245.png	Batch 7 - Lecture Hall
+img_3246.png	CSLH006
+img_3247.png	Batch 5 - CSE
+img_3248.png	Batch 5 - CTC II
+img_3249.png	23CS2049 Data Science
+img_3250.png	Theory of Computation
+img_3251.png	Lab 10
+img_3252.png	Web Technology
+img_3253.png	Lab 10
+img_3254.png	CSLH403
+img_3255.png	23CS2024 Web Technology
+img_3256.png	Database Management
+img_3257.png	Theory of Computation
+img_3258.png	Web Technology
+img_3259.png	23CS2046 Quantum Computing
+img_3260.png	Web Technology
+img_3261.png	Room 204
+img_3262.png	23CS2013 Theory of Computation
+img_3263.png	23CS2049 Quantum Computing
+img_3264.png	Batch 5 - CSE
+img_3265.png	Batch 1
+img_3266.png	23CS2049 Web Technology
+img_3267.png	23CS2046 Web Technology
+img_3268.png	23CS2046 Data Science
+img_3269.png	Database Management
+img_3270.png	Batch 5 - CTC II
+img_3271.png	Database Management
+img_3272.png	23CS2046 Data Science
+img_3273.png	Lab 10
+img_3274.png	Web Technology
+img_3275.png	CSLH403
+img_3276.png	CSLH006
+img_3277.png	Batch 5 - CTC II
+img_3278.png	Lab 10
+img_3279.png	Room 204
+img_3280.png	23CS2049 Theory of Computation
+img_3281.png	Batch 5 - CTC II
+img_3282.png	Lab 10
+img_3283.png	Quantum Computing
+img_3284.png	Quantum Computing
+img_3285.png	23CS2013 Theory of Computation
+img_3286.png	Web Technology
+img_3287.png	CSLH403
+img_3288.png	23CS2024 Web Technology
+img_3289.png	Room 204
+img_3290.png	Quantum Computing
+img_3291.png	Room 204
+img_3292.png	Lab 10
+img_3293.png	Batch 5 - CSE
+img_3294.png	Batch 1
+img_3295.png	Batch 5 - CTC II
+img_3296.png	Quantum Computing
+img_3297.png	Web Technology
+img_3298.png	Room 204
+img_3299.png	Database Management
+img_3300.png	CSLH403
+img_3301.png	23CS2049 Database Management
+img_3302.png	Data Science
+img_3303.png	CSLH403
+img_3304.png	Batch 5 - CSE
+img_3305.png	23CS2046 Data Science
+img_3306.png	Batch 7 - Lecture Hall
+img_3307.png	CSLH006
+img_3308.png	Room 204
+img_3309.png	23CS2049 Data Science
+img_3310.png	Batch 1
+img_3311.png	Lab 10
+img_3312.png	23CS2049 Database Management
+img_3313.png	23CS2013 Theory of Computation
+img_3314.png	Batch 1
+img_3315.png	Batch 5 - CSE
+img_3316.png	Batch 5 - CTC II
+img_3317.png	Web Technology
+img_3318.png	23CS2046 Theory of Computation
+img_3319.png	Quantum Computing
+img_3320.png	23CS2013 Quantum Computing
+img_3321.png	Web Technology
+img_3322.png	Theory of Computation
+img_3323.png	23CS2024 Database Management
+img_3324.png	Quantum Computing
+img_3325.png	Batch 5 - CSE
+img_3326.png	Batch 7 - Lecture Hall
+img_3327.png	Batch 5 - CTC II
+img_3328.png	Data Science
+img_3329.png	Batch 5 - CSE
+img_3330.png	23CS2013 Quantum Computing
+img_3331.png	Batch 7 - Lecture Hall
+img_3332.png	CSLH006
+img_3333.png	Batch 7 - Lecture Hall
+img_3334.png	CSLH006
+img_3335.png	CSLH006
+img_3336.png	Database Management
+img_3337.png	23CS2013 Quantum Computing
+img_3338.png	CSLH403
+img_3339.png	CSLH006
+img_3340.png	CSLH403
+img_3341.png	23CS2049 Data Science
+img_3342.png	23CS2049 Web Technology
+img_3343.png	Web Technology
+img_3344.png	CSLH403
+img_3345.png	Batch 5 - CTC II
+img_3346.png	Batch 5 - CTC II
+img_3347.png	Quantum Computing
+img_3348.png	Web Technology
+img_3349.png	Batch 5 - CSE
+img_3350.png	23CS2046 Quantum Computing
+img_3351.png	23CS2046 Quantum Computing
+img_3352.png	Data Science
+img_3353.png	23CS2013 Data Science
+img_3354.png	23CS2046 Theory of Computation
+img_3355.png	Lab 10
+img_3356.png	23CS2013 Data Science
+img_3357.png	CSLH403
+img_3358.png	Lab 10
+img_3359.png	Batch 5 - CSE
+img_3360.png	23CS2013 Quantum Computing
+img_3361.png	23CS2013 Web Technology
+img_3362.png	Quantum Computing
+img_3363.png	Batch 5 - CTC II
+img_3364.png	Data Science
+img_3365.png	Batch 1
+img_3366.png	Data Science
+img_3367.png	23CS2013 Quantum Computing
+img_3368.png	CSLH403
+img_3369.png	23CS2046 Data Science
+img_3370.png	Theory of Computation
+img_3371.png	Theory of Computation
+img_3372.png	23CS2046 Data Science
+img_3373.png	Room 204
+img_3374.png	Batch 5 - CTC II
+img_3375.png	Batch 7 - Lecture Hall
+img_3376.png	23CS2049 Quantum Computing
+img_3377.png	Lab 10
+img_3378.png	23CS2013 Quantum Computing
+img_3379.png	23CS2013 Data Science
+img_3380.png	Data Science
+img_3381.png	Data Science
+img_3382.png	23CS2049 Theory of Computation
+img_3383.png	Database Management
+img_3384.png	Room 204
+img_3385.png	23CS2046 Theory of Computation
+img_3386.png	Web Technology
+img_3387.png	CSLH006
+img_3388.png	Quantum Computing
+img_3389.png	Lab 10
+img_3390.png	Lab 10
+img_3391.png	Quantum Computing
+img_3392.png	Room 204
+img_3393.png	Database Management
+img_3394.png	Quantum Computing
+img_3395.png	Room 204
+img_3396.png	23CS2024 Database Management
+img_3397.png	Batch 5 - CSE
+img_3398.png	23CS2024 Web Technology
+img_3399.png	Data Science
+img_3400.png	Web Technology
+img_3401.png	Room 204
+img_3402.png	Batch 7 - Lecture Hall
+img_3403.png	23CS2046 Data Science
+img_3404.png	Batch 5 - CTC II
+img_3405.png	23CS2013 Quantum Computing
+img_3406.png	Database Management
+img_3407.png	Database Management
+img_3408.png	Batch 5 - CSE
+img_3409.png	CSLH403
+img_3410.png	Theory of Computation
+img_3411.png	Batch 1
+img_3412.png	23CS2049 Theory of Computation
+img_3413.png	Batch 5 - CTC II
+img_3414.png	Room 204
+img_3415.png	Batch 7 - Lecture Hall
+img_3416.png	CSLH006
+img_3417.png	Batch 1
+img_3418.png	Batch 5 - CSE
+img_3419.png	Database Management
+img_3420.png	Lab 10
+img_3421.png	23CS2046 Theory of Computation
+img_3422.png	23CS2013 Database Management
+img_3423.png	23CS2049 Quantum Computing
+img_3424.png	23CS2046 Data Science
+img_3425.png	Theory of Computation
+img_3426.png	Batch 7 - Lecture Hall
+img_3427.png	CSLH006
+img_3428.png	23CS2046 Database Management
+img_3429.png	Quantum Computing
+img_3430.png	Batch 7 - Lecture Hall
+img_3431.png	Quantum Computing
+img_3432.png	Batch 1
+img_3433.png	CSLH403
+img_3434.png	Quantum Computing
+img_3435.png	23CS2013 Database Management
+img_3436.png	Lab 10
+img_3437.png	Room 204
+img_3438.png	Room 204
+img_3439.png	Batch 5 - CTC II
+img_3440.png	CSLH006
+img_3441.png	Batch 1
+img_3442.png	23CS2046 Quantum Computing
+img_3443.png	Batch 1
+img_3444.png	Batch 1
+img_3445.png	CSLH403
+img_3446.png	Batch 1
+img_3447.png	Theory of Computation
+img_3448.png	23CS2013 Theory of Computation
+img_3449.png	23CS2013 Database Management
+img_3450.png	Theory of Computation
+img_3451.png	Batch 1
+img_3452.png	Lab 10
+img_3453.png	CSLH403
+img_3454.png	CSLH403
+img_3455.png	Batch 1
+img_3456.png	Batch 7 - Lecture Hall
+img_3457.png	Batch 7 - Lecture Hall
+img_3458.png	23CS2049 Database Management
+img_3459.png	Batch 1
+img_3460.png	23CS2024 Data Science
+img_3461.png	Data Science
+img_3462.png	23CS2013 Database Management
+img_3463.png	CSLH006
+img_3464.png	23CS2024 Database Management
+img_3465.png	CSLH403
+img_3466.png	CSLH403
+img_3467.png	Web Technology
+img_3468.png	Lab 10
+img_3469.png	Room 204
+img_3470.png	Batch 5 - CTC II
+img_3471.png	23CS2046 Data Science
+img_3472.png	Theory of Computation
+img_3473.png	CSLH006
+img_3474.png	Data Science
+img_3475.png	CSLH006
+img_3476.png	CSLH006
+img_3477.png	Batch 1
+img_3478.png	Batch 7 - Lecture Hall
+img_3479.png	Room 204
+img_3480.png	Batch 5 - CSE
+img_3481.png	Data Science
+img_3482.png	23CS2024 Theory of Computation
+img_3483.png	Room 204
+img_3484.png	CSLH403
+img_3485.png	Batch 5 - CTC II
+img_3486.png	Batch 5 - CTC II
+img_3487.png	CSLH006
+img_3488.png	Data Science
+img_3489.png	Batch 1
+img_3490.png	Batch 5 - CTC II
+img_3491.png	CSLH006
+img_3492.png	Room 204
+img_3493.png	Batch 1
+img_3494.png	Batch 5 - CSE
+img_3495.png	Theory of Computation
+img_3496.png	Database Management
+img_3497.png	CSLH006
+img_3498.png	Quantum Computing
+img_3499.png	23CS2024 Quantum Computing
+img_3500.png	23CS2024 Database Management
+img_3501.png	Database Management
+img_3502.png	Batch 7 - Lecture Hall
+img_3503.png	Theory of Computation
+img_3504.png	23CS2046 Theory of Computation
+img_3505.png	CSLH403
+img_3506.png	Theory of Computation
+img_3507.png	23CS2046 Database Management
+img_3508.png	Data Science
+img_3509.png	Database Management
+img_3510.png	Batch 5 - CTC II
+img_3511.png	Batch 5 - CTC II
+img_3512.png	23CS2024 Theory of Computation
+img_3513.png	23CS2013 Theory of Computation
+img_3514.png	CSLH403
+img_3515.png	Quantum Computing
+img_3516.png	Batch 5 - CTC II
+img_3517.png	Database Management
+img_3518.png	Web Technology
+img_3519.png	CSLH403
+img_3520.png	CSLH006
+img_3521.png	Batch 7 - Lecture Hall
+img_3522.png	Batch 5 - CTC II
+img_3523.png	23CS2049 Quantum Computing
+img_3524.png	Batch 5 - CTC II
+img_3525.png	Lab 10
+img_3526.png	CSLH006
+img_3527.png	Data Science
+img_3528.png	23CS2024 Theory of Computation
+img_3529.png	Batch 5 - CSE
+img_3530.png	CSLH403
+img_3531.png	23CS2024 Database Management
+img_3532.png	Data Science
+img_3533.png	Batch 5 - CSE
+img_3534.png	23CS2024 Theory of Computation
+img_3535.png	Batch 1
+img_3536.png	23CS2024 Quantum Computing
+img_3537.png	Web Technology
+img_3538.png	Theory of Computation
+img_3539.png	Lab 10
+img_3540.png	Room 204
+img_3541.png	Theory of Computation
+img_3542.png	Data Science
+img_3543.png	23CS2049 Web Technology
+img_3544.png	Quantum Computing
+img_3545.png	Batch 1
+img_3546.png	23CS2013 Web Technology
+img_3547.png	23CS2046 Theory of Computation
+img_3548.png	CSLH006
+img_3549.png	Lab 10
+img_3550.png	CSLH006
+img_3551.png	Batch 5 - CTC II
+img_3552.png	CSLH403
+img_3553.png	Batch 5 - CSE
+img_3554.png	Data Science
+img_3555.png	23CS2046 Web Technology
+img_3556.png	CSLH403
+img_3557.png	Lab 10
+img_3558.png	Batch 7 - Lecture Hall
+img_3559.png	Data Science
+img_3560.png	Quantum Computing
+img_3561.png	Batch 5 - CSE
+img_3562.png	Room 204
+img_3563.png	23CS2024 Database Management
+img_3564.png	Batch 5 - CTC II
+img_3565.png	Batch 5 - CSE
+img_3566.png	Lab 10
+img_3567.png	23CS2013 Data Science
+img_3568.png	23CS2049 Web Technology
+img_3569.png	23CS2049 Database Management
+img_3570.png	23CS2049 Web Technology
+img_3571.png	Database Management
+img_3572.png	23CS2049 Theory of Computation
+img_3573.png	23CS2046 Theory of Computation
+img_3574.png	23CS2024 Theory of Computation
+img_3575.png	CSLH006
+img_3576.png	Web Technology
+img_3577.png	Batch 7 - Lecture Hall
+img_3578.png	23CS2049 Theory of Computation
+img_3579.png	CSLH006
+img_3580.png	Batch 1
+img_3581.png	Database Management
+img_3582.png	Lab 10
+img_3583.png	Batch 5 - CTC II
+img_3584.png	Quantum Computing
+img_3585.png	Web Technology
+img_3586.png	Quantum Computing
+img_3587.png	Database Management
+img_3588.png	CSLH403
+img_3589.png	23CS2046 Database Management
+img_3590.png	CSLH403
+img_3591.png	Lab 10
+img_3592.png	Batch 5 - CSE
+img_3593.png	23CS2049 Web Technology
+img_3594.png	Batch 5 - CSE
+img_3595.png	CSLH403
+img_3596.png	Batch 5 - CTC II
+img_3597.png	23CS2046 Quantum Computing
+img_3598.png	23CS2049 Data Science
+img_3599.png	Theory of Computation
+img_3600.png	Batch 5 - CSE
+img_3601.png	Room 204
+img_3602.png	Quantum Computing
+img_3603.png	Batch 5 - CSE
+img_3604.png	23CS2013 Web Technology
+img_3605.png	Batch 5 - CTC II
+img_3606.png	Batch 5 - CTC II
+img_3607.png	23CS2024 Quantum Computing
+img_3608.png	Database Management
+img_3609.png	23CS2024 Database Management
+img_3610.png	Web Technology
+img_3611.png	23CS2049 Web Technology
+img_3612.png	23CS2046 Web Technology
+img_3613.png	Web Technology
+img_3614.png	CSLH403
+img_3615.png	Theory of Computation
+img_3616.png	Batch 1
+img_3617.png	Lab 10
+img_3618.png	23CS2013 Theory of Computation
+img_3619.png	Batch 7 - Lecture Hall
+img_3620.png	CSLH006
+img_3621.png	23CS2046 Web Technology
+img_3622.png	Room 204
+img_3623.png	Database Management
+img_3624.png	Theory of Computation
+img_3625.png	Data Science
+img_3626.png	Batch 1
+img_3627.png	Lab 10
+img_3628.png	CSLH403
+img_3629.png	23CS2013 Web Technology
+img_3630.png	23CS2049 Theory of Computation
+img_3631.png	Data Science
+img_3632.png	23CS2046 Quantum Computing
+img_3633.png	23CS2049 Database Management
+img_3634.png	Lab 10
+img_3635.png	23CS2013 Data Science
+img_3636.png	Web Technology
+img_3637.png	23CS2024 Database Management
+img_3638.png	CSLH403
+img_3639.png	23CS2049 Quantum Computing
+img_3640.png	Web Technology
+img_3641.png	CSLH006
+img_3642.png	Theory of Computation
+img_3643.png	Quantum Computing
+img_3644.png	23CS2049 Theory of Computation
+img_3645.png	Database Management
+img_3646.png	23CS2049 Database Management
+img_3647.png	Batch 5 - CTC II
+img_3648.png	CSLH403
+img_3649.png	Lab 10
+img_3650.png	Data Science
+img_3651.png	Data Science
+img_3652.png	23CS2013 Database Management
+img_3653.png	Room 204
+img_3654.png	CSLH006
+img_3655.png	Database Management
+img_3656.png	CSLH403
+img_3657.png	CSLH403
+img_3658.png	23CS2013 Theory of Computation
+img_3659.png	Batch 5 - CSE
+img_3660.png	23CS2024 Quantum Computing
+img_3661.png	Batch 1
+img_3662.png	Data Science
+img_3663.png	Data Science
+img_3664.png	23CS2024 Database Management
+img_3665.png	CSLH006
+img_3666.png	Lab 10
+img_3667.png	23CS2049 Data Science
+img_3668.png	CSLH403
+img_3669.png	23CS2049 Data Science
+img_3670.png	CSLH403
+img_3671.png	Database Management
+img_3672.png	CSLH403
+img_3673.png	Quantum Computing
+img_3674.png	Room 204
+img_3675.png	CSLH006
+img_3676.png	Room 204
+img_3677.png	Database Management
+img_3678.png	23CS2049 Database Management
+img_3679.png	Database Management
+img_3680.png	Batch 7 - Lecture Hall
+img_3681.png	23CS2013 Theory of Computation
+img_3682.png	CSLH006
+img_3683.png	23CS2046 Data Science
+img_3684.png	Room 204
+img_3685.png	Batch 7 - Lecture Hall
+img_3686.png	Theory of Computation
+img_3687.png	Batch 1
+img_3688.png	Database Management
+img_3689.png	Batch 7 - Lecture Hall
+img_3690.png	Lab 10
+img_3691.png	Quantum Computing
+img_3692.png	CSLH006
+img_3693.png	23CS2046 Database Management
+img_3694.png	Batch 5 - CSE
+img_3695.png	23CS2046 Web Technology
+img_3696.png	Batch 7 - Lecture Hall
+img_3697.png	Database Management
+img_3698.png	23CS2024 Database Management
+img_3699.png	CSLH006
+img_3700.png	Lab 10
+img_3701.png	Batch 5 - CTC II
+img_3702.png	CSLH006
+img_3703.png	Room 204
+img_3704.png	Data Science
+img_3705.png	23CS2046 Data Science
+img_3706.png	Batch 5 - CTC II
+img_3707.png	CSLH006
+img_3708.png	23CS2024 Quantum Computing
+img_3709.png	23CS2049 Data Science
+img_3710.png	23CS2024 Web Technology
+img_3711.png	23CS2049 Database Management
+img_3712.png	Web Technology
+img_3713.png	23CS2046 Theory of Computation
+img_3714.png	Data Science
+img_3715.png	CSLH403
+img_3716.png	23CS2049 Web Technology
+img_3717.png	23CS2046 Quantum Computing
+img_3718.png	Lab 10
+img_3719.png	Batch 7 - Lecture Hall
+img_3720.png	23CS2013 Quantum Computing
+img_3721.png	CSLH006
+img_3722.png	Batch 5 - CTC II
+img_3723.png	Database Management
+img_3724.png	23CS2024 Web Technology
+img_3725.png	Database Management
+img_3726.png	CSLH403
+img_3727.png	23CS2049 Database Management
+img_3728.png	Theory of Computation
+img_3729.png	Batch 7 - Lecture Hall
+img_3730.png	23CS2024 Database Management
+img_3731.png	Quantum Computing
+img_3732.png	Data Science
+img_3733.png	Database Management
+img_3734.png	Room 204
+img_3735.png	23CS2024 Data Science
+img_3736.png	Batch 5 - CSE
+img_3737.png	23CS2024 Web Technology
+img_3738.png	Batch 1
+img_3739.png	23CS2013 Web Technology
+img_3740.png	CSLH403
+img_3741.png	Data Science
+img_3742.png	Batch 1
+img_3743.png	23CS2024 Database Management
+img_3744.png	Batch 7 - Lecture Hall
+img_3745.png	Room 204
+img_3746.png	Database Management
+img_3747.png	CSLH403
+img_3748.png	Database Management
+img_3749.png	Batch 5 - CTC II
+img_3750.png	Data Science
+img_3751.png	Batch 1
+img_3752.png	Batch 5 - CTC II
+img_3753.png	Theory of Computation
+img_3754.png	23CS2049 Theory of Computation
+img_3755.png	CSLH006
+img_3756.png	CSLH006
+img_3757.png	CSLH403
+img_3758.png	CSLH403
+img_3759.png	23CS2049 Database Management
+img_3760.png	23CS2013 Theory of Computation
+img_3761.png	23CS2049 Database Management
+img_3762.png	Lab 10
+img_3763.png	Web Technology
+img_3764.png	Batch 5 - CTC II
+img_3765.png	CSLH403
+img_3766.png	23CS2046 Quantum Computing
+img_3767.png	Web Technology
+img_3768.png	CSLH006
+img_3769.png	Quantum Computing
+img_3770.png	Batch 5 - CTC II
+img_3771.png	Database Management
+img_3772.png	Batch 7 - Lecture Hall
+img_3773.png	Batch 5 - CSE
+img_3774.png	Batch 5 - CTC II
+img_3775.png	Data Science
+img_3776.png	23CS2049 Database Management
+img_3777.png	Batch 5 - CSE
+img_3778.png	Batch 5 - CSE
+img_3779.png	Database Management
+img_3780.png	23CS2046 Theory of Computation
+img_3781.png	23CS2024 Quantum Computing
+img_3782.png	23CS2046 Web Technology
+img_3783.png	Lab 10
+img_3784.png	Lab 10
+img_3785.png	Web Technology
+img_3786.png	Quantum Computing
+img_3787.png	Web Technology
+img_3788.png	Web Technology
+img_3789.png	23CS2024 Quantum Computing
+img_3790.png	CSLH403
+img_3791.png	23CS2046 Quantum Computing
+img_3792.png	CSLH403
+img_3793.png	Batch 5 - CTC II
+img_3794.png	23CS2049 Database Management
+img_3795.png	Room 204
+img_3796.png	Data Science
+img_3797.png	23CS2049 Database Management
+img_3798.png	Quantum Computing
+img_3799.png	Batch 1
+img_3800.png	23CS2013 Web Technology
+img_3801.png	CSLH006
+img_3802.png	Batch 1
+img_3803.png	Database Management
+img_3804.png	Quantum Computing
+img_3805.png	23CS2013 Web Technology
+img_3806.png	CSLH006
+img_3807.png	23CS2049 Data Science
+img_3808.png	Quantum Computing
+img_3809.png	CSLH006
+img_3810.png	Batch 5 - CTC II
+img_3811.png	23CS2013 Theory of Computation
+img_3812.png	Web Technology
+img_3813.png	Lab 10
+img_3814.png	23CS2046 Quantum Computing
+img_3815.png	23CS2013 Data Science
+img_3816.png	23CS2013 Data Science
+img_3817.png	Batch 7 - Lecture Hall
+img_3818.png	Theory of Computation
+img_3819.png	Quantum Computing
+img_3820.png	Batch 7 - Lecture Hall
+img_3821.png	Batch 7 - Lecture Hall
+img_3822.png	23CS2049 Theory of Computation
+img_3823.png	CSLH403
+img_3824.png	Lab 10
+img_3825.png	CSLH006
+img_3826.png	23CS2049 Web Technology
+img_3827.png	Batch 1
+img_3828.png	Theory of Computation
+img_3829.png	Web Technology
+img_3830.png	CSLH403
+img_3831.png	23CS2013 Web Technology
+img_3832.png	Room 204
+img_3833.png	23CS2024 Theory of Computation
+img_3834.png	Lab 10
+img_3835.png	23CS2046 Web Technology
+img_3836.png	Batch 1
+img_3837.png	Lab 10
+img_3838.png	23CS2046 Web Technology
+img_3839.png	CSLH403
+img_3840.png	Theory of Computation
+img_3841.png	23CS2046 Data Science
+img_3842.png	Room 204
+img_3843.png	Batch 1
+img_3844.png	Data Science
+img_3845.png	23CS2013 Data Science
+img_3846.png	23CS2024 Theory of Computation
+img_3847.png	Theory of Computation
+img_3848.png	Data Science
+img_3849.png	Batch 5 - CTC II
+img_3850.png	Room 204
+img_3851.png	Web Technology
+img_3852.png	23CS2024 Theory of Computation
+img_3853.png	Lab 10
+img_3854.png	Room 204
+img_3855.png	Room 204
+img_3856.png	Quantum Computing
+img_3857.png	23CS2024 Data Science
+img_3858.png	Web Technology
+img_3859.png	Lab 10
+img_3860.png	Database Management
+img_3861.png	23CS2013 Theory of Computation
+img_3862.png	Room 204
+img_3863.png	Data Science
+img_3864.png	Web Technology
+img_3865.png	Room 204
+img_3866.png	Batch 7 - Lecture Hall
+img_3867.png	23CS2024 Web Technology
+img_3868.png	CSLH403
+img_3869.png	Database Management
+img_3870.png	Web Technology
+img_3871.png	Batch 5 - CTC II
+img_3872.png	Lab 10
+img_3873.png	Batch 5 - CSE
+img_3874.png	Batch 7 - Lecture Hall
+img_3875.png	Batch 5 - CSE
+img_3876.png	23CS2046 Quantum Computing
+img_3877.png	Web Technology
+img_3878.png	Web Technology
+img_3879.png	23CS2013 Web Technology
+img_3880.png	CSLH403
+img_3881.png	23CS2013 Theory of Computation
+img_3882.png	23CS2013 Data Science
+img_3883.png	Quantum Computing
+img_3884.png	CSLH006
+img_3885.png	CSLH403
+img_3886.png	Lab 10
+img_3887.png	Room 204
+img_3888.png	CSLH403
+img_3889.png	Batch 1
+img_3890.png	Room 204
+img_3891.png	Database Management
+img_3892.png	23CS2024 Quantum Computing
+img_3893.png	Room 204
+img_3894.png	Database Management
+img_3895.png	Quantum Computing
+img_3896.png	Database Management
+img_3897.png	Lab 10
+img_3898.png	23CS2049 Data Science
+img_3899.png	CSLH403
+img_3900.png	Lab 10
+img_3901.png	Database Management
+img_3902.png	Quantum Computing
+img_3903.png	Batch 7 - Lecture Hall
+img_3904.png	Quantum Computing
+img_3905.png	Theory of Computation
+img_3906.png	Room 204
+img_3907.png	Database Management
+img_3908.png	Batch 5 - CSE
+img_3909.png	23CS2024 Theory of Computation
+img_3910.png	CSLH006
+img_3911.png	Batch 5 - CTC II
+img_3912.png	Web Technology
+img_3913.png	Batch 1
+img_3914.png	CSLH403
+img_3915.png	CSLH403
+img_3916.png	Lab 10
+img_3917.png	Lab 10
+img_3918.png	Web Technology
+img_3919.png	Lab 10
+img_3920.png	23CS2013 Web Technology
+img_3921.png	Batch 1
+img_3922.png	Room 204
+img_3923.png	Batch 5 - CSE
+img_3924.png	Theory of Computation
+img_3925.png	Batch 1
+img_3926.png	Theory of Computation
+img_3927.png	Database Management
+img_3928.png	Theory of Computation
+img_3929.png	23CS2049 Quantum Computing
+img_3930.png	23CS2024 Quantum Computing
+img_3931.png	Web Technology
+img_3932.png	23CS2049 Theory of Computation
+img_3933.png	Batch 5 - CTC II
+img_3934.png	Batch 5 - CTC II
+img_3935.png	CSLH403
+img_3936.png	Lab 10
+img_3937.png	Lab 10
+img_3938.png	CSLH006
+img_3939.png	Database Management
+img_3940.png	23CS2046 Database Management
+img_3941.png	23CS2049 Quantum Computing
+img_3942.png	23CS2024 Theory of Computation
+img_3943.png	23CS2013 Theory of Computation
+img_3944.png	Database Management
+img_3945.png	Lab 10
+img_3946.png	CSLH403
+img_3947.png	23CS2013 Database Management
+img_3948.png	Database Management
+img_3949.png	23CS2024 Web Technology
+img_3950.png	Room 204
+img_3951.png	Batch 5 - CSE
+img_3952.png	Batch 1
+img_3953.png	Web Technology
+img_3954.png	CSLH006
+img_3955.png	Room 204
+img_3956.png	23CS2046 Theory of Computation
+img_3957.png	Batch 1
+img_3958.png	Database Management
+img_3959.png	Theory of Computation
+img_3960.png	Database Management
+img_3961.png	23CS2049 Database Management
+img_3962.png	Batch 1
+img_3963.png	Lab 10
+img_3964.png	Database Management
+img_3965.png	Database Management
+img_3966.png	Web Technology
+img_3967.png	CSLH006
+img_3968.png	CSLH403
+img_3969.png	CSLH006
+img_3970.png	Data Science
+img_3971.png	Batch 5 - CTC II
+img_3972.png	23CS2049 Theory of Computation
+img_3973.png	Batch 1
+img_3974.png	Room 204
+img_3975.png	Data Science
+img_3976.png	CSLH403
+img_3977.png	Batch 1
+img_3978.png	23CS2013 Data Science
+img_3979.png	Database Management
+img_3980.png	Room 204
+img_3981.png	Batch 7 - Lecture Hall
+img_3982.png	CSLH403
+img_3983.png	Room 204
+img_3984.png	23CS2013 Web Technology
+img_3985.png	Batch 1
+img_3986.png	Batch 5 - CTC II
+img_3987.png	Room 204
+img_3988.png	23CS2024 Database Management
+img_3989.png	Batch 1
+img_3990.png	23CS2024 Web Technology
+img_3991.png	23CS2024 Web Technology
+img_3992.png	23CS2013 Database Management
+img_3993.png	CSLH006
+img_3994.png	Theory of Computation
+img_3995.png	Lab 10
+img_3996.png	23CS2013 Web Technology
+img_3997.png	CSLH403
+img_3998.png	CSLH006
+img_3999.png	Batch 5 - CTC II
+img_4000.png	Batch 1
+img_4001.png	CSLH403
+img_4002.png	23CS2024 Quantum Computing
+img_4003.png	Lab 10
+img_4004.png	CSLH403
+img_4005.png	23CS2024 Database Management
+img_4006.png	23CS2013 Theory of Computation
+img_4007.png	Batch 1
+img_4008.png	Data Science
+img_4009.png	Batch 1
+img_4010.png	Batch 5 - CTC II
+img_4011.png	Database Management
+img_4012.png	Batch 5 - CTC II
+img_4013.png	Lab 10
+img_4014.png	Batch 5 - CTC II
+img_4015.png	Web Technology
+img_4016.png	Room 204
+img_4017.png	Batch 7 - Lecture Hall
+img_4018.png	23CS2046 Data Science
+img_4019.png	Batch 7 - Lecture Hall
+img_4020.png	Theory of Computation
+img_4021.png	23CS2049 Theory of Computation
+img_4022.png	23CS2013 Database Management
+img_4023.png	23CS2046 Web Technology
+img_4024.png	23CS2024 Quantum Computing
+img_4025.png	Lab 10
+img_4026.png	23CS2046 Data Science
+img_4027.png	Batch 1
+img_4028.png	Batch 5 - CSE
+img_4029.png	Batch 7 - Lecture Hall
+img_4030.png	Data Science
+img_4031.png	CSLH006
+img_4032.png	Quantum Computing
+img_4033.png	Database Management
+img_4034.png	Batch 5 - CSE
+img_4035.png	Room 204
+img_4036.png	Batch 1
+img_4037.png	Web Technology
+img_4038.png	Quantum Computing
+img_4039.png	23CS2024 Web Technology
+img_4040.png	Room 204
+img_4041.png	23CS2024 Database Management
+img_4042.png	Batch 1
+img_4043.png	CSLH403
+img_4044.png	Web Technology
+img_4045.png	Web Technology
+img_4046.png	Database Management
+img_4047.png	23CS2024 Quantum Computing
+img_4048.png	23CS2024 Data Science
+img_4049.png	Theory of Computation
+img_4050.png	23CS2024 Data Science
+img_4051.png	Batch 1
+img_4052.png	Batch 5 - CSE
+img_4053.png	Batch 7 - Lecture Hall
+img_4054.png	CSLH006
+img_4055.png	23CS2013 Theory of Computation
+img_4056.png	CSLH403
+img_4057.png	23CS2024 Data Science
+img_4058.png	23CS2049 Data Science
+img_4059.png	23CS2024 Quantum Computing
+img_4060.png	Lab 10
+img_4061.png	CSLH006
+img_4062.png	Lab 10
+img_4063.png	23CS2013 Database Management
+img_4064.png	23CS2046 Quantum Computing
+img_4065.png	23CS2024 Theory of Computation
+img_4066.png	CSLH403
+img_4067.png	Quantum Computing
+img_4068.png	Batch 5 - CSE
+img_4069.png	Lab 10
+img_4070.png	23CS2049 Theory of Computation
+img_4071.png	CSLH006
+img_4072.png	Lab 10
+img_4073.png	CSLH006
+img_4074.png	Theory of Computation
+img_4075.png	CSLH006
+img_4076.png	Database Management
+img_4077.png	Batch 5 - CSE
+img_4078.png	Theory of Computation
+img_4079.png	Web Technology
+img_4080.png	Batch 7 - Lecture Hall
+img_4081.png	23CS2049 Theory of Computation
+img_4082.png	CSLH403
+img_4083.png	23CS2024 Data Science
+img_4084.png	CSLH006
+img_4085.png	Theory of Computation
+img_4086.png	Web Technology
+img_4087.png	23CS2049 Theory of Computation
+img_4088.png	Web Technology
+img_4089.png	CSLH403
+img_4090.png	23CS2049 Web Technology
+img_4091.png	23CS2024 Quantum Computing
+img_4092.png	23CS2024 Database Management
+img_4093.png	Batch 5 - CSE
+img_4094.png	Batch 5 - CSE
+img_4095.png	23CS2013 Data Science
+img_4096.png	CSLH403
+img_4097.png	Room 204
+img_4098.png	CSLH403
+img_4099.png	23CS2024 Data Science
+img_4100.png	23CS2024 Database Management
+img_4101.png	Room 204
+img_4102.png	23CS2049 Web Technology
+img_4103.png	Web Technology
+img_4104.png	Batch 7 - Lecture Hall
+img_4105.png	Batch 7 - Lecture Hall
+img_4106.png	23CS2013 Web Technology
+img_4107.png	23CS2013 Quantum Computing
+img_4108.png	Lab 10
+img_4109.png	Lab 10
+img_4110.png	23CS2049 Database Management
+img_4111.png	Quantum Computing
+img_4112.png	23CS2024 Database Management
+img_4113.png	Batch 1
+img_4114.png	Lab 10
+img_4115.png	Batch 1
+img_4116.png	Database Management
+img_4117.png	Batch 5 - CSE
+img_4118.png	Batch 5 - CTC II
+img_4119.png	Database Management
+img_4120.png	Quantum Computing
+img_4121.png	23CS2049 Data Science
+img_4122.png	23CS2024 Quantum Computing
+img_4123.png	23CS2049 Web Technology
+img_4124.png	CSLH403
+img_4125.png	Batch 1
+img_4126.png	CSLH403
+img_4127.png	23CS2024 Theory of Computation
+img_4128.png	CSLH403
+img_4129.png	Quantum Computing
+img_4130.png	23CS2024 Quantum Computing
+img_4131.png	Batch 7 - Lecture Hall
+img_4132.png	23CS2049 Data Science
+img_4133.png	23CS2024 Theory of Computation
+img_4134.png	23CS2013 Web Technology
+img_4135.png	Room 204
+img_4136.png	Room 204
+img_4137.png	23CS2024 Web Technology
+img_4138.png	23CS2024 Data Science
+img_4139.png	23CS2024 Web Technology
+img_4140.png	CSLH403
+img_4141.png	CSLH403
+img_4142.png	Data Science
+img_4143.png	Room 204
+img_4144.png	Database Management
+img_4145.png	Lab 10
+img_4146.png	Batch 5 - CTC II
+img_4147.png	CSLH006
+img_4148.png	Lab 10
+img_4149.png	Web Technology
+img_4150.png	Batch 5 - CSE
+img_4151.png	Room 204
+img_4152.png	Room 204
+img_4153.png	Batch 1
+img_4154.png	23CS2049 Theory of Computation
+img_4155.png	Quantum Computing
+img_4156.png	23CS2049 Quantum Computing
+img_4157.png	Room 204
+img_4158.png	Data Science
+img_4159.png	Web Technology
+img_4160.png	CSLH006
+img_4161.png	23CS2049 Data Science
+img_4162.png	Batch 5 - CTC II
+img_4163.png	Data Science
+img_4164.png	Lab 10
+img_4165.png	23CS2013 Web Technology
+img_4166.png	Lab 10
+img_4167.png	23CS2024 Theory of Computation
+img_4168.png	Lab 10
+img_4169.png	Web Technology
+img_4170.png	CSLH006
+img_4171.png	23CS2046 Database Management
+img_4172.png	23CS2013 Quantum Computing
+img_4173.png	Data Science
+img_4174.png	Database Management
+img_4175.png	Room 204
+img_4176.png	23CS2046 Web Technology
+img_4177.png	Quantum Computing
+img_4178.png	23CS2046 Theory of Computation
+img_4179.png	CSLH006
+img_4180.png	23CS2013 Database Management
+img_4181.png	CSLH403
+img_4182.png	Theory of Computation
+img_4183.png	23CS2049 Database Management
+img_4184.png	CSLH403
+img_4185.png	Web Technology
+img_4186.png	23CS2046 Quantum Computing
+img_4187.png	CSLH006
+img_4188.png	CSLH403
+img_4189.png	23CS2013 Web Technology
+img_4190.png	Room 204
+img_4191.png	Batch 1
+img_4192.png	Batch 1
+img_4193.png	Batch 5 - CTC II
+img_4194.png	23CS2013 Quantum Computing
+img_4195.png	Data Science
+img_4196.png	23CS2013 Web Technology
+img_4197.png	Batch 7 - Lecture Hall
+img_4198.png	23CS2013 Theory of Computation
+img_4199.png	Batch 1
+img_4200.png	CSLH006
+img_4201.png	Batch 5 - CSE
+img_4202.png	CSLH403
+img_4203.png	Lab 10
+img_4204.png	Data Science
+img_4205.png	CSLH403
+img_4206.png	23CS2013 Database Management
+img_4207.png	Batch 5 - CSE
+img_4208.png	CSLH006
+img_4209.png	23CS2046 Database Management
+img_4210.png	23CS2013 Database Management
+img_4211.png	Batch 5 - CTC II
+img_4212.png	CSLH403
+img_4213.png	CSLH403
+img_4214.png	Database Management
+img_4215.png	Batch 5 - CTC II
+img_4216.png	Lab 10
+img_4217.png	Quantum Computing
+img_4218.png	23CS2046 Data Science
+img_4219.png	Theory of Computation
+img_4220.png	Batch 7 - Lecture Hall
+img_4221.png	Batch 5 - CTC II
+img_4222.png	Room 204
+img_4223.png	23CS2013 Database Management
+img_4224.png	Batch 5 - CTC II
+img_4225.png	CSLH403
+img_4226.png	Data Science
+img_4227.png	Batch 1
+img_4228.png	Database Management
+img_4229.png	Batch 1
+img_4230.png	Room 204
+img_4231.png	Lab 10
+img_4232.png	CSLH006
+img_4233.png	23CS2049 Web Technology
+img_4234.png	Theory of Computation
+img_4235.png	Batch 5 - CSE
+img_4236.png	Database Management
+img_4237.png	CSLH403
+img_4238.png	Web Technology
+img_4239.png	Batch 1
+img_4240.png	Batch 1
+img_4241.png	CSLH403
+img_4242.png	23CS2049 Theory of Computation
+img_4243.png	23CS2046 Theory of Computation
+img_4244.png	CSLH006
+img_4245.png	Batch 7 - Lecture Hall
+img_4246.png	CSLH006
+img_4247.png	Quantum Computing
+img_4248.png	Theory of Computation
+img_4249.png	23CS2046 Web Technology
+img_4250.png	Database Management
+img_4251.png	23CS2049 Data Science
+img_4252.png	Data Science
+img_4253.png	Batch 7 - Lecture Hall
+img_4254.png	Quantum Computing
+img_4255.png	Batch 7 - Lecture Hall
+img_4256.png	CSLH006
+img_4257.png	Web Technology
+img_4258.png	23CS2024 Data Science
+img_4259.png	CSLH403
+img_4260.png	Batch 5 - CSE
+img_4261.png	CSLH403
+img_4262.png	Batch 1
+img_4263.png	Theory of Computation
+img_4264.png	Theory of Computation
+img_4265.png	23CS2046 Database Management
+img_4266.png	23CS2049 Database Management
+img_4267.png	CSLH006
+img_4268.png	Data Science
+img_4269.png	23CS2046 Quantum Computing
+img_4270.png	CSLH403
+img_4271.png	23CS2046 Web Technology
+img_4272.png	Room 204
+img_4273.png	CSLH006
+img_4274.png	23CS2049 Quantum Computing
+img_4275.png	CSLH006
+img_4276.png	Data Science
+img_4277.png	23CS2013 Web Technology
+img_4278.png	Lab 10
+img_4279.png	Batch 5 - CSE
+img_4280.png	Web Technology
+img_4281.png	Lab 10
+img_4282.png	23CS2024 Quantum Computing
+img_4283.png	Quantum Computing
+img_4284.png	Lab 10
+img_4285.png	23CS2049 Web Technology
+img_4286.png	Batch 7 - Lecture Hall
+img_4287.png	23CS2013 Quantum Computing
+img_4288.png	23CS2046 Quantum Computing
+img_4289.png	Web Technology
+img_4290.png	Batch 5 - CSE
+img_4291.png	23CS2013 Database Management
+img_4292.png	Lab 10
+img_4293.png	CSLH006
+img_4294.png	23CS2046 Quantum Computing
+img_4295.png	Room 204
+img_4296.png	Batch 7 - Lecture Hall
+img_4297.png	23CS2049 Theory of Computation
+img_4298.png	Database Management
+img_4299.png	23CS2024 Theory of Computation
+img_4300.png	Web Technology
+img_4301.png	Batch 5 - CSE
+img_4302.png	CSLH403
+img_4303.png	CSLH006
+img_4304.png	Lab 10
+img_4305.png	23CS2049 Theory of Computation
+img_4306.png	23CS2013 Data Science
+img_4307.png	Batch 1
+img_4308.png	Web Technology
+img_4309.png	Quantum Computing
+img_4310.png	Batch 5 - CSE
+img_4311.png	Lab 10
+img_4312.png	CSLH006
+img_4313.png	23CS2046 Quantum Computing
+img_4314.png	Batch 5 - CSE
+img_4315.png	Room 204
+img_4316.png	Batch 7 - Lecture Hall
+img_4317.png	23CS2024 Quantum Computing
+img_4318.png	23CS2049 Theory of Computation
+img_4319.png	23CS2049 Data Science
+img_4320.png	23CS2024 Theory of Computation
+img_4321.png	Lab 10
+img_4322.png	CSLH403
+img_4323.png	Room 204
+img_4324.png	Batch 1
+img_4325.png	CSLH403
+img_4326.png	Batch 1
+img_4327.png	Database Management
+img_4328.png	23CS2046 Quantum Computing
+img_4329.png	23CS2049 Web Technology
+img_4330.png	CSLH403
+img_4331.png	23CS2013 Quantum Computing
+img_4332.png	Room 204
+img_4333.png	Quantum Computing
+img_4334.png	Batch 5 - CTC II
+img_4335.png	Batch 5 - CSE
+img_4336.png	23CS2046 Data Science
+img_4337.png	23CS2024 Data Science
+img_4338.png	Batch 7 - Lecture Hall
+img_4339.png	CSLH403
+img_4340.png	CSLH403
+img_4341.png	Room 204
+img_4342.png	CSLH403
+img_4343.png	Lab 10
+img_4344.png	Batch 7 - Lecture Hall
+img_4345.png	Batch 7 - Lecture Hall
+img_4346.png	Batch 7 - Lecture Hall
+img_4347.png	Theory of Computation
+img_4348.png	Web Technology
+img_4349.png	Data Science
+img_4350.png	23CS2024 Database Management
+img_4351.png	Web Technology
+img_4352.png	Batch 5 - CTC II
+img_4353.png	Room 204
+img_4354.png	Batch 5 - CTC II
+img_4355.png	Batch 7 - Lecture Hall
+img_4356.png	Data Science
+img_4357.png	23CS2013 Quantum Computing
+img_4358.png	Batch 1
+img_4359.png	23CS2024 Quantum Computing
+img_4360.png	Lab 10
+img_4361.png	23CS2046 Web Technology
+img_4362.png	Batch 5 - CSE
+img_4363.png	CSLH403
+img_4364.png	Lab 10
+img_4365.png	CSLH403
+img_4366.png	Theory of Computation
+img_4367.png	Batch 7 - Lecture Hall
+img_4368.png	Lab 10
+img_4369.png	Batch 5 - CTC II
+img_4370.png	23CS2046 Data Science
+img_4371.png	CSLH403
+img_4372.png	23CS2046 Database Management
+img_4373.png	CSLH006
+img_4374.png	Batch 1
+img_4375.png	23CS2024 Data Science
+img_4376.png	23CS2046 Data Science
+img_4377.png	Batch 1
+img_4378.png	Batch 5 - CSE
+img_4379.png	Room 204
+img_4380.png	Batch 1
+img_4381.png	23CS2024 Web Technology
+img_4382.png	Quantum Computing
+img_4383.png	Batch 5 - CSE
+img_4384.png	23CS2049 Data Science
+img_4385.png	Web Technology
+img_4386.png	23CS2046 Quantum Computing
+img_4387.png	23CS2024 Database Management
+img_4388.png	23CS2046 Web Technology
+img_4389.png	Batch 5 - CTC II
+img_4390.png	23CS2046 Data Science
+img_4391.png	Lab 10
+img_4392.png	23CS2046 Theory of Computation
+img_4393.png	Batch 5 - CTC II
+img_4394.png	23CS2049 Data Science
+img_4395.png	Batch 1
+img_4396.png	Batch 5 - CTC II
+img_4397.png	Batch 7 - Lecture Hall
+img_4398.png	23CS2024 Theory of Computation
+img_4399.png	Batch 5 - CSE
+img_4400.png	Theory of Computation
+img_4401.png	CSLH403
+img_4402.png	23CS2046 Web Technology
+img_4403.png	23CS2013 Theory of Computation
+img_4404.png	CSLH403
+img_4405.png	Batch 5 - CSE
+img_4406.png	Batch 5 - CTC II
+img_4407.png	CSLH006
+img_4408.png	Batch 7 - Lecture Hall
+img_4409.png	Quantum Computing
+img_4410.png	Batch 5 - CSE
+img_4411.png	23CS2049 Database Management
+img_4412.png	CSLH006
+img_4413.png	Batch 7 - Lecture Hall
+img_4414.png	Batch 1
+img_4415.png	Web Technology
+img_4416.png	23CS2046 Web Technology
+img_4417.png	23CS2013 Data Science
+img_4418.png	23CS2024 Theory of Computation
+img_4419.png	23CS2024 Data Science
+img_4420.png	Lab 10
+img_4421.png	Batch 5 - CTC II
+img_4422.png	23CS2013 Database Management
+img_4423.png	23CS2024 Web Technology
+img_4424.png	Room 204
+img_4425.png	Room 204
+img_4426.png	23CS2024 Database Management
+img_4427.png	Data Science
+img_4428.png	23CS2046 Quantum Computing
+img_4429.png	CSLH403
+img_4430.png	Batch 1
+img_4431.png	23CS2046 Quantum Computing
+img_4432.png	23CS2024 Theory of Computation
+img_4433.png	Batch 5 - CTC II
+img_4434.png	23CS2024 Theory of Computation
+img_4435.png	23CS2046 Database Management
+img_4436.png	Database Management
+img_4437.png	Database Management
+img_4438.png	Batch 7 - Lecture Hall
+img_4439.png	Batch 7 - Lecture Hall
+img_4440.png	Theory of Computation
+img_4441.png	23CS2046 Web Technology
+img_4442.png	Data Science
+img_4443.png	Room 204
+img_4444.png	Database Management
+img_4445.png	23CS2049 Data Science
+img_4446.png	Batch 5 - CTC II
+img_4447.png	Database Management
+img_4448.png	23CS2049 Web Technology
+img_4449.png	Batch 1
+img_4450.png	23CS2013 Web Technology
+img_4451.png	23CS2013 Data Science
+img_4452.png	Database Management
+img_4453.png	Room 204
+img_4454.png	CSLH006
+img_4455.png	Data Science
+img_4456.png	Database Management
+img_4457.png	CSLH403
+img_4458.png	Batch 5 - CSE
+img_4459.png	Lab 10
+img_4460.png	23CS2013 Web Technology
+img_4461.png	Batch 5 - CSE
+img_4462.png	Database Management
+img_4463.png	Web Technology
+img_4464.png	Web Technology
+img_4465.png	Data Science
+img_4466.png	Batch 7 - Lecture Hall
+img_4467.png	Room 204
+img_4468.png	Batch 1
+img_4469.png	Lab 10
+img_4470.png	23CS2049 Quantum Computing
+img_4471.png	Data Science
+img_4472.png	Batch 5 - CSE
+img_4473.png	23CS2046 Database Management
+img_4474.png	23CS2049 Database Management
+img_4475.png	CSLH006
+img_4476.png	23CS2049 Web Technology
+img_4477.png	Web Technology
+img_4478.png	Web Technology
+img_4479.png	23CS2049 Quantum Computing
+img_4480.png	23CS2046 Database Management
+img_4481.png	Batch 5 - CSE
+img_4482.png	Lab 10
+img_4483.png	Database Management
+img_4484.png	Web Technology
+img_4485.png	Database Management
+img_4486.png	CSLH006
+img_4487.png	Quantum Computing
+img_4488.png	Theory of Computation
+img_4489.png	23CS2013 Quantum Computing
+img_4490.png	CSLH006
+img_4491.png	Batch 1
+img_4492.png	23CS2024 Theory of Computation
+img_4493.png	Room 204
+img_4494.png	Batch 7 - Lecture Hall
+img_4495.png	Theory of Computation
+img_4496.png	23CS2024 Web Technology
+img_4497.png	Lab 10
+img_4498.png	Room 204
+img_4499.png	Database Management
+img_4500.png	Lab 10
+img_4501.png	CSLH403
+img_4502.png	Data Science
+img_4503.png	23CS2046 Theory of Computation
+img_4504.png	Batch 5 - CTC II
+img_4505.png	CSLH403
+img_4506.png	Batch 1
+img_4507.png	Batch 5 - CSE
+img_4508.png	Batch 7 - Lecture Hall
+img_4509.png	Database Management
+img_4510.png	23CS2046 Theory of Computation
+img_4511.png	Batch 7 - Lecture Hall
+img_4512.png	Batch 1
+img_4513.png	Theory of Computation
+img_4514.png	23CS2049 Database Management
+img_4515.png	23CS2046 Data Science
+img_4516.png	CSLH403
+img_4517.png	Batch 7 - Lecture Hall
+img_4518.png	CSLH006
+img_4519.png	Quantum Computing
+img_4520.png	CSLH006
+img_4521.png	Batch 7 - Lecture Hall
+img_4522.png	23CS2024 Data Science
+img_4523.png	CSLH006
+img_4524.png	23CS2046 Database Management
+img_4525.png	Batch 7 - Lecture Hall
+img_4526.png	Theory of Computation
+img_4527.png	Batch 7 - Lecture Hall
+img_4528.png	23CS2013 Quantum Computing
+img_4529.png	Batch 7 - Lecture Hall
+img_4530.png	Quantum Computing
+img_4531.png	CSLH403
+img_4532.png	CSLH403
+img_4533.png	23CS2024 Web Technology
+img_4534.png	Room 204
+img_4535.png	Room 204
+img_4536.png	Batch 5 - CTC II
+img_4537.png	Web Technology
+img_4538.png	23CS2046 Web Technology
+img_4539.png	23CS2046 Quantum Computing
+img_4540.png	Batch 5 - CTC II
+img_4541.png	CSLH006
+img_4542.png	Lab 10
+img_4543.png	Batch 5 - CTC II
+img_4544.png	Lab 10
+img_4545.png	Web Technology
+img_4546.png	23CS2046 Data Science
+img_4547.png	Batch 7 - Lecture Hall
+img_4548.png	CSLH403
+img_4549.png	23CS2013 Web Technology
+img_4550.png	Room 204
+img_4551.png	23CS2013 Theory of Computation
+img_4552.png	Room 204
+img_4553.png	Web Technology
+img_4554.png	Batch 5 - CTC II
+img_4555.png	Batch 5 - CTC II
+img_4556.png	Theory of Computation
+img_4557.png	Database Management
+img_4558.png	23CS2013 Web Technology
+img_4559.png	Lab 10
+img_4560.png	Lab 10
+img_4561.png	Batch 5 - CSE
+img_4562.png	Theory of Computation
+img_4563.png	Batch 5 - CSE
+img_4564.png	Theory of Computation
+img_4565.png	Batch 1
+img_4566.png	Batch 5 - CSE
+img_4567.png	Batch 5 - CSE
+img_4568.png	Batch 5 - CSE
+img_4569.png	Data Science
+img_4570.png	Batch 5 - CTC II
+img_4571.png	Lab 10
+img_4572.png	Theory of Computation
+img_4573.png	CSLH006
+img_4574.png	23CS2024 Database Management
+img_4575.png	23CS2046 Data Science
+img_4576.png	Batch 5 - CSE
+img_4577.png	Data Science
+img_4578.png	23CS2013 Theory of Computation
+img_4579.png	CSLH403
+img_4580.png	23CS2049 Quantum Computing
+img_4581.png	23CS2024 Web Technology
+img_4582.png	Lab 10
+img_4583.png	Room 204
+img_4584.png	23CS2049 Web Technology
+img_4585.png	Batch 1
+img_4586.png	Batch 5 - CSE
+img_4587.png	Batch 5 - CTC II
+img_4588.png	23CS2024 Theory of Computation
+img_4589.png	Lab 10
+img_4590.png	CSLH006
+img_4591.png	Batch 5 - CSE
+img_4592.png	CSLH403
+img_4593.png	CSLH006
+img_4594.png	CSLH403
+img_4595.png	Room 204
+img_4596.png	23CS2049 Web Technology
+img_4597.png	Batch 7 - Lecture Hall
+img_4598.png	CSLH403
+img_4599.png	Batch 1
+img_4600.png	CSLH006
+img_4601.png	CSLH403
+img_4602.png	Batch 7 - Lecture Hall
+img_4603.png	Batch 7 - Lecture Hall
+img_4604.png	23CS2013 Quantum Computing
+img_4605.png	Batch 5 - CTC II
+img_4606.png	Room 204
+img_4607.png	Batch 5 - CSE
+img_4608.png	23CS2049 Theory of Computation
+img_4609.png	23CS2024 Web Technology
+img_4610.png	23CS2046 Web Technology
+img_4611.png	23CS2024 Theory of Computation
+img_4612.png	Data Science
+img_4613.png	Batch 5 - CSE
+img_4614.png	Database Management
+img_4615.png	Web Technology
+img_4616.png	Data Science
+img_4617.png	Batch 5 - CTC II
+img_4618.png	Room 204
+img_4619.png	CSLH006
+img_4620.png	23CS2024 Data Science
+img_4621.png	Data Science
+img_4622.png	Lab 10
+img_4623.png	Data Science
+img_4624.png	23CS2013 Data Science
+img_4625.png	Batch 7 - Lecture Hall
+img_4626.png	Room 204
+img_4627.png	CSLH403
+img_4628.png	Data Science
+img_4629.png	23CS2049 Data Science
+img_4630.png	Quantum Computing
+img_4631.png	Quantum Computing
+img_4632.png	Batch 5 - CSE
+img_4633.png	23CS2046 Database Management
+img_4634.png	Room 204
+img_4635.png	23CS2024 Theory of Computation
+img_4636.png	CSLH403
+img_4637.png	Batch 5 - CTC II
+img_4638.png	Theory of Computation
+img_4639.png	Batch 7 - Lecture Hall
+img_4640.png	Batch 1
+img_4641.png	Batch 1
+img_4642.png	CSLH403
+img_4643.png	23CS2013 Theory of Computation
+img_4644.png	Quantum Computing
+img_4645.png	Web Technology
+img_4646.png	Batch 7 - Lecture Hall
+img_4647.png	Theory of Computation
+img_4648.png	Web Technology
+img_4649.png	23CS2049 Database Management
+img_4650.png	23CS2049 Theory of Computation
+img_4651.png	Lab 10
+img_4652.png	23CS2046 Quantum Computing
+img_4653.png	Theory of Computation
+img_4654.png	23CS2049 Quantum Computing
+img_4655.png	Theory of Computation
+img_4656.png	Lab 10
+img_4657.png	Batch 1
+img_4658.png	Batch 1
+img_4659.png	Lab 10
+img_4660.png	23CS2046 Data Science
+img_4661.png	Lab 10
+img_4662.png	Database Management
+img_4663.png	Web Technology
+img_4664.png	CSLH403
+img_4665.png	Database Management
+img_4666.png	Batch 7 - Lecture Hall
+img_4667.png	Lab 10
+img_4668.png	Batch 7 - Lecture Hall
+img_4669.png	Data Science
+img_4670.png	23CS2024 Theory of Computation
+img_4671.png	Database Management
+img_4672.png	Batch 1
+img_4673.png	23CS2013 Quantum Computing
+img_4674.png	Batch 5 - CTC II
+img_4675.png	Lab 10
+img_4676.png	Batch 5 - CTC II
+img_4677.png	Batch 1
+img_4678.png	Lab 10
+img_4679.png	23CS2046 Database Management
+img_4680.png	Web Technology
+img_4681.png	Lab 10
+img_4682.png	23CS2046 Database Management
+img_4683.png	23CS2046 Quantum Computing
+img_4684.png	Data Science
+img_4685.png	23CS2046 Quantum Computing
+img_4686.png	Batch 7 - Lecture Hall
+img_4687.png	CSLH006
+img_4688.png	23CS2046 Web Technology
+img_4689.png	Batch 5 - CSE
+img_4690.png	23CS2024 Database Management
+img_4691.png	23CS2046 Web Technology
+img_4692.png	Batch 1
+img_4693.png	Batch 5 - CSE
+img_4694.png	Theory of Computation
+img_4695.png	Batch 7 - Lecture Hall
+img_4696.png	23CS2049 Theory of Computation
+img_4697.png	23CS2024 Quantum Computing
+img_4698.png	CSLH403
+img_4699.png	CSLH006
+img_4700.png	Batch 5 - CSE
+img_4701.png	Theory of Computation
+img_4702.png	23CS2013 Web Technology
+img_4703.png	Lab 10
+img_4704.png	Data Science
+img_4705.png	Batch 7 - Lecture Hall
+img_4706.png	Batch 1
+img_4707.png	Web Technology
+img_4708.png	23CS2013 Web Technology
+img_4709.png	CSLH006
+img_4710.png	23CS2046 Database Management
+img_4711.png	23CS2013 Data Science
+img_4712.png	Batch 7 - Lecture Hall
+img_4713.png	Batch 5 - CTC II
+img_4714.png	Web Technology
+img_4715.png	23CS2049 Web Technology
+img_4716.png	Quantum Computing
+img_4717.png	23CS2046 Data Science
+img_4718.png	Batch 5 - CSE
+img_4719.png	CSLH006
+img_4720.png	23CS2013 Web Technology
+img_4721.png	Batch 5 - CSE
+img_4722.png	Batch 1
+img_4723.png	23CS2024 Web Technology
+img_4724.png	23CS2024 Data Science
+img_4725.png	Room 204
+img_4726.png	Lab 10
+img_4727.png	Room 204
+img_4728.png	Batch 1
+img_4729.png	Batch 7 - Lecture Hall
+img_4730.png	23CS2024 Database Management
+img_4731.png	Data Science
+img_4732.png	Web Technology
+img_4733.png	Database Management
+img_4734.png	23CS2024 Data Science
+img_4735.png	Batch 5 - CTC II
+img_4736.png	Lab 10
+img_4737.png	23CS2046 Database Management
+img_4738.png	Web Technology
+img_4739.png	Lab 10
+img_4740.png	CSLH006
+img_4741.png	Batch 7 - Lecture Hall
+img_4742.png	23CS2046 Data Science
+img_4743.png	23CS2046 Web Technology
+img_4744.png	CSLH006
+img_4745.png	Batch 5 - CTC II
+img_4746.png	Data Science
+img_4747.png	Web Technology
+img_4748.png	CSLH403
+img_4749.png	Web Technology
+img_4750.png	Data Science
+img_4751.png	Batch 1
+img_4752.png	Batch 1
+img_4753.png	Batch 5 - CTC II
+img_4754.png	Batch 5 - CSE
+img_4755.png	23CS2049 Data Science
+img_4756.png	23CS2013 Database Management
+img_4757.png	23CS2024 Quantum Computing
+img_4758.png	Batch 1
+img_4759.png	Web Technology
+img_4760.png	23CS2049 Theory of Computation
+img_4761.png	Lab 10
+img_4762.png	Web Technology
+img_4763.png	23CS2049 Data Science
+img_4764.png	CSLH403
+img_4765.png	CSLH006
+img_4766.png	Room 204
+img_4767.png	Batch 5 - CSE
+img_4768.png	CSLH006
+img_4769.png	23CS2049 Quantum Computing
+img_4770.png	Web Technology
+img_4771.png	23CS2013 Data Science
+img_4772.png	CSLH006
+img_4773.png	Web Technology
+img_4774.png	23CS2024 Data Science
+img_4775.png	CSLH403
+img_4776.png	CSLH403
+img_4777.png	Room 204
+img_4778.png	Lab 10
+img_4779.png	23CS2049 Web Technology
+img_4780.png	23CS2049 Data Science
+img_4781.png	CSLH403
+img_4782.png	Batch 7 - Lecture Hall
+img_4783.png	CSLH006
+img_4784.png	Batch 5 - CTC II
+img_4785.png	Batch 7 - Lecture Hall
+img_4786.png	Theory of Computation
+img_4787.png	Quantum Computing
+img_4788.png	23CS2049 Theory of Computation
+img_4789.png	Lab 10
+img_4790.png	Database Management
+img_4791.png	CSLH006
+img_4792.png	23CS2013 Quantum Computing
+img_4793.png	CSLH403
+img_4794.png	Quantum Computing
+img_4795.png	CSLH006
+img_4796.png	Batch 7 - Lecture Hall
+img_4797.png	23CS2024 Database Management
+img_4798.png	CSLH403
+img_4799.png	CSLH006
+img_4800.png	23CS2049 Web Technology
+img_4801.png	23CS2046 Database Management
+img_4802.png	Lab 10
+img_4803.png	Batch 7 - Lecture Hall
+img_4804.png	Theory of Computation
+img_4805.png	Batch 1
+img_4806.png	23CS2046 Web Technology
+img_4807.png	CSLH403
+img_4808.png	CSLH006
+img_4809.png	Room 204
+img_4810.png	Room 204
+img_4811.png	23CS2024 Data Science
+img_4812.png	23CS2049 Data Science
+img_4813.png	23CS2046 Theory of Computation
+img_4814.png	23CS2013 Theory of Computation
+img_4815.png	Batch 7 - Lecture Hall
+img_4816.png	CSLH403
+img_4817.png	Lab 10
+img_4818.png	Batch 7 - Lecture Hall
+img_4819.png	Room 204
+img_4820.png	Theory of Computation
+img_4821.png	Lab 10
+img_4822.png	Quantum Computing
+img_4823.png	Lab 10
+img_4824.png	Quantum Computing
+img_4825.png	Batch 5 - CTC II
+img_4826.png	Batch 5 - CSE
+img_4827.png	23CS2013 Theory of Computation
+img_4828.png	23CS2046 Web Technology
+img_4829.png	Data Science
+img_4830.png	CSLH006
+img_4831.png	Theory of Computation
+img_4832.png	Batch 5 - CTC II
+img_4833.png	23CS2046 Quantum Computing
+img_4834.png	Data Science
+img_4835.png	23CS2024 Quantum Computing
+img_4836.png	Batch 5 - CTC II
+img_4837.png	Database Management
+img_4838.png	Batch 5 - CTC II
+img_4839.png	Batch 5 - CTC II
+img_4840.png	Theory of Computation
+img_4841.png	Web Technology
+img_4842.png	23CS2013 Theory of Computation
+img_4843.png	Theory of Computation
+img_4844.png	CSLH403
+img_4845.png	Lab 10
+img_4846.png	23CS2046 Quantum Computing
+img_4847.png	Batch 7 - Lecture Hall
+img_4848.png	Batch 5 - CSE
+img_4849.png	Batch 7 - Lecture Hall
+img_4850.png	CSLH403
+img_4851.png	Room 204
+img_4852.png	Batch 7 - Lecture Hall
+img_4853.png	23CS2013 Database Management
+img_4854.png	Quantum Computing
+img_4855.png	23CS2013 Theory of Computation
+img_4856.png	CSLH403
+img_4857.png	23CS2024 Web Technology
+img_4858.png	CSLH403
+img_4859.png	Lab 10
+img_4860.png	Room 204
+img_4861.png	CSLH403
+img_4862.png	CSLH006
+img_4863.png	23CS2046 Quantum Computing
+img_4864.png	Batch 5 - CSE
+img_4865.png	Theory of Computation
+img_4866.png	Room 204
+img_4867.png	CSLH403
+img_4868.png	Quantum Computing
+img_4869.png	Batch 1
+img_4870.png	23CS2024 Theory of Computation
+img_4871.png	23CS2049 Web Technology
+img_4872.png	Batch 7 - Lecture Hall
+img_4873.png	Batch 1
+img_4874.png	Data Science
+img_4875.png	CSLH006
+img_4876.png	Batch 7 - Lecture Hall
+img_4877.png	Batch 1
+img_4878.png	Lab 10
+img_4879.png	Batch 5 - CSE
+img_4880.png	CSLH006
+img_4881.png	23CS2049 Database Management
+img_4882.png	23CS2024 Quantum Computing
+img_4883.png	CSLH403
+img_4884.png	CSLH403
+img_4885.png	CSLH006
+img_4886.png	Lab 10
+img_4887.png	CSLH006
+img_4888.png	Quantum Computing
+img_4889.png	Batch 1
+img_4890.png	Data Science
+img_4891.png	Lab 10
+img_4892.png	Batch 7 - Lecture Hall
+img_4893.png	Batch 5 - CTC II
+img_4894.png	CSLH006
+img_4895.png	CSLH006
+img_4896.png	Lab 10
+img_4897.png	Batch 7 - Lecture Hall
+img_4898.png	Quantum Computing
+img_4899.png	Database Management
+img_4900.png	23CS2046 Data Science
+img_4901.png	23CS2024 Data Science
+img_4902.png	Lab 10
+img_4903.png	Lab 10
+img_4904.png	Batch 7 - Lecture Hall
+img_4905.png	Batch 5 - CSE
+img_4906.png	CSLH006
+img_4907.png	Batch 7 - Lecture Hall
+img_4908.png	Batch 5 - CTC II
+img_4909.png	Database Management
+img_4910.png	Batch 1
+img_4911.png	Batch 1
+img_4912.png	Quantum Computing
+img_4913.png	Quantum Computing
+img_4914.png	23CS2013 Database Management
+img_4915.png	Batch 1
+img_4916.png	Lab 10
+img_4917.png	CSLH006
+img_4918.png	23CS2049 Theory of Computation
+img_4919.png	CSLH006
+img_4920.png	Data Science
+img_4921.png	Theory of Computation
+img_4922.png	Data Science
+img_4923.png	Data Science
+img_4924.png	Web Technology
+img_4925.png	CSLH006
+img_4926.png	CSLH403
+img_4927.png	Batch 7 - Lecture Hall
+img_4928.png	Web Technology
+img_4929.png	CSLH403
+img_4930.png	Room 204
+img_4931.png	23CS2013 Quantum Computing
+img_4932.png	Database Management
+img_4933.png	CSLH006
+img_4934.png	Batch 5 - CSE
+img_4935.png	Database Management
+img_4936.png	Theory of Computation
+img_4937.png	Quantum Computing
+img_4938.png	23CS2013 Database Management
+img_4939.png	Data Science
+img_4940.png	23CS2024 Database Management
+img_4941.png	Batch 5 - CSE
+img_4942.png	23CS2046 Quantum Computing
+img_4943.png	Quantum Computing
+img_4944.png	Database Management
+img_4945.png	23CS2024 Web Technology
+img_4946.png	Batch 1
+img_4947.png	Batch 5 - CSE
+img_4948.png	Quantum Computing
+img_4949.png	Batch 5 - CSE
+img_4950.png	23CS2046 Quantum Computing
+img_4951.png	Theory of Computation
+img_4952.png	Database Management
+img_4953.png	Room 204
+img_4954.png	Quantum Computing
+img_4955.png	Data Science
+img_4956.png	Quantum Computing
+img_4957.png	Database Management
+img_4958.png	23CS2024 Database Management
+img_4959.png	Theory of Computation
+img_4960.png	23CS2013 Web Technology
+img_4961.png	Batch 1
+img_4962.png	Lab 10
+img_4963.png	Database Management
+img_4964.png	23CS2013 Data Science
+img_4965.png	Database Management
+img_4966.png	Database Management
+img_4967.png	Batch 5 - CSE
+img_4968.png	Batch 1
+img_4969.png	Quantum Computing
+img_4970.png	Database Management
+img_4971.png	23CS2013 Data Science
+img_4972.png	Data Science
+img_4973.png	Data Science
+img_4974.png	Theory of Computation
+img_4975.png	Data Science
+img_4976.png	Batch 1
+img_4977.png	Batch 7 - Lecture Hall
+img_4978.png	Lab 10
+img_4979.png	Data Science
+img_4980.png	23CS2013 Data Science
+img_4981.png	23CS2013 Quantum Computing
+img_4982.png	Room 204
+img_4983.png	Data Science
+img_4984.png	23CS2013 Theory of Computation
+img_4985.png	23CS2049 Data Science
+img_4986.png	Batch 7 - Lecture Hall
+img_4987.png	Batch 5 - CSE
+img_4988.png	Quantum Computing
+img_4989.png	Web Technology
+img_4990.png	Web Technology
+img_4991.png	Room 204
+img_4992.png	Batch 7 - Lecture Hall
+img_4993.png	23CS2024 Theory of Computation
+img_4994.png	Web Technology
+img_4995.png	Lab 10
+img_4996.png	23CS2046 Web Technology
+img_4997.png	23CS2049 Data Science
+img_4998.png	23CS2049 Data Science
+img_4999.png	Web Technology

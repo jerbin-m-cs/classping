@@ -7,10 +7,10 @@ export interface TimetableEntry {
   day_of_week: number;
   start_time: string;
   end_time: string;
+  hour: number | null; // <-- We added this
   room: string | null;
   staff_name: string | null;
   period_number: number | null;
-  // Joined field from subjects
   subjects?: { name: string; code: string | null };
 }
 
